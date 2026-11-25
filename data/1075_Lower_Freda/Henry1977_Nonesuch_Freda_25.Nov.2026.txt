@@ -1,0 +1,494 @@
+tab delimited	locations
+location_type	citations	geologic_classes	result_type	result_quality	dir_tilt_correction	pole_reversed_perc	continent_ocean	country	state_province	location	lithologies	age	age_low	age_high	age_unit	lat_s	lat_n	lon_w	lon_e	sites	fold_test	pole_comp_name	result_name	method_codes	dir_dec	dir_inc	dir_alpha95	dir_k	dir_n_sites	pole_lat	pole_lon	pole_alpha95	pole_k	pole_n_sites	description	external_database_ids	pole_dp	pole_dm	pole_conf
+Outcrop	This study:10.1029/2025JB031794	Sedimentary	a	g	100	0	North America	United States of America	Michigan	Freda Formation, Porcupine Mountains	Sandstone	1075.2	1063.3	1084.8	Ma	46.672	46.838	270.060	270.474	17:22:23:24:16:21:20:15:14:13:12:18:19:6:35:5:34:4:40:3	F+	PRIM	Lower Freda Formation specularite DRM pole (85 specimen VGPs)	LP-DIR-T:DE-BFL:DE-FM:DE-VGP:ST-F	271.3	0.7	2.8	30.7	85	1.2	179.7	2.4	42.4	85	Paleomagnetic pole of the lower Freda Formation used in the Swanson-Hysell et al. (2026) compilation: the Fisher mean of the virtual geomagnetic poles of the 85 tilt-corrected primary (PRIM) high-temperature specularite specimen directions of the 20 Freda Sandstone sites of Henry et al. (1977), each calculated at its site's coordinates. Following Fuentes et al. (2025), each specimen direction is treated as a reading of the field, the specimens of a site spanning slight stratigraphic intervals; pole_n_sites is the number of specimen VGPs. Specimens 18Z and NS17, with declinations below 240 degrees, are not in the site means of Henry et al. (1977) and are not used. No inclination-shallowing correction is applied. All directions are of one polarity. The two Presque Isle River sites (34, 35) have a mean declination about 18 degrees west of that of the eastern sites. The specularite (PRIM) and pigmentary hematite (SEC) components pass a bootstrap fold test on these data combined with the Freda Formation data of Fuentes et al. (2025), with tightest grouping at 95-102% and 97-104% unfolding. Age from the Bayesian thermal-subsidence age model of the Oronto Group (Fuentes et al., 2025, Table 1; 95% credible interval).				
+Outcrop	This study:10.1029/2025JB031794	Sedimentary	a	g	100	0	North America	United States of America	Michigan	Freda Formation, Porcupine Mountains	Sandstone	1075.2	1063.3	1084.8	Ma	46.672	46.838	270.060	270.474	17:22:23:24:16:21:20:15:14:13:12:18:19:6:35:5:34:4:40:3	F+	PRIM	Freda Sandstone pole of Henry et al. (1977)	LP-DIR-T:DE-BFL:DE-FM:ST-F	271.3	0.7	3	31	85	1.2	179.5			85	Freda Sandstone pole of Henry et al. (1977, Table 3), calculated from the Fisher mean of the 85 specimen directions of the primary (PRIM) high-temperature component. GPMDB result 2051 lists this result as 179.0 E, 2.2 N (dp 3.0, dm 5.9), recalculated from the 20 site-mean directions. The specularite (PRIM) and pigmentary hematite (SEC) components pass a bootstrap fold test on these data combined with the Freda Formation data of Fuentes et al. (2025), with tightest grouping at 95-102% and 97-104% unfolding. Age from the Bayesian thermal-subsidence age model of the Oronto Group (Fuentes et al., 2025, Table 1; 95% credible interval).	GPMDB[2051]	1.4	2.8	
+Outcrop	This study:10.1029/2025JB031794	Sedimentary	a	g	100	0	North America	United States of America	Michigan	Freda Formation, Porcupine Mountains	Sandstone	1075.2	1063.3	1084.8	Ma	46.672	46.838	270.060	270.474	17:22:23:24:16:21:20:15:14:13:12:18:19:6:35:5:34:4:40:3	F+	PRIM	Lower Freda Formation SVEI-corrected Kent mean pole	LP-DIR-T:DE-BFL:DE-FM:DE-VGP:DA-DIR-FLAT:ST-F						1.3	179.8	2.5		85	Inclination-shallowing-corrected lower Freda pole of Fuentes et al. (2025, Table 1): the 85 specimen directions corrected with flattening factors drawn from the SVEI 95% range of 0.59-0.87 determined on the upper Freda Formation at Wolf Point (Tauxe et al., 2024), with the flattening and directional uncertainty propagated following Pierce et al. (2022) and summarized as a Kent mean pole. pole_conf gives the Kent 95% ellipse (major axis declination, inclination and semi-angle, then minor axis) as calculated by the study code; Table 1 lists the two axis directions in the other order. pole_alpha95 is the radius of the circle with the same area. The specularite (PRIM) and pigmentary hematite (SEC) components pass a bootstrap fold test on these data combined with the Freda Formation data of Fuentes et al. (2025), with tightest grouping at 95-102% and 97-104% unfolding. Age from the Bayesian thermal-subsidence age model of the Oronto Group (Fuentes et al., 2025, Table 1; 95% credible interval).				88.2:50.6:2.6:270.8:39.4:2.5
+Outcrop	This study:10.1029/2025JB031794	Sedimentary	a	g	100	0	North America	United States of America	Michigan	Freda Formation, Porcupine Mountains	Sandstone	1075.2	1063.3	1084.8	Ma	46.674	46.838	270.060	270.472	3:4:12:13:14:15:16:18:19:20:23:24:35	F+	SEC	Freda Sandstone secondary-component pole of Henry et al. (1977)	LP-DIR-T:DE-BFL:DE-FM:ST-F	280.6	-9.5	3	81	34	3.7	169.2			34	Pole of the secondary (SEC) component of Henry et al. (1977, Table 3), calculated from the Fisher mean of 34 tilt-corrected specimen directions of 13 Freda Sandstone sites; the component is carried by pigmentary hematite and is removed below about 550 C. Henry et al. (1977) interpret it as a chemical remanence acquired after deposition; Fuentes et al. (2025) interpret the pigmentary hematite remanence of the Freda Formation as acquired during burial and before tilting. The age is that of the rock. The specularite (PRIM) and pigmentary hematite (SEC) components pass a bootstrap fold test on these data combined with the Freda Formation data of Fuentes et al. (2025), with tightest grouping at 95-102% and 97-104% unfolding. Age from the Bayesian thermal-subsidence age model of the Oronto Group (Fuentes et al., 2025, Table 1; 95% credible interval).	GPMDB[2052]	1.4	2.7	
+Outcrop	This study:10.1029/2025JB031794	Sedimentary	a	g	100	0	North America	United States of America	Michigan	Nonesuch Formation, Porcupine Mountains	Mudstone	1077.3	1066.3	1085.5	Ma	46.666	46.830	270.059	270.430	2:7:8:9:33:10:32:11:31:30:41		PRIM	Nonesuch Shale pole of Henry et al. (1977)	LP-DIR-T:DE-BFL:DE-FM	279.8	9.8	6	22	27	10.3	176.5			27	Nonesuch Shale pole of Henry et al. (1977, Table 3), calculated from the Fisher mean of the 27 specimen directions of the primary (PRIM) component of the 11 Nonesuch sites. GPMDB result 2053 lists this result as 178.1 E, 7.6 N (dp 3.9, dm 7.8), recalculated from the 11 site-mean directions. Age from the Bayesian thermal-subsidence age model of the Oronto Group (Fuentes et al., 2025, Table 1; 95% credible interval).	GPMDB[2053]	3.1	6.2	
+>>>>>>>>>>
+tab delimited	sites
+site	location	samples	specimens	method_codes	geologic_classes	geologic_types	lithologies	formation	lat	lon	age_low	age_high	age_unit	dir_tilt_correction	dir_dec	dir_inc	dir_alpha95	dir_k	dir_n_samples	dir_comp_name	age	citations	height	dir_n_specimens	vgp_lat	vgp_lon	description
+17	Freda Formation, Porcupine Mountains	F25:F26:F27:F28	F25:F26:F27:F28	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.474	1063.3	1084.8	Ma	100	286.5	-8.9	5.1	319	4	PRIM	1075.2	This study	667	4	7.86	165.26	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 667 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+22	Freda Formation, Porcupine Mountains	22A:22B	22A:22B	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.473	1063.3	1084.8	Ma	100	254.8	-5.8	6.9	1322	2	PRIM	1075.2	This study	645	2	-12.48	189.68	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 645 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+23	Freda Formation, Porcupine Mountains	23A:23B	23A:23B	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.472	1063.3	1084.8	Ma	100	272.1	16.5	5	2495	2	PRIM	1075.2	This study	628	2	7.57	184.74	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 628 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+23	Freda Formation, Porcupine Mountains	23A:23B	23A:23B	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.472	1063.3	1084.8	Ma	100	273.7	-8.7	13.2	360	2	SEC	1075.2	This study	628	2	-0.66	174.80	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 628 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+24	Freda Formation, Porcupine Mountains	24A:24B:24C:24D	24A:24B:24C:24D	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.471	1063.3	1084.8	Ma	100	266.9	13.1	6.5	198	4	PRIM	1075.2	This study	615	4	2.73	187.27	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 615 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+24	Freda Formation, Porcupine Mountains	24A:24B:24C:24D	24A:24B:24C:24D	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.471	1063.3	1084.8	Ma	100	281.5	-2.1	9.0	106	4	SEC	1075.2	This study	615	4	7.06	171.35	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 615 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+16	Freda Formation, Porcupine Mountains	16X:16Z:F11:F12:F13:F14:F15	16X:16Z:F11:F12:F13:F14:F15	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.471	1063.3	1084.8	Ma	100	281.2	8.8	2.8	569	6	PRIM	1075.2	This study	612	6	10.88	175.30	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 612 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+16	Freda Formation, Porcupine Mountains	16Z:F11:F12:F14:F15	16Z:F11:F12:F14:F15	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.471	1063.3	1084.8	Ma	100	284.1	-6.4	7.0	119	5	SEC	1075.2	This study	612	5	7.20	167.95	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 612 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+21	Freda Formation, Porcupine Mountains	21A:21B:21C:21D	21A:21B:21C:21D	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.838	270.470	1063.3	1084.8	Ma	100	264.2	-11.9	2.6	1244	4	PRIM	1075.2	This study	594	4	-8.35	180.56	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 594 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+20	Freda Formation, Porcupine Mountains	20A:20B:20C:20D	20A:20B:20C:20D	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.469	1063.3	1084.8	Ma	100	267.2	-2.2	10.3	80	4	PRIM	1075.2	This study	579	4	-2.72	181.76	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 579 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+20	Freda Formation, Porcupine Mountains	20A:20C	20A:20C	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.469	1063.3	1084.8	Ma	100	268.8	-16.8	28.1	81	2	SEC	1075.2	This study	579	2	-7.05	175.45	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 579 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+15	Freda Formation, Porcupine Mountains	15X:15Y:F18:F19:F20:F21:F22:F23:F24	15X:15Y:F18:F19:F20:F21:F22:F23:F24	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.468	1063.3	1084.8	Ma	100	261.7	-6.8	4.3	143	9	PRIM	1075.2	This study	557	9	-8.16	184.20	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 557 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+15	Freda Formation, Porcupine Mountains	15Y:F18:F19:F21	15Y:F18:F19:F21	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.468	1063.3	1084.8	Ma	100	277.2	-11.0	6.9	179	4	SEC	1075.2	This study	557	4	0.89	171.40	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 557 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+14	Freda Formation, Porcupine Mountains	14V:14X:14Y:F10:F5:F6:F7:F8:F9	14V:14X:14Y:F10:F5:F6:F7:F8:F9	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.467	1063.3	1084.8	Ma	100	267.2	-0.1	3.9	176	9	PRIM	1075.2	This study	535	9	-1.95	182.48	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 535 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1). The VGP is calculated from the direction; Table 1 lists the site pole as 181.8 E, 2.0 N.
+14	Freda Formation, Porcupine Mountains	F10:F5:F6:F9	F10:F5:F6:F9	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.467	1063.3	1084.8	Ma	100	281.4	-9.9	4.3	463	4	SEC	1075.2	This study	535	4	4.12	168.68	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 535 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+13	Freda Formation, Porcupine Mountains	13X:13Y:F16:F17	13X:13Y:F16:F17	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.467	1063.3	1084.8	Ma	100	263.1	-7.5	5.7	261	4	PRIM	1075.2	This study	515	4	-7.46	182.92	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 515 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+13	Freda Formation, Porcupine Mountains	F16:F17	F16:F17	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.837	270.467	1063.3	1084.8	Ma	100	280.4	-13.8	3.4	5350	2	SEC	1075.2	This study	515	2	1.93	168.10	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 515 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+12	Freda Formation, Porcupine Mountains	F1:F2:F4	F1:F2:F4	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.836	270.465	1063.3	1084.8	Ma	100	269.1	-3.8	7.5	270	3	PRIM	1075.2	This study	486	3	-2.00	179.82	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 486 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+12	Freda Formation, Porcupine Mountains	F2	F2	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.836	270.465	1063.3	1084.8	Ma	100	281.9	-6.0			1	SEC	1075.2	This study	486	1	5.89	169.68	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 486 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+18	Freda Formation, Porcupine Mountains	18A:18B:18W:18X:18Y:18Z	18A:18B:18W:18X:18Y:18Z	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.835	270.459	1063.3	1084.8	Ma	100	273.1	-2.3	8.1	90	5	PRIM	1075.2	This study	407	5	1.28	177.41	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 407 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+18	Freda Formation, Porcupine Mountains	18X	18X	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.835	270.459	1063.3	1084.8	Ma	100	285.4	-17.6			1	SEC	1075.2	This study	407	1	3.74	163.06	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 407 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+19	Freda Formation, Porcupine Mountains	19A:19B:19C:19D	19A:19B:19C:19D	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.836	270.448	1063.3	1084.8	Ma	100	288.7	-8.4	3.3	787	4	PRIM	1075.2	This study	271	4	9.50	163.74	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 271 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+19	Freda Formation, Porcupine Mountains	19A:19B:19C	19A:19B:19C	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.836	270.448	1063.3	1084.8	Ma	100	290.5	-17.1	8.1	230	3	SEC	1075.2	This study	271	3	7.25	159.41	Lake Superior shoreline, eastern end of the Porcupine Mountain uplift; 271 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+6	Freda Formation, Porcupine Mountains	NS18:NS19:NS20	NS18:NS19:NS20	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.815	270.431	1063.3	1084.8	Ma	100	282	10	13.1	90	3	PRIM	1075.2	This study	84	3	11.87	175.10	Big Iron River, eastern end of the Porcupine Mountain uplift; 84 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+35	Freda Formation, Porcupine Mountains	35A:35B:35C	35A:35B:35C	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.674	270.060	1063.3	1084.8	Ma	100	263.1	5.5	4.6	721	3	PRIM	1075.2	This study	73	3	-2.71	186.98	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 73 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+35	Freda Formation, Porcupine Mountains	35A:35B	35A:35B	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.674	270.060	1063.3	1084.8	Ma	100	268.8	-3.1	11.7	458	2	SEC	1075.2	This study	73	2	-1.94	179.89	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 73 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+5	Freda Formation, Porcupine Mountains	NS14:NS15:NS16:NS17	NS14:NS15:NS16:NS17	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.815	270.430	1063.3	1084.8	Ma	100	285	5.6	12.6	97	3	PRIM	1075.2	This study	52	3	12.28	171.30	Big Iron River, eastern end of the Porcupine Mountain uplift; 52 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+34	Freda Formation, Porcupine Mountains	34A:34B:34C:34D:34X:34Y:34Z	34A:34B:34C:34D:34X:34Y:34Z	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.672	270.060	1063.3	1084.8	Ma	100	250.9	1.6	2.3	877	6	PRIM	1075.2	This study	28	6	-12.38	194.74	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 28 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1). The VGP is calculated from the direction; Table 1 lists the site pole as 194.5 E, 12.4 N.
+4	Freda Formation, Porcupine Mountains	NS10:NS11:NS12:NS13	NS10:NS11:NS12:NS13	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.817	270.429	1063.3	1084.8	Ma	100	285.5	4.9	2	2065	4	PRIM	1075.2	This study	21	4	12.35	170.68	Big Iron River, eastern end of the Porcupine Mountain uplift; 21 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+4	Freda Formation, Porcupine Mountains	NS10:NS11	NS10:NS11	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.817	270.429	1063.3	1084.8	Ma	100	286.0	-11.4	6.1	1704	2	SEC	1075.2	This study	21	2	6.59	164.76	Big Iron River, eastern end of the Porcupine Mountain uplift; 21 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+40	Freda Formation, Porcupine Mountains	2a:2b:2c:2d	2a:2b:2c:2d	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.832	270.428	1063.3	1084.8	Ma	100	287.4	19	5.5	278	4	PRIM	1075.2	This study	15	4	18.99	174.43	Lake Superior shoreline near Silver City, eastern end of the Porcupine Mountain uplift; 15 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+3	Freda Formation, Porcupine Mountains	NS7:NS9	NS7:NS9	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.817	270.430	1063.3	1084.8	Ma	100	279.9	2.8	4.9	2558	2	PRIM	1075.2	This study	9	2	7.78	174.14	Big Iron River, eastern end of the Porcupine Mountain uplift; 9 m above the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+3	Freda Formation, Porcupine Mountains	NS7:NS9	NS7:NS9	LP-DIR-T	Sedimentary	Sediment Layer	Sandstone	Freda	46.817	270.430	1063.3	1084.8	Ma	100	282.9	-8.6	25.5	98	2	SEC	1075.2	This study	9	2	5.56	168.05	Big Iron River, eastern end of the Porcupine Mountain uplift; 9 m above the Nonesuch-Freda contact. Site mean of the secondary (SEC) pigmentary hematite component, calculated from the specimen directions (Henry, 1976); Henry et al. (1977) tabulate the primary component only.
+2	Nonesuch Formation, Porcupine Mountains	NS4:NS5:NS6	NS4:NS5:NS6	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.818	270.430	1066.3	1085.5	Ma	100	279.3	14	7.4	275	3	PRIM	1077.3	This study	-17	3	11.53	178.54	Big Iron River, eastern end of the Porcupine Mountain uplift; 17 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+7	Nonesuch Formation, Porcupine Mountains	NS21:NS23:NS24:NS25	NS21:NS23:NS24:NS25	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.820	270.428	1066.3	1085.5	Ma	100	266.6	-7.3			1	PRIM	1077.3	This study	-47	1	-5.00	180.39	Big Iron River, eastern end of the Porcupine Mountain uplift; 47 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+8	Nonesuch Formation, Porcupine Mountains	NS26:NS27:NS28:NS29	NS26:NS27:NS28:NS29	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.820	270.428	1066.3	1085.5	Ma	100	276	11.7	25.7	10	5	PRIM	1077.3	This study	-65	5	8.41	180.12	Big Iron River, eastern end of the Porcupine Mountain uplift; 65 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+9	Nonesuch Formation, Porcupine Mountains	NS30:NS31:NS32:NS33	NS30:NS31:NS32:NS33	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.820	270.428	1066.3	1085.5	Ma	100	288	-3.6	35.3	13	3	PRIM	1077.3	This study	-81	3	10.86	165.88	Big Iron River, eastern end of the Porcupine Mountain uplift; 81 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+33	Nonesuch Formation, Porcupine Mountains	33A:33B:33C:33D	33A:33B:33C:33D	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.668	270.060	1066.3	1085.5	Ma	100	289.4	25.6	5.3	301	4	PRIM	1077.3	This study	-100	4	23.02	175.38	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 100 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+10	Nonesuch Formation, Porcupine Mountains	NS35	35a	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.821	270.427	1066.3	1085.5	Ma	100	261.9	21.7			1	PRIM	1077.3	This study	-122	1	2.74	193.99	Big Iron River, eastern end of the Porcupine Mountain uplift; 122 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+32	Nonesuch Formation, Porcupine Mountains	32A:32B:32C:32D	32A:32B:32C:32D	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.667	270.060	1066.3	1085.5	Ma	100	275.6	9.3			1	PRIM	1077.3	This study	-137	1	7.24	179.21	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 137 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+11	Nonesuch Formation, Porcupine Mountains	NS37:NS38	37a:38a:38b	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.821	270.427	1066.3	1085.5	Ma	100	280	-0.6	10.6	136	3	PRIM	1077.3	This study	-138	3	6.60	172.90	Big Iron River, eastern end of the Porcupine Mountain uplift; 138 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+31	Nonesuch Formation, Porcupine Mountains	31C	31C	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.666	270.059	1066.3	1085.5	Ma	100	281.6	-2.2			1	PRIM	1077.3	This study	-167	1	7.12	170.81	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 167 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+30	Nonesuch Formation, Porcupine Mountains	30B	30B	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.666	270.061	1066.3	1085.5	Ma	100	265.2	9			1	PRIM	1077.3	This study	-183	1	0.01	186.66	Presque Isle River in the Presque Isle Syncline, western end of the Porcupine Mountain uplift; 183 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+41	Nonesuch Formation, Porcupine Mountains	3a:3b:3c:3d	3a:3b:3c:3d	LP-DIR-T	Sedimentary	Sediment Layer	Mudstone	Nonesuch	46.830	270.417	1066.3	1085.5	Ma	100	281.5	10.2	7.9	136	4	PRIM	1077.3	This study	-200	4	11.61	175.53	Lake Superior shoreline near Silver City, eastern end of the Porcupine Mountain uplift; 200 m below the Nonesuch-Freda contact. Site mean of the primary (PRIM) high-temperature specularite component of Henry et al. (1977, Table 1).
+>>>>>>>>>>
+tab delimited	samples
+sample	site	height	method_codes	citations
+NS4	2	-17	FS-H:SO-NO	This study
+NS5	2	-17	FS-H:SO-NO	This study
+NS6	2	-17	FS-H:SO-NO	This study
+NS7	3	9	FS-H:SO-NO	This study
+NS9	3	9	FS-H:SO-NO	This study
+NS10	4	21	FS-H:SO-NO	This study
+NS11	4	21	FS-H:SO-NO	This study
+NS12	4	21	FS-H:SO-NO	This study
+NS13	4	21	FS-H:SO-NO	This study
+NS14	5	52	FS-H:SO-NO	This study
+NS15	5	52	FS-H:SO-NO	This study
+NS16	5	52	FS-H:SO-NO	This study
+NS17	5	52	FS-H:SO-NO	This study
+NS18	6	84	FS-H:SO-NO	This study
+NS19	6	84	FS-H:SO-NO	This study
+NS20	6	84	FS-H:SO-NO	This study
+NS21	7	-47	FS-H:SO-NO	This study
+NS23	7	-47	FS-H:SO-NO	This study
+NS24	7	-47	FS-H:SO-NO	This study
+NS25	7	-47	FS-H:SO-NO	This study
+NS26	8	-65	FS-H:SO-NO	This study
+NS27	8	-65	FS-H:SO-NO	This study
+NS28	8	-65	FS-H:SO-NO	This study
+NS29	8	-65	FS-H:SO-NO	This study
+NS30	9	-81	FS-H:SO-NO	This study
+NS31	9	-81	FS-H:SO-NO	This study
+NS32	9	-81	FS-H:SO-NO	This study
+NS33	9	-81	FS-H:SO-NO	This study
+NS35	10	-122	FS-H:SO-NO	This study
+NS37	11	-138	FS-H:SO-NO	This study
+NS38	11	-138	FS-H:SO-NO	This study
+F1	12	486	FS-H:SO-NO	This study
+F2	12	486	FS-H:SO-NO	This study
+F4	12	486	FS-H:SO-NO	This study
+13X	13	515	FS-H:SO-NO	This study
+13Y	13	515	FS-H:SO-NO	This study
+F16	13	515	FS-H:SO-NO	This study
+F17	13	515	FS-H:SO-NO	This study
+14V	14	535	FS-H:SO-NO	This study
+14X	14	535	FS-H:SO-NO	This study
+14Y	14	535	FS-H:SO-NO	This study
+F10	14	535	FS-H:SO-NO	This study
+F5	14	535	FS-H:SO-NO	This study
+F6	14	535	FS-H:SO-NO	This study
+F7	14	535	FS-H:SO-NO	This study
+F8	14	535	FS-H:SO-NO	This study
+F9	14	535	FS-H:SO-NO	This study
+15X	15	557	FS-H:SO-NO	This study
+15Y	15	557	FS-H:SO-NO	This study
+F18	15	557	FS-H:SO-NO	This study
+F19	15	557	FS-H:SO-NO	This study
+F20	15	557	FS-H:SO-NO	This study
+F21	15	557	FS-H:SO-NO	This study
+F22	15	557	FS-H:SO-NO	This study
+F23	15	557	FS-H:SO-NO	This study
+F24	15	557	FS-H:SO-NO	This study
+16X	16	612	FS-H:SO-NO	This study
+16Z	16	612	FS-H:SO-NO	This study
+F11	16	612	FS-H:SO-NO	This study
+F12	16	612	FS-H:SO-NO	This study
+F13	16	612	FS-H:SO-NO	This study
+F14	16	612	FS-H:SO-NO	This study
+F15	16	612	FS-H:SO-NO	This study
+F25	17	667	FS-H:SO-NO	This study
+F26	17	667	FS-H:SO-NO	This study
+F27	17	667	FS-H:SO-NO	This study
+F28	17	667	FS-H:SO-NO	This study
+18A	18	407	FS-H:SO-NO	This study
+18B	18	407	FS-H:SO-NO	This study
+18W	18	407	FS-H:SO-NO	This study
+18X	18	407	FS-H:SO-NO	This study
+18Y	18	407	FS-H:SO-NO	This study
+18Z	18	407	FS-H:SO-NO	This study
+19A	19	271	FS-H:SO-NO	This study
+19B	19	271	FS-H:SO-NO	This study
+19C	19	271	FS-H:SO-NO	This study
+19D	19	271	FS-H:SO-NO	This study
+20A	20	579	FS-H:SO-NO	This study
+20B	20	579	FS-H:SO-NO	This study
+20C	20	579	FS-H:SO-NO	This study
+20D	20	579	FS-H:SO-NO	This study
+21A	21	594	FS-H:SO-NO	This study
+21B	21	594	FS-H:SO-NO	This study
+21C	21	594	FS-H:SO-NO	This study
+21D	21	594	FS-H:SO-NO	This study
+22A	22	645	FS-H:SO-NO	This study
+22B	22	645	FS-H:SO-NO	This study
+23A	23	628	FS-H:SO-NO	This study
+23B	23	628	FS-H:SO-NO	This study
+24A	24	615	FS-H:SO-NO	This study
+24B	24	615	FS-H:SO-NO	This study
+24C	24	615	FS-H:SO-NO	This study
+24D	24	615	FS-H:SO-NO	This study
+30B	30	-183	FS-H:SO-NO	This study
+31C	31	-167	FS-H:SO-NO	This study
+32A	32	-137	FS-H:SO-NO	This study
+32B	32	-137	FS-H:SO-NO	This study
+32C	32	-137	FS-H:SO-NO	This study
+32D	32	-137	FS-H:SO-NO	This study
+33A	33	-100	FS-H:SO-NO	This study
+33B	33	-100	FS-H:SO-NO	This study
+33C	33	-100	FS-H:SO-NO	This study
+33D	33	-100	FS-H:SO-NO	This study
+34A	34	28	FS-H:SO-NO	This study
+34B	34	28	FS-H:SO-NO	This study
+34C	34	28	FS-H:SO-NO	This study
+34D	34	28	FS-H:SO-NO	This study
+34X	34	28	FS-H:SO-NO	This study
+34Y	34	28	FS-H:SO-NO	This study
+34Z	34	28	FS-H:SO-NO	This study
+35A	35	73	FS-H:SO-NO	This study
+35B	35	73	FS-H:SO-NO	This study
+35C	35	73	FS-H:SO-NO	This study
+2a	40	15	FS-H:SO-NO	This study
+2b	40	15	FS-H:SO-NO	This study
+2c	40	15	FS-H:SO-NO	This study
+2d	40	15	FS-H:SO-NO	This study
+3a	41	-200	FS-H:SO-NO	This study
+3b	41	-200	FS-H:SO-NO	This study
+3c	41	-200	FS-H:SO-NO	This study
+3d	41	-200	FS-H:SO-NO	This study
+>>>>>>>>>>
+tab delimited	specimens
+specimen	sample	result_quality	method_codes	citations	dir_tilt_correction	dir_dec	dir_inc	dir_comp	dir_n_comps	dir_polarity	dir_nrm_origin	int_corr	description
+35a	NS35	g	DE-BFL:LP-DIR-T	Henry1977	0	272.1	12.5	PRIM	1	n	p	u	Nonesuch shale
+35a	NS35	g	DE-BFL:LP-DIR-T	Henry1977	100	261.9	21.7	PRIM	1	n	p	u	Nonesuch shale
+37a	NS37	g	DE-BFL:LP-DIR-T	Henry1977	0	271.7	-16	PRIM	1	n	p	u	Nonesuch shale
+37a	NS37	g	DE-BFL:LP-DIR-T	Henry1977	100	273.5	-4.9	PRIM	1	n	p	u	Nonesuch shale
+38a	NS38	g	DE-BFL:LP-DIR-T	Henry1977	0	281.7	-16	PRIM	1	n	p	u	Nonesuch shale
+38a	NS38	g	DE-BFL:LP-DIR-T	Henry1977	100	282.2	2.7	PRIM	1	n	p	u	Nonesuch shale
+38b	NS38	g	DE-BFL:LP-DIR-T	Henry1977	0	283.8	-18.5	PRIM	1	n	p	u	Nonesuch shale
+38b	NS38	g	DE-BFL:LP-DIR-T	Henry1977	100	284.4	0.3	PRIM	1	n	p	u	Nonesuch shale
+F1	F1	g	DE-BFL:LP-DIR-T	Henry1977	0	270.7	-19.6	PRIM	1	n	p	u	Freda sandstone
+F1	F1	g	DE-BFL:LP-DIR-T	Henry1977	100	267.7	-7.9	PRIM	1	n	p	u	Freda sandstone
+F2	F2	g	DE-BFL:LP-DIR-T	Henry1977	0	276.4	-16.2	PRIM	2	n	p	u	Freda sandstone
+F2	F2	g	DE-BFL:LP-DIR-T	Henry1977	100	268.1	-4.5	PRIM	2	n	p	u	Freda sandstone
+F2	F2	g	DE-BFL:LP-DIR-T	Henry1977	0	284.6	-14.5	SEC	2	n	p	u	Freda sandstone
+F2	F2	g	DE-BFL:LP-DIR-T	Henry1977	100	281.9	-6	SEC	2	n	p	u	Freda sandstone
+F4	F4	g	DE-BFL:LP-DIR-T	Henry1977	0	272.4	-10.2	PRIM	1	n	p	u	Freda sandstone
+F4	F4	g	DE-BFL:LP-DIR-T	Henry1977	100	271.4	1	PRIM	1	n	p	u	Freda sandstone
+13X	13X	g	DE-BFL:LP-DIR-T	Henry1977	0	259.9	0.2	PRIM	1	n	p	u	Freda sandstone
+13X	13X	g	DE-BFL:LP-DIR-T	Henry1977	100	260.7	-10.7	PRIM	1	n	p	u	Freda sandstone
+13Y	13Y	g	DE-BFL:LP-DIR-T	Henry1977	0	259.9	-0.6	PRIM	1	n	p	u	Freda sandstone
+13Y	13Y	g	DE-BFL:LP-DIR-T	Henry1977	100	260.8	-11.5	PRIM	1	n	p	u	Freda sandstone
+F16	F16	g	DE-BFL:LP-DIR-T	Henry1977	0	266.9	-13.1	PRIM	2	n	p	u	Freda sandstone
+F16	F16	g	DE-BFL:LP-DIR-T	Henry1977	100	265.4	-4.1	PRIM	2	n	p	u	Freda sandstone
+F16	F16	g	DE-BFL:LP-DIR-T	Henry1977	0	284.8	-20.5	SEC	2	n	p	u	Freda sandstone
+F16	F16	g	DE-BFL:LP-DIR-T	Henry1977	100	281.2	-13.9	SEC	2	n	p	u	Freda sandstone
+F17	F17	g	DE-BFL:LP-DIR-T	Henry1977	0	266.9	-13.1	PRIM	2	n	p	u	Freda sandstone
+F17	F17	g	DE-BFL:LP-DIR-T	Henry1977	100	265.5	-3.5	PRIM	2	n	p	u	Freda sandstone
+F17	F17	g	DE-BFL:LP-DIR-T	Henry1977	0	283.1	-20.6	SEC	2	n	p	u	Freda sandstone
+F17	F17	g	DE-BFL:LP-DIR-T	Henry1977	100	279.6	-13.7	SEC	2	n	p	u	Freda sandstone
+14V	14V	g	DE-BFL:LP-DIR-T	Henry1977	0	268.6	-3.4	PRIM	1	n	p	u	Freda sandstone
+14V	14V	g	DE-BFL:LP-DIR-T	Henry1977	100	268.8	6	PRIM	1	n	p	u	Freda sandstone
+14X	14X	g	DE-BFL:LP-DIR-T	Henry1977	0	275.2	-4.6	PRIM	1	n	p	u	Freda sandstone
+14X	14X	g	DE-BFL:LP-DIR-T	Henry1977	100	275.1	3.7	PRIM	1	n	p	u	Freda sandstone
+14Y	14Y	g	DE-BFL:LP-DIR-T	Henry1977	0	271.9	-2.5	PRIM	1	n	p	u	Freda sandstone
+14Y	14Y	g	DE-BFL:LP-DIR-T	Henry1977	100	272.3	6.3	PRIM	1	n	p	u	Freda sandstone
+F10	F10	g	DE-BFL:LP-DIR-T	Henry1977	0	267	-11.4	PRIM	2	n	p	u	Freda sandstone
+F10	F10	g	DE-BFL:LP-DIR-T	Henry1977	100	265.9	-1.8	PRIM	2	n	p	u	Freda sandstone
+F10	F10	g	DE-BFL:LP-DIR-T	Henry1977	0	280.8	-16.5	SEC	2	n	p	u	Freda sandstone
+F10	F10	g	DE-BFL:LP-DIR-T	Henry1977	100	278.3	-9.2	SEC	2	n	p	u	Freda sandstone
+F5	F5	g	DE-BFL:LP-DIR-T	Henry1977	0	262.9	-12.7	PRIM	2	n	p	u	Freda sandstone
+F5	F5	g	DE-BFL:LP-DIR-T	Henry1977	100	261.8	-2.4	PRIM	2	n	p	u	Freda sandstone
+F5	F5	g	DE-BFL:LP-DIR-T	Henry1977	0	284.5	-18.7	SEC	2	n	p	u	Freda sandstone
+F5	F5	g	DE-BFL:LP-DIR-T	Henry1977	100	281.3	-12.1	SEC	2	n	p	u	Freda sandstone
+F6	F6	g	DE-BFL:LP-DIR-T	Henry1977	0	265.4	-12.4	PRIM	2	n	p	u	Freda sandstone
+F6	F6	g	DE-BFL:LP-DIR-T	Henry1977	100	264.2	-2.6	PRIM	2	n	p	u	Freda sandstone
+F6	F6	g	DE-BFL:LP-DIR-T	Henry1977	0	282.3	-16.1	SEC	2	n	p	u	Freda sandstone
+F6	F6	g	DE-BFL:LP-DIR-T	Henry1977	100	279.8	-9.1	SEC	2	n	p	u	Freda sandstone
+F7	F7	g	DE-BFL:LP-DIR-T	Henry1977	0	269.8	-11.4	PRIM	1	n	p	u	Freda sandstone
+F7	F7	g	DE-BFL:LP-DIR-T	Henry1977	100	268.7	-2.3	PRIM	1	n	p	u	Freda sandstone
+F8	F8	g	DE-BFL:LP-DIR-T	Henry1977	0	264.7	-13.8	PRIM	1	n	p	u	Freda sandstone
+F8	F8	g	DE-BFL:LP-DIR-T	Henry1977	100	263.3	-3.8	PRIM	1	n	p	u	Freda sandstone
+F9	F9	g	DE-BFL:LP-DIR-T	Henry1977	0	265.8	-14	PRIM	2	n	p	u	Freda sandstone
+F9	F9	g	DE-BFL:LP-DIR-T	Henry1977	100	264.4	-4.2	PRIM	2	n	p	u	Freda sandstone
+F9	F9	g	DE-BFL:LP-DIR-T	Henry1977	0	288.9	-16.5	SEC	2	n	p	u	Freda sandstone
+F9	F9	g	DE-BFL:LP-DIR-T	Henry1977	100	286.4	-9.2	SEC	2	n	p	u	Freda sandstone
+15X	15X	g	DE-BFL:LP-DIR-T	Henry1977	0	260	-12.5	PRIM	1	n	p	u	Freda sandstone
+15X	15X	g	DE-BFL:LP-DIR-T	Henry1977	100	259	-1.9	PRIM	1	n	p	u	Freda sandstone
+15Y	15Y	g	DE-BFL:LP-DIR-T	Henry1977	0	259.1	-11.2	PRIM	2	n	p	u	Freda sandstone
+15Y	15Y	g	DE-BFL:LP-DIR-T	Henry1977	100	258.3	-0.5	PRIM	2	n	p	u	Freda sandstone
+15Y	15Y	g	DE-BFL:LP-DIR-T	Henry1977	0	285.7	-12.1	SEC	2	n	p	u	Freda sandstone
+15Y	15Y	g	DE-BFL:LP-DIR-T	Henry1977	100	283.8	-5.9	SEC	2	n	p	u	Freda sandstone
+F18	F18	g	DE-BFL:LP-DIR-T	Henry1977	0	264.3	-11.2	PRIM	2	n	p	u	Freda sandstone
+F18	F18	g	DE-BFL:LP-DIR-T	Henry1977	100	263.4	-1.2	PRIM	2	n	p	u	Freda sandstone
+F18	F18	g	DE-BFL:LP-DIR-T	Henry1977	0	277.8	-18.1	SEC	2	n	p	u	Freda sandstone
+F18	F18	g	DE-BFL:LP-DIR-T	Henry1977	100	275.1	-10.2	SEC	2	n	p	u	Freda sandstone
+F19	F19	g	DE-BFL:LP-DIR-T	Henry1977	0	263.9	-11.3	PRIM	2	n	p	u	Freda sandstone
+F19	F19	g	DE-BFL:LP-DIR-T	Henry1977	100	262.9	-1.2	PRIM	2	n	p	u	Freda sandstone
+F19	F19	g	DE-BFL:LP-DIR-T	Henry1977	0	280.6	-22.8	SEC	2	n	p	u	Freda sandstone
+F19	F19	g	DE-BFL:LP-DIR-T	Henry1977	100	276.9	-15.3	SEC	2	n	p	u	Freda sandstone
+F20	F20	g	DE-BFL:LP-DIR-T	Henry1977	0	264.2	-12.3	PRIM	1	n	p	u	Freda sandstone
+F20	F20	g	DE-BFL:LP-DIR-T	Henry1977	100	263.1	-2.2	PRIM	1	n	p	u	Freda sandstone
+F21	F21	g	DE-BFL:LP-DIR-T	Henry1977	0	266.4	-22.2	PRIM	2	n	p	u	Freda sandstone
+F21	F21	g	DE-BFL:LP-DIR-T	Henry1977	100	263.6	-12.4	PRIM	2	n	p	u	Freda sandstone
+F21	F21	g	DE-BFL:LP-DIR-T	Henry1977	0	276.2	-20.6	SEC	2	n	p	u	Freda sandstone
+F21	F21	g	DE-BFL:LP-DIR-T	Henry1977	100	273.1	-12.4	SEC	2	n	p	u	Freda sandstone
+F22	F22	g	DE-BFL:LP-DIR-T	Henry1977	0	265.6	-25.4	PRIM	1	n	p	u	Freda sandstone
+F22	F22	g	DE-BFL:LP-DIR-T	Henry1977	100	262.3	-15.4	PRIM	1	n	p	u	Freda sandstone
+F23	F23	g	DE-BFL:LP-DIR-T	Henry1977	0	264.3	-24.9	PRIM	1	n	p	u	Freda sandstone
+F23	F23	g	DE-BFL:LP-DIR-T	Henry1977	100	261.3	-14.8	PRIM	1	n	p	u	Freda sandstone
+F24	F24	g	DE-BFL:LP-DIR-T	Henry1977	0	263.6	-21.8	PRIM	1	n	p	u	Freda sandstone
+F24	F24	g	DE-BFL:LP-DIR-T	Henry1977	100	261.1	-11.5	PRIM	1	n	p	u	Freda sandstone
+16X	16X	g	DE-BFL:LP-DIR-T	Henry1977	0	275.7	2.8	PRIM	1	n	p	u	Freda sandstone
+16X	16X	g	DE-BFL:LP-DIR-T	Henry1977	100	277.1	11.2	PRIM	1	n	p	u	Freda sandstone
+16Z	16Z	b	DE-BFL:LP-DIR-T	Henry1977	0	293.7	-22.1	SEC	1	n	p	u	Freda sandstone
+16Z	16Z	b	DE-BFL:LP-DIR-T	Henry1977	100	289	-16.9	SEC	1	n	p	u	Freda sandstone
+F11	F11	g	DE-BFL:LP-DIR-T	Henry1977	0	278.6	1.3	PRIM	2	n	p	u	Freda sandstone
+F11	F11	g	DE-BFL:LP-DIR-T	Henry1977	100	279.7	9.1	PRIM	2	n	p	u	Freda sandstone
+F11	F11	g	DE-BFL:LP-DIR-T	Henry1977	0	281.2	-15.3	SEC	2	n	p	u	Freda sandstone
+F11	F11	g	DE-BFL:LP-DIR-T	Henry1977	100	278.8	-7.7	SEC	2	n	p	u	Freda sandstone
+F12	F12	g	DE-BFL:LP-DIR-T	Henry1977	0	282.8	-0.7	PRIM	2	n	p	u	Freda sandstone
+F12	F12	g	DE-BFL:LP-DIR-T	Henry1977	100	283.4	6.3	PRIM	2	n	p	u	Freda sandstone
+F12	F12	g	DE-BFL:LP-DIR-T	Henry1977	0	288	-9.7	SEC	2	n	p	u	Freda sandstone
+F12	F12	g	DE-BFL:LP-DIR-T	Henry1977	100	286.5	-3.6	SEC	2	n	p	u	Freda sandstone
+F13	F13	g	DE-BFL:LP-DIR-T	Henry1977	0	279.9	2.4	PRIM	1	n	p	u	Freda sandstone
+F13	F13	g	DE-BFL:LP-DIR-T	Henry1977	100	281.2	10	PRIM	1	n	p	u	Freda sandstone
+F14	F14	g	DE-BFL:LP-DIR-T	Henry1977	0	280.8	-1.6	PRIM	2	n	p	u	Freda sandstone
+F14	F14	g	DE-BFL:LP-DIR-T	Henry1977	100	281.3	5.9	PRIM	2	n	p	u	Freda sandstone
+F14	F14	g	DE-BFL:LP-DIR-T	Henry1977	0	284.4	-8.6	SEC	2	n	p	u	Freda sandstone
+F14	F14	g	DE-BFL:LP-DIR-T	Henry1977	100	283.3	-1.7	SEC	2	n	p	u	Freda sandstone
+F15	F15	g	DE-BFL:LP-DIR-T	Henry1977	0	282.9	3.6	PRIM	2	n	p	u	Freda sandstone
+F15	F15	g	DE-BFL:LP-DIR-T	Henry1977	100	284.4	10.4	PRIM	2	n	p	u	Freda sandstone
+F15	F15	g	DE-BFL:LP-DIR-T	Henry1977	0	284	-8.9	SEC	2	n	p	u	Freda sandstone
+F15	F15	g	DE-BFL:LP-DIR-T	Henry1977	100	282.9	-1.9	SEC	2	n	p	u	Freda sandstone
+F25	F25	g	DE-BFL:LP-DIR-T	Henry1977	0	289.5	-19.1	PRIM	1	n	p	u	Freda sandstone
+F25	F25	g	DE-BFL:LP-DIR-T	Henry1977	100	286.6	-9.4	PRIM	1	n	p	u	Freda sandstone
+F26	F26	g	DE-BFL:LP-DIR-T	Henry1977	0	290.2	-16.1	PRIM	1	n	p	u	Freda sandstone
+F26	F26	g	DE-BFL:LP-DIR-T	Henry1977	100	287.9	-6.6	PRIM	1	n	p	u	Freda sandstone
+F27	F27	g	DE-BFL:LP-DIR-T	Henry1977	0	281	-21.1	PRIM	1	n	p	u	Freda sandstone
+F27	F27	g	DE-BFL:LP-DIR-T	Henry1977	100	280.6	-9.5	PRIM	1	n	p	u	Freda sandstone
+F28	F28	g	DE-BFL:LP-DIR-T	Henry1977	0	294	-18.9	PRIM	1	n	p	u	Freda sandstone
+F28	F28	g	DE-BFL:LP-DIR-T	Henry1977	100	290.9	-10	PRIM	1	n	p	u	Freda sandstone
+18A	18A	g	DE-BFL:LP-DIR-T	Henry1977	0	277.9	-7.3	PRIM	1	n	p	u	Freda sandstone
+18A	18A	g	DE-BFL:LP-DIR-T	Henry1977	100	277.5	3.3	PRIM	1	n	p	u	Freda sandstone
+18B	18B	g	DE-BFL:LP-DIR-T	Henry1977	0	266.9	-8.8	PRIM	1	n	p	u	Freda sandstone
+18B	18B	g	DE-BFL:LP-DIR-T	Henry1977	100	266.4	4.1	PRIM	1	n	p	u	Freda sandstone
+18W	18W	g	DE-BFL:LP-DIR-T	Henry1977	0	278.4	-11.6	PRIM	1	n	p	u	Freda sandstone
+18W	18W	g	DE-BFL:LP-DIR-T	Henry1977	100	276.9	-1	PRIM	1	n	p	u	Freda sandstone
+18X	18X	g	DE-BFL:LP-DIR-T	Henry1977	0	281	-19	PRIM	2	n	p	u	Freda sandstone
+18X	18X	g	DE-BFL:LP-DIR-T	Henry1977	100	277.6	-8.8	PRIM	2	n	p	u	Freda sandstone
+18X	18X	g	DE-BFL:LP-DIR-T	Henry1977	0	291.4	-25.5	SEC	2	n	p	u	Freda sandstone
+18X	18X	g	DE-BFL:LP-DIR-T	Henry1977	100	285.4	-17.6	SEC	2	n	p	u	Freda sandstone
+18Y	18Y	g	DE-BFL:LP-DIR-T	Henry1977	0	270.5	-21.6	PRIM	1	n	p	u	Freda sandstone
+18Y	18Y	g	DE-BFL:LP-DIR-T	Henry1977	100	267.3	-9.1	PRIM	1	n	p	u	Freda sandstone
+18Z	18Z	b	DE-BFL:LP-DIR-T	Henry1977	0	101.3	-0.8	PRIM	1	n	p	u	Freda sandstone
+18Z	18Z	b	DE-BFL:LP-DIR-T	Henry1977	100	103.9	1.9	PRIM	1	n	p	u	Freda sandstone
+19A	19A	g	DE-BFL:LP-DIR-T	Henry1977	0	291.4	-14.9	PRIM	2	n	p	u	Freda sandstone
+19A	19A	g	DE-BFL:LP-DIR-T	Henry1977	100	288.9	-9.7	PRIM	2	n	p	u	Freda sandstone
+19A	19A	g	DE-BFL:LP-DIR-T	Henry1977	0	294.9	-25.8	SEC	2	n	p	u	Freda sandstone
+19A	19A	g	DE-BFL:LP-DIR-T	Henry1977	100	289.9	-20.9	SEC	2	n	p	u	Freda sandstone
+19B	19B	g	DE-BFL:LP-DIR-T	Henry1977	0	292.1	-13.1	PRIM	2	n	p	u	Freda sandstone
+19B	19B	g	DE-BFL:LP-DIR-T	Henry1977	100	289.9	-8	PRIM	2	n	p	u	Freda sandstone
+19B	19B	g	DE-BFL:LP-DIR-T	Henry1977	0	291.6	-23.1	SEC	2	n	p	u	Freda sandstone
+19B	19B	g	DE-BFL:LP-DIR-T	Henry1977	100	287.4	-17.7	SEC	2	n	p	u	Freda sandstone
+19C	19C	g	DE-BFL:LP-DIR-T	Henry1977	0	291.5	-10.7	PRIM	2	n	p	u	Freda sandstone
+19C	19C	g	DE-BFL:LP-DIR-T	Henry1977	100	289.9	-5.5	PRIM	2	n	p	u	Freda sandstone
+19C	19C	g	DE-BFL:LP-DIR-T	Henry1977	0	297.2	-16.7	SEC	2	n	p	u	Freda sandstone
+19C	19C	g	DE-BFL:LP-DIR-T	Henry1977	100	294.1	-12.5	SEC	2	n	p	u	Freda sandstone
+19D	19D	g	DE-BFL:LP-DIR-T	Henry1977	0	288.7	-16.5	PRIM	1	n	p	u	Freda sandstone
+19D	19D	g	DE-BFL:LP-DIR-T	Henry1977	100	286	-10.6	PRIM	1	n	p	u	Freda sandstone
+NS4	NS4	g	DE-BFL:LP-DIR-T	Henry1977	0	278.5	-4.2	PRIM	1	n	p	u	Nonesuch shale
+NS4	NS4	g	DE-BFL:LP-DIR-T	Henry1977	100	278.1	9.6	PRIM	1	n	p	u	Nonesuch shale
+NS5	NS5	g	DE-BFL:LP-DIR-T	Henry1977	0	283.6	0.1	PRIM	1	n	p	u	Nonesuch shale
+NS5	NS5	g	DE-BFL:LP-DIR-T	Henry1977	100	282.4	14.7	PRIM	1	n	p	u	Nonesuch shale
+NS6	NS6	g	DE-BFL:LP-DIR-T	Henry1977	0	279.4	4	PRIM	1	n	p	u	Nonesuch shale
+NS6	NS6	g	DE-BFL:LP-DIR-T	Henry1977	100	277.8	17.8	PRIM	1	n	p	u	Nonesuch shale
+20A	20A	g	DE-BFL:LP-DIR-T	Henry1977	0	262.5	-11	PRIM	2	n	p	u	Freda sandstone
+20A	20A	g	DE-BFL:LP-DIR-T	Henry1977	100	261.7	0.2	PRIM	2	n	p	u	Freda sandstone
+20A	20A	g	DE-BFL:LP-DIR-T	Henry1977	0	277.5	-21.9	SEC	2	n	p	u	Freda sandstone
+20A	20A	g	DE-BFL:LP-DIR-T	Henry1977	100	274.1	-13	SEC	2	n	p	u	Freda sandstone
+20B	20B	g	DE-BFL:LP-DIR-T	Henry1977	0	259	-10.6	PRIM	1	n	p	u	Freda sandstone
+20B	20B	g	DE-BFL:LP-DIR-T	Henry1977	100	258.3	1.1	PRIM	1	n	p	u	Freda sandstone
+20C	20C	g	DE-BFL:LP-DIR-T	Henry1977	0	275.8	-13.3	PRIM	2	n	p	u	Freda sandstone
+20C	20C	g	DE-BFL:LP-DIR-T	Henry1977	100	274.1	-4.2	PRIM	2	n	p	u	Freda sandstone
+20C	20C	g	DE-BFL:LP-DIR-T	Henry1977	0	267.7	-31.1	SEC	2	n	p	u	Freda sandstone
+20C	20C	g	DE-BFL:LP-DIR-T	Henry1977	100	263.3	-20.4	SEC	2	n	p	u	Freda sandstone
+20D	20D	g	DE-BFL:LP-DIR-T	Henry1977	0	276.6	-14.7	PRIM	1	n	p	u	Freda sandstone
+20D	20D	g	DE-BFL:LP-DIR-T	Henry1977	100	274.7	-5.7	PRIM	1	n	p	u	Freda sandstone
+21A	21A	g	DE-BFL:LP-DIR-T	Henry1977	0	265.6	-19.3	PRIM	1	n	p	u	Freda sandstone
+21A	21A	g	DE-BFL:LP-DIR-T	Henry1977	100	263.2	-10.5	PRIM	1	n	p	u	Freda sandstone
+21B	21B	g	DE-BFL:LP-DIR-T	Henry1977	0	265.8	-19.2	PRIM	1	n	p	u	Freda sandstone
+21B	21B	g	DE-BFL:LP-DIR-T	Henry1977	100	263.4	-10.4	PRIM	1	n	p	u	Freda sandstone
+21C	21C	g	DE-BFL:LP-DIR-T	Henry1977	0	266.6	-21.8	PRIM	1	n	p	u	Freda sandstone
+21C	21C	g	DE-BFL:LP-DIR-T	Henry1977	100	263.7	-13.1	PRIM	1	n	p	u	Freda sandstone
+21D	21D	g	DE-BFL:LP-DIR-T	Henry1977	0	269.6	-21.8	PRIM	1	n	p	u	Freda sandstone
+21D	21D	g	DE-BFL:LP-DIR-T	Henry1977	100	266.6	-13.6	PRIM	1	n	p	u	Freda sandstone
+22A	22A	g	DE-BFL:LP-DIR-T	Henry1977	0	254.7	-19.1	PRIM	1	n	p	u	Freda sandstone
+22A	22A	g	DE-BFL:LP-DIR-T	Henry1977	100	253.5	-6.7	PRIM	1	n	p	u	Freda sandstone
+22B	22B	g	DE-BFL:LP-DIR-T	Henry1977	0	257.2	-17.1	PRIM	1	n	p	u	Freda sandstone
+22B	22B	g	DE-BFL:LP-DIR-T	Henry1977	100	256.1	-4.9	PRIM	1	n	p	u	Freda sandstone
+23A	23A	g	DE-BFL:LP-DIR-T	Henry1977	0	269.1	13.3	PRIM	2	n	p	u	Freda sandstone
+23A	23A	g	DE-BFL:LP-DIR-T	Henry1977	100	271	16	PRIM	2	n	p	u	Freda sandstone
+23A	23A	g	DE-BFL:LP-DIR-T	Henry1977	0	272	-10.3	SEC	2	n	p	u	Freda sandstone
+23A	23A	g	DE-BFL:LP-DIR-T	Henry1977	100	270.8	-7.7	SEC	2	n	p	u	Freda sandstone
+23B	23B	g	DE-BFL:LP-DIR-T	Henry1977	0	271.1	14.4	PRIM	2	n	p	u	Freda sandstone
+23B	23B	g	DE-BFL:LP-DIR-T	Henry1977	100	273.2	16.9	PRIM	2	n	p	u	Freda sandstone
+23B	23B	g	DE-BFL:LP-DIR-T	Henry1977	0	278	-11.4	SEC	2	n	p	u	Freda sandstone
+23B	23B	g	DE-BFL:LP-DIR-T	Henry1977	100	276.6	-9.6	SEC	2	n	p	u	Freda sandstone
+24A	24A	g	DE-BFL:LP-DIR-T	Henry1977	0	266.7	-4.4	PRIM	2	n	p	u	Freda sandstone
+24A	24A	g	DE-BFL:LP-DIR-T	Henry1977	100	267.1	8.9	PRIM	2	n	p	u	Freda sandstone
+24A	24A	g	DE-BFL:LP-DIR-T	Henry1977	0	281.6	-14	SEC	2	n	p	u	Freda sandstone
+24A	24A	g	DE-BFL:LP-DIR-T	Henry1977	100	279.4	-3.7	SEC	2	n	p	u	Freda sandstone
+24B	24B	g	DE-BFL:LP-DIR-T	Henry1977	0	263.4	4.3	PRIM	2	n	p	u	Freda sandstone
+24B	24B	g	DE-BFL:LP-DIR-T	Henry1977	100	265.5	18.1	PRIM	2	n	p	u	Freda sandstone
+24B	24B	g	DE-BFL:LP-DIR-T	Henry1977	0	282.1	-10.9	SEC	2	n	p	u	Freda sandstone
+24B	24B	g	DE-BFL:LP-DIR-T	Henry1977	100	280.6	-0.9	SEC	2	n	p	u	Freda sandstone
+24C	24C	g	DE-BFL:LP-DIR-T	Henry1977	0	264.3	-5.4	PRIM	2	n	p	u	Freda sandstone
+24C	24C	g	DE-BFL:LP-DIR-T	Henry1977	100	264.6	8.4	PRIM	2	n	p	u	Freda sandstone
+24C	24C	g	DE-BFL:LP-DIR-T	Henry1977	0	292.7	-6.4	SEC	2	n	p	u	Freda sandstone
+24C	24C	g	DE-BFL:LP-DIR-T	Henry1977	100	291.9	0.7	SEC	2	n	p	u	Freda sandstone
+24D	24D	g	DE-BFL:LP-DIR-T	Henry1977	0	268.2	4.3	PRIM	2	n	p	u	Freda sandstone
+24D	24D	g	DE-BFL:LP-DIR-T	Henry1977	100	270.5	17.1	PRIM	2	n	p	u	Freda sandstone
+24D	24D	g	DE-BFL:LP-DIR-T	Henry1977	0	276.4	-15.7	SEC	2	n	p	u	Freda sandstone
+24D	24D	g	DE-BFL:LP-DIR-T	Henry1977	100	274	-4.3	SEC	2	n	p	u	Freda sandstone
+NS7	NS7	g	DE-BFL:LP-DIR-T	Henry1977	0	280	-12.1	PRIM	2	n	p	u	Freda sandstone
+NS7	NS7	g	DE-BFL:LP-DIR-T	Henry1977	100	280.7	3.6	PRIM	2	n	p	u	Freda sandstone
+NS7	NS7	g	DE-BFL:LP-DIR-T	Henry1977	0	274	-23.7	SEC	2	n	p	u	Freda sandstone
+NS7	NS7	g	DE-BFL:LP-DIR-T	Henry1977	100	277	-8.8	SEC	2	n	p	u	Freda sandstone
+NS9	NS9	g	DE-BFL:LP-DIR-T	Henry1977	0	278.1	-13.3	PRIM	2	n	p	u	Freda sandstone
+NS9	NS9	g	DE-BFL:LP-DIR-T	Henry1977	100	279	2.1	PRIM	2	n	p	u	Freda sandstone
+NS9	NS9	g	DE-BFL:LP-DIR-T	Henry1977	0	286.7	-25	SEC	2	n	p	u	Freda sandstone
+NS9	NS9	g	DE-BFL:LP-DIR-T	Henry1977	100	288.7	-8.3	SEC	2	n	p	u	Freda sandstone
+30B	30B	g	DE-BFL:LP-DIR-T	Henry1977	0	263.4	2.4	PRIM	1	n	p	u	Nonesuch shale
+30B	30B	g	DE-BFL:LP-DIR-T	Henry1977	100	265.2	9	PRIM	1	n	p	u	Nonesuch shale
+31C	31C	g	DE-BFL:LP-DIR-T	Henry1977	0	281.6	2.3	PRIM	1	n	p	u	Nonesuch shale
+31C	31C	g	DE-BFL:LP-DIR-T	Henry1977	100	281.6	-2.2	PRIM	1	n	p	u	Nonesuch shale
+32A	32A	g	DE-BFL:LP-DIR-T	Henry1977	0	272.1	12.5	PRIM	1	n	p	u	Nonesuch shale
+32A	32A	g	DE-BFL:LP-DIR-T	Henry1977	100	275.6	9.3	PRIM	1	n	p	u	Nonesuch shale
+32B	32B	b	DE-BFL:LP-DIR-T	Henry1977	0	295.5	38	NRM	1	n	p	u	Nonesuch shale
+32C	32C	b	DE-BFL:LP-DIR-T	Henry1977	0	296.5	34.5	NRM	1	n	p	u	Nonesuch shale
+32D	32D	b	DE-BFL:LP-DIR-T	Henry1977	0	110.6	52.8	NRM	1	n	p	u	Nonesuch shale
+33A	33A	g	DE-BFL:LP-DIR-T	Henry1977	0	275.6	29.1	PRIM	1	n	p	u	Nonesuch shale
+33A	33A	g	DE-BFL:LP-DIR-T	Henry1977	100	285.9	24.9	PRIM	1	n	p	u	Nonesuch shale
+33B	33B	g	DE-BFL:LP-DIR-T	Henry1977	0	280.9	33.3	PRIM	1	n	p	u	Nonesuch shale
+33B	33B	g	DE-BFL:LP-DIR-T	Henry1977	100	292.2	27.1	PRIM	1	n	p	u	Nonesuch shale
+33C	33C	g	DE-BFL:LP-DIR-T	Henry1977	0	276.3	34.8	PRIM	1	n	p	u	Nonesuch shale
+33C	33C	g	DE-BFL:LP-DIR-T	Henry1977	100	288.9	30	PRIM	1	n	p	u	Nonesuch shale
+33D	33D	g	DE-BFL:LP-DIR-T	Henry1977	0	281.9	26.5	PRIM	1	n	p	u	Nonesuch shale
+33D	33D	g	DE-BFL:LP-DIR-T	Henry1977	100	290.4	20.5	PRIM	1	n	p	u	Nonesuch shale
+34A	34A	g	DE-BFL:LP-DIR-T	Henry1977	0	253.7	1.2	PRIM	1	n	p	u	Freda sandstone
+34A	34A	g	DE-BFL:LP-DIR-T	Henry1977	100	253.8	0.4	PRIM	1	n	p	u	Freda sandstone
+34B	34B	g	DE-BFL:LP-DIR-T	Henry1977	0	250.8	0.8	PRIM	1	n	p	u	Freda sandstone
+34B	34B	g	DE-BFL:LP-DIR-T	Henry1977	100	250.9	0.5	PRIM	1	n	p	u	Freda sandstone
+34C	34C	g	DE-BFL:LP-DIR-T	Henry1977	0	251	0.9	PRIM	1	n	p	u	Freda sandstone
+34C	34C	g	DE-BFL:LP-DIR-T	Henry1977	100	251.1	0.5	PRIM	1	n	p	u	Freda sandstone
+34D	34D	g	DE-BFL:LP-DIR-T	Henry1977	0	251.6	1.9	PRIM	1	n	p	u	Freda sandstone
+34D	34D	g	DE-BFL:LP-DIR-T	Henry1977	100	251.9	1.5	PRIM	1	n	p	u	Freda sandstone
+34X	34X	g	DE-BFL:LP-DIR-T	Henry1977	0	249.6	2.2	PRIM	1	n	p	u	Freda sandstone
+34X	34X	g	DE-BFL:LP-DIR-T	Henry1977	100	249.9	1.4	PRIM	1	n	p	u	Freda sandstone
+34Y	34Y	b	DE-BFL:LP-DIR-T	Henry1977	0	160.3	4.6	NRM	1	n	p	u	Freda sandstone
+34Y	34Y	b	DE-BFL:LP-DIR-T	Henry1977	100	157.7	5.8	NRM	1	n	p	u	Freda sandstone
+34Z	34Z	g	DE-BFL:LP-DIR-T	Henry1977	0	246.7	5.5	PRIM	1	n	p	u	Freda sandstone
+34Z	34Z	g	DE-BFL:LP-DIR-T	Henry1977	100	247.6	5.1	PRIM	1	n	p	u	Freda sandstone
+35A	35A	g	DE-BFL:LP-DIR-T	Henry1977	0	261.1	9.3	PRIM	2	n	p	u	Freda sandstone
+35A	35A	g	DE-BFL:LP-DIR-T	Henry1977	100	261.9	4.6	PRIM	2	n	p	u	Freda sandstone
+35A	35A	g	DE-BFL:LP-DIR-T	Henry1977	0	270.6	0.4	SEC	2	n	p	u	Freda sandstone
+35A	35A	g	DE-BFL:LP-DIR-T	Henry1977	100	270.4	-5.2	SEC	2	n	p	u	Freda sandstone
+35B	35B	g	DE-BFL:LP-DIR-T	Henry1977	0	265.5	10.7	PRIM	2	n	p	u	Freda sandstone
+35B	35B	g	DE-BFL:LP-DIR-T	Henry1977	100	266.4	5.5	PRIM	2	n	p	u	Freda sandstone
+35B	35B	g	DE-BFL:LP-DIR-T	Henry1977	0	267	4.4	SEC	2	n	p	u	Freda sandstone
+35B	35B	g	DE-BFL:LP-DIR-T	Henry1977	100	267.2	-0.9	SEC	2	n	p	u	Freda sandstone
+35C	35C	g	DE-BFL:LP-DIR-T	Henry1977	0	260	10.9	PRIM	1	n	p	u	Freda sandstone
+35C	35C	g	DE-BFL:LP-DIR-T	Henry1977	100	261	6.4	PRIM	1	n	p	u	Freda sandstone
+NS10	NS10	g	DE-BFL:LP-DIR-T	Henry1977	0	286.6	-8.3	PRIM	2	n	p	u	Freda sandstone
+NS10	NS10	g	DE-BFL:LP-DIR-T	Henry1977	100	286.7	5.8	PRIM	2	n	p	u	Freda sandstone
+NS10	NS10	g	DE-BFL:LP-DIR-T	Henry1977	0	285.7	-26	SEC	2	n	p	u	Freda sandstone
+NS10	NS10	g	DE-BFL:LP-DIR-T	Henry1977	100	287.3	-11.9	SEC	2	n	p	u	Freda sandstone
+NS11	NS11	g	DE-BFL:LP-DIR-T	Henry1977	0	284.5	-7.6	PRIM	2	n	p	u	Freda sandstone
+NS11	NS11	g	DE-BFL:LP-DIR-T	Henry1977	100	284.6	6.3	PRIM	2	n	p	u	Freda sandstone
+NS11	NS11	g	DE-BFL:LP-DIR-T	Henry1977	0	282.9	-24.6	SEC	2	n	p	u	Freda sandstone
+NS11	NS11	g	DE-BFL:LP-DIR-T	Henry1977	100	284.7	-10.8	SEC	2	n	p	u	Freda sandstone
+NS12	NS12	g	DE-BFL:LP-DIR-T	Henry1977	0	285.6	-10.9	PRIM	1	n	p	u	Freda sandstone
+NS12	NS12	g	DE-BFL:LP-DIR-T	Henry1977	100	286	3.1	PRIM	1	n	p	u	Freda sandstone
+NS13	NS13	g	DE-BFL:LP-DIR-T	Henry1977	0	284.4	-9.5	PRIM	1	n	p	u	Freda sandstone
+NS13	NS13	g	DE-BFL:LP-DIR-T	Henry1977	100	284.6	4.4	PRIM	1	n	p	u	Freda sandstone
+2a	2a	g	DE-BFL:LP-DIR-T	Henry1977	0	281.1	16.7	PRIM	1	n	p	u	Freda sandstone
+2a	2a	g	DE-BFL:LP-DIR-T	Henry1977	100	285.2	17.2	PRIM	1	n	p	u	Freda sandstone
+2b	2b	g	DE-BFL:LP-DIR-T	Henry1977	0	281.1	25.7	PRIM	1	n	p	u	Freda sandstone
+2b	2b	g	DE-BFL:LP-DIR-T	Henry1977	100	287.7	25.8	PRIM	1	n	p	u	Freda sandstone
+2c	2c	g	DE-BFL:LP-DIR-T	Henry1977	0	284.1	18	PRIM	1	n	p	u	Freda sandstone
+2c	2c	g	DE-BFL:LP-DIR-T	Henry1977	100	288.5	17.7	PRIM	1	n	p	u	Freda sandstone
+2d	2d	g	DE-BFL:LP-DIR-T	Henry1977	0	284.3	15.6	PRIM	1	n	p	u	Freda sandstone
+2d	2d	g	DE-BFL:LP-DIR-T	Henry1977	100	288.1	15.3	PRIM	1	n	p	u	Freda sandstone
+3a	3a	g	DE-BFL:LP-DIR-T	Henry1977	0	281.3	9.3	PRIM	1	n	p	u	Nonesuch shale
+3a	3a	g	DE-BFL:LP-DIR-T	Henry1977	100	284	10.5	PRIM	1	n	p	u	Nonesuch shale
+3b	3b	g	DE-BFL:LP-DIR-T	Henry1977	0	282.5	8.7	PRIM	1	n	p	u	Nonesuch shale
+3b	3b	g	DE-BFL:LP-DIR-T	Henry1977	100	285	9.6	PRIM	1	n	p	u	Nonesuch shale
+3c	3c	g	DE-BFL:LP-DIR-T	Henry1977	0	268.5	7.7	PRIM	2	n	p	u	Nonesuch shale
+3c	3c	g	DE-BFL:LP-DIR-T	Henry1977	100	271.2	12.3	PRIM	2	n	p	u	Nonesuch shale
+3c	3c	g	DE-BFL:LP-DIR-T	Henry1977	0	291.8	-3.9	SEC	2	n	p	u	Nonesuch shale
+3c	3c	g	DE-BFL:LP-DIR-T	Henry1977	100	290.6	-5	SEC	2	n	p	u	Nonesuch shale
+3d	3d	g	DE-BFL:LP-DIR-T	Henry1977	0	283.5	7.4	PRIM	2	n	p	u	Nonesuch shale
+3d	3d	g	DE-BFL:LP-DIR-T	Henry1977	100	285.6	8.1	PRIM	2	n	p	u	Nonesuch shale
+3d	3d	g	DE-BFL:LP-DIR-T	Henry1977	0	290.4	-16.1	SEC	2	n	p	u	Nonesuch shale
+3d	3d	g	DE-BFL:LP-DIR-T	Henry1977	100	285.8	-16.4	SEC	2	n	p	u	Nonesuch shale
+NS14	NS14	g	DE-BFL:LP-DIR-T	Henry1977	0	279.1	-5.4	PRIM	1	n	p	u	Freda sandstone
+NS14	NS14	g	DE-BFL:LP-DIR-T	Henry1977	100	279	8.2	PRIM	1	n	p	u	Freda sandstone
+NS15	NS15	g	DE-BFL:LP-DIR-T	Henry1977	0	283.8	-5.4	PRIM	1	n	p	u	Freda sandstone
+NS15	NS15	g	DE-BFL:LP-DIR-T	Henry1977	100	283.7	8.5	PRIM	1	n	p	u	Freda sandstone
+NS16	NS16	g	DE-BFL:LP-DIR-T	Henry1977	0	291.8	-14.5	PRIM	1	n	p	u	Freda sandstone
+NS16	NS16	g	DE-BFL:LP-DIR-T	Henry1977	100	292.1	-0.1	PRIM	1	n	p	u	Freda sandstone
+NS17	NS17	b	DE-BFL:LP-DIR-T	Henry1977	0	236.8	-10.1	PRIM	1	n	p	u	Freda sandstone
+NS17	NS17	b	DE-BFL:LP-DIR-T	Henry1977	100	238.3	-3.4	PRIM	1	n	p	u	Freda sandstone
+NS18	NS18	g	DE-BFL:LP-DIR-T	Henry1977	0	285.6	-8.1	PRIM	1	n	p	u	Freda sandstone
+NS18	NS18	g	DE-BFL:LP-DIR-T	Henry1977	100	285.5	9	PRIM	1	n	p	u	Freda sandstone
+NS19	NS19	g	DE-BFL:LP-DIR-T	Henry1977	0	288.6	-5.9	PRIM	1	n	p	u	Freda sandstone
+NS19	NS19	g	DE-BFL:LP-DIR-T	Henry1977	100	288.3	11.6	PRIM	1	n	p	u	Freda sandstone
+NS20	NS20	g	DE-BFL:LP-DIR-T	Henry1977	0	272.6	-6	PRIM	1	n	p	u	Freda sandstone
+NS20	NS20	g	DE-BFL:LP-DIR-T	Henry1977	100	272.3	9.1	PRIM	1	n	p	u	Freda sandstone
+NS21	NS21	b	DE-BFL:LP-DIR-T	Henry1977	0	35.4	13.5	PRIM	1	n	p	u	Nonesuch shale
+NS21	NS21	b	DE-BFL:LP-DIR-T	Henry1977	100	40.5	11.3	PRIM	1	n	p	u	Nonesuch shale
+NS23	NS23	b	DE-BFL:LP-DIR-T	Henry1977	0	214.6	-15.3	PRIM	1	n	p	u	Nonesuch shale
+NS23	NS23	b	DE-BFL:LP-DIR-T	Henry1977	100	219.5	-13.6	PRIM	1	n	p	u	Nonesuch shale
+NS24	NS24	g	DE-BFL:LP-DIR-T	Henry1977	0	263.5	-22.6	PRIM	1	n	p	u	Nonesuch shale
+NS24	NS24	g	DE-BFL:LP-DIR-T	Henry1977	100	266.6	-7.3	PRIM	1	n	p	u	Nonesuch shale
+NS25	NS25	b	DE-BFL:LP-DIR-T	Henry1977	0	98.2	-25.8	PRIM	1	n	p	u	Nonesuch shale
+NS25	NS25	b	DE-BFL:LP-DIR-T	Henry1977	100	92.9	-42.9	PRIM	1	n	p	u	Nonesuch shale
+NS26	NS26	g	DE-BFL:LP-DIR-T	Henry1977	0	282.1	-19.9	PRIM	1	n	p	u	Nonesuch shale
+NS26	NS26	g	DE-BFL:LP-DIR-T	Henry1977	100	282.9	-0.7	PRIM	1	n	p	u	Nonesuch shale
+NS27	NS27	g	DE-BFL:LP-DIR-T	Henry1977	0	280.6	-14.9	PRIM	1	n	p	u	Nonesuch shale
+NS27	NS27	g	DE-BFL:LP-DIR-T	Henry1977	100	281.1	4.2	PRIM	1	n	p	u	Nonesuch shale
+NS28	NS28	g	DE-BFL:LP-DIR-T	Henry1977	0	302.3	-26.1	PRIM	1	n	p	u	Nonesuch shale
+NS28	NS28	g	DE-BFL:LP-DIR-T	Henry1977	100	301.6	-6.5	PRIM	1	n	p	u	Nonesuch shale
+NS29	NS29	g	DE-BFL:LP-DIR-T	Henry1977	0	256.1	11.6	PRIM	1	n	p	u	Nonesuch shale
+NS29	NS29	g	DE-BFL:LP-DIR-T	Henry1977	100	251.6	26.5	PRIM	1	n	p	u	Nonesuch shale
+NS29	NS29	g	DE-BFL:LP-DIR-T	Henry1977	0	262.5	16.1	PRIM	1	n	p	u	Nonesuch shale
+NS29	NS29	g	DE-BFL:LP-DIR-T	Henry1977	100	257.4	32.3	PRIM	1	n	p	u	Nonesuch shale
+NS30	NS30	b	DE-BFL:LP-DIR-T	Henry1977	0	293.9	33.8	PRIM	1	n	p	u	Nonesuch shale
+NS30	NS30	b	DE-BFL:LP-DIR-T	Henry1977	100	287.9	51.4	PRIM	1	n	p	u	Nonesuch shale
+NS31	NS31	g	DE-BFL:LP-DIR-T	Henry1977	0	285.9	0.6	PRIM	1	n	p	u	Nonesuch shale
+NS31	NS31	g	DE-BFL:LP-DIR-T	Henry1977	100	284.6	17.5	PRIM	1	n	p	u	Nonesuch shale
+NS32	NS32	g	DE-BFL:LP-DIR-T	Henry1977	0	283.3	-43.8	PRIM	1	n	p	u	Nonesuch shale
+NS32	NS32	g	DE-BFL:LP-DIR-T	Henry1977	100	288.9	-26.8	PRIM	1	n	p	u	Nonesuch shale
+NS33	NS33	g	DE-BFL:LP-DIR-T	Henry1977	0	289.2	-19	PRIM	1	n	p	u	Nonesuch shale
+NS33	NS33	g	DE-BFL:LP-DIR-T	Henry1977	100	290.4	-1.5	PRIM	1	n	p	u	Nonesuch shale
