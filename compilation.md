@@ -142,7 +142,7 @@ Where the directional distribution of a unit permits it, *f* is determined from 
 | [Jacobsville Formation](pole_notebooks/990_Jacobsville.ipynb) | 990 | E/I (Tauxe & Kent, 2004) | 0.64 (0.51&ndash;0.83) | 183.4 | -16.9 | 4.1 | 3.1 | -5.1 | -8.6 |
 | [Upper Freda Formation](pole_notebooks/1045_Upper_Freda.ipynb) | 1045 | SVEI (Tauxe et al., 2024) | 0.73 (0.59&ndash;0.87) | 168.8 | 3.6 | 2.8 | 2.4 | -2.1 | -3.6 |
 | [Lower Freda Formation](pole_notebooks/1075_Lower_Freda.ipynb) | 1075 | SVEI (Tauxe et al., 2024) | 0.73 (0.59&ndash;0.87) | 179.8 | 1.3 | 2.6 | 2.5 | 2.1 | 2.2 |
-| [Nonesuch Formation](pole_notebooks/1078_Nonesuch.ipynb) | 1077 | E/I (Tauxe & Kent, 2004) | 0.43 (0.38&ndash;0.62) | 182.9 | 6.6 | 2.8 | 2.0 | 4.6 | 8.2 |
+| [Nonesuch Formation](pole_notebooks/1078_Nonesuch.ipynb) | 1077 | E/I (Tauxe & Kent, 2004) | 0.43 (0.39&ndash;0.60) | 182.9 | 6.6 | 2.8 | 2.0 | 4.6 | 8.2 |
 | [Stoer Group](pole_notebooks/1199_Stoer.ipynb) | 1199 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 246.1 | 46.1 | 14.8 | 7.8 | 43.9 | 53.7 |
 | [Pilcher, Garnet Range, Libby](pole_notebooks/1385_Garnet_Range.ipynb) | 1385 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 221.2 | -11.1 | 14.5 | 8.0 | 8.8 | 18.7 |
 | [McNamara](pole_notebooks/1392_McNamara.ipynb) | 1392 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 215.0 | -4.2 | 15.3 | 8.0 | 10.1 | 21.0 |
