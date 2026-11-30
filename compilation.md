@@ -40,7 +40,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Lower Freda Formation](pole_notebooks/1075_Lower_Freda.ipynb)&dagger; | 1075 | B | 270.4 | 46.8 | 179.7 | 1.2 | 2.4 | 2.1 | Henry et al. (1977) |
 | Laurentia | [Nonesuch Formation](pole_notebooks/1078_Nonesuch.ipynb)&dagger; | 1077 | A | 269.5 | 46.5 | 180.4 | 3.9 | 1.7 | 4.6 | Slotznick et al. (2024) |
 | Laurentia | [Cardenas Basalts](pole_notebooks/1082_Cardenas.ipynb) | 1082 | A | 248.1 | 36.3 | 183.9 | 15.9 | 7.4 | 15.6 | Zhang et al. (2024) |
-| Laurentia | [Michipicoten Island Formation](pole_notebooks/1084_Michipicoten_Island_Formation.ipynb) | 1084 | A | 274.1 | 47.7 | 174.8 | 17.1 | 4.4 | 10.3 | Fairchild et al. (2017) |
+| Laurentia | [Michipicoten Island Formation](pole_notebooks/1084_Michipicoten_Island_Formation.ipynb) | 1084 | A | 274.1 | 47.7 | 174.7 | 17.0 | 4.4 | 10.2 | Fairchild et al. (2017) |
 | Laurentia | [Lake Shore Traps](pole_notebooks/1086_Lake_Shore_Traps.ipynb) | 1086 | A | 272.3 | 47.4 | 185.7 | 23.1 | 3.3 | 21.8 | Diehl et al. (2013) |
 | Laurentia | [Schroeder Lutsen Basalts](pole_notebooks/1090_Schroeder_Lutsen_Basalts.ipynb) | 1090 | A | 269.1 | 47.5 | 187.8 | 27.1 | 3.0 | 25.9 | Fairchild et al. (2017) |
 | Laurentia | [Portage Lake Volcanics](pole_notebooks/1092_Portage_Lake_Volcanics.ipynb) | 1092 | A | 271.6 | 47.3 | 183.0 | 27.1 | 2.4 | 22.7 | Swanson-Hysell et al. (2019) |

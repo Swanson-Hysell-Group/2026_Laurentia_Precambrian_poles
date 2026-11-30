@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 101 poles — geochronology verified 39, notebook developed 95, MagIC developed 57, MagIC contributed 30.
+Totals: 101 poles — geochronology verified 39, notebook developed 95, MagIC developed 57, MagIC contributed 32.
 
 ## Laurentia
 
@@ -30,10 +30,10 @@ Totals: 101 poles — geochronology verified 39, notebook developed 95, MagIC de
 | Upper Freda Formation (Fuentes et al., 2025; nominal age 1045 Ma) | ✓ | ✓ | ✓ | ✓ |
 | Lower Freda Formation (RESULT# 2051; nominal age 1075 Ma) |  | ✓ | ✓ | ✓ |
 | Nonesuch Formation (RESULT# 2053; nominal age 1078 Ma) | ✓ | ✓ | ✓ | ✓ |
-| Michipicoten Island Formation (RESULT# 9916; nominal age 1084 Ma) |  | ✓ | ✓ |  |
+| Michipicoten Island Formation (RESULT# 9916; nominal age 1084 Ma) |  | ✓ | ✓ | ✓ |
 | Lake Shore Traps (RESULT# 9506; nominal age 1085 Ma) |  | ✓ | ✓ | ✓ |
 | Central Arizona diabases -N (RESULT# 10016; nominal age 1088 Ma) |  | ✓ |  |  |
-| Schroeder Lutsen Basalts (RESULT# 9915; nominal age 1090 Ma) |  | ✓ | ✓ |  |
+| Schroeder Lutsen Basalts (RESULT# 9915; nominal age 1090 Ma) |  | ✓ | ✓ | ✓ |
 | Cardenas Basalts (RESULT# new; nominal age 1082 Ma) |  | ✓ | ✓ | ✓ |
 | Chengwatana Volcanics (RESULT# 8163; nominal age 1095 Ma) |  | ✓ |  |  |
 | Portage Lake Volcanics (RESULT# 9507; nominal age 1092 Ma) |  | ✓ | ✓ |  |
