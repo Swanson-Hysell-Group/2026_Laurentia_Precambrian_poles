@@ -1,4 +1,4 @@
-tab 	measurements
+tab delimited	measurements
 analysts	citations	description	dir_csd	dir_dec	dir_inc	experiment	instrument_codes	magn_moment	magn_x_sigma	magn_y_sigma	magn_z_sigma	meas_n_orient	meas_temp	measurement	method_codes	quality	sequence	software_packages	specimen	standard	treat_ac_field	treat_dc_field	treat_dc_field_phi	treat_dc_field_theta	treat_step_num	treat_temp
 	This study		0.4	129.6	85.5	CB1-1a_LP-DIR-T	hargrave 2021-09-04 14:40:28	1.86e-06	1.29e-08	4.8100000000000006e-09	2.74e-09	8	273	CB1-1a_LP-DIR-T-1	LT-NO:LP-DIR-T	g	1	pmagpy-4.2.24-1	CB1-1a	u	0	0	0.0	0.0		273.0
 	This study		0.3	132.7	85.7	CB1-1a_LP-DIR-T	hargrave 2021-09-05 14:29:07	1.83e-06	5.95e-09	8.53e-09	1.95e-09	8	273	CB1-1a_LP-DIR-T-2	LT-NO:LP-DIR-T	g	2	pmagpy-4.2.24-1	CB1-1a	u	0	0	0.0	0.0	1	273.0
