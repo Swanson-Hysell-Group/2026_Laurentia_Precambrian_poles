@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Spokane Formation	1468.8	1.25	Ma	GM-UPB:GM-UPB-CC-T0	10.1139/e97-121	Proterozoic	Mesoproterozoic	Calymmian	U-Pb zircon ID-TIMS upper-intercept age of the Plains sill, which intruded wet, unconsolidated Prichard Formation sediments below the Spokane Formation: 1468.8 +/- 2.5 Ma (2 sigma; Sears et al., 1998)
+Spokane Formation	1454	4.5	Ma	GM-UPB:GM-SHRIMP	10.1139/e00-036	Proterozoic	Mesoproterozoic	Calymmian	U-Pb zircon SHRIMP age, weighted mean 207Pb/206Pb age of 17 grains, of a metatuff (K-bentonite; sample 71-O-19) in the upper Helena Formation ca. 65 m below the base of the Snowslip Formation, Logan Pass, Glacier National Park: 1454 +/- 9 Ma (95% confidence; Evans et al., 2000)

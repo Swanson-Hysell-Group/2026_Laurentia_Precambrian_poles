@@ -1,0 +1,3 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Purcell Lava	1443	3.5	Ma	GM-UPB:GM-SHRIMP:GM-UPB-CC	10.1139/e00-036	Proterozoic	Mesoproterozoic	Calymmian	U-Pb zircon SHRIMP concordia age of a porphyritic rhyolite to quartz latite flow (sample ETR-Yaak-1) in the upper part of the Purcell Lava, Yaak River region, Montana: 1443 +/- 7 Ma (95% confidence; Evans et al., 2000)

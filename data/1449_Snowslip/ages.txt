@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Snowslip Formation	1454	4.5	Ma	GM-UPB:GM-SHRIMP	10.1139/e00-036	Proterozoic	Mesoproterozoic	Calymmian	U-Pb zircon SHRIMP age, weighted mean 207Pb/206Pb age of 17 grains, of a metatuff (K-bentonite; sample 71-O-19) in the upper Helena Formation ca. 65 m below the base of the Snowslip Formation, Logan Pass, Glacier National Park: 1454 +/- 9 Ma (95% confidence; Evans et al., 2000)
+Snowslip Formation	1443	3.5	Ma	GM-UPB:GM-SHRIMP:GM-UPB-CC	10.1139/e00-036	Proterozoic	Mesoproterozoic	Calymmian	U-Pb zircon SHRIMP concordia age of a porphyritic rhyolite to quartz latite flow (sample ETR-Yaak-1) in the upper part of the Purcell Lava, Yaak River region, Montana: 1443 +/- 7 Ma (95% confidence; Evans et al., 2000)
