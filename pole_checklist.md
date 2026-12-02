@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 101 poles — geochronology verified 39, notebook developed 100, MagIC developed 62, MagIC contributed 37.
+Totals: 101 poles — geochronology verified 40, notebook developed 100, MagIC developed 62, MagIC contributed 38.
 
 ## Laurentia
 
@@ -55,7 +55,7 @@ Totals: 101 poles — geochronology verified 39, notebook developed 100, MagIC d
 | Pilcher, Garnet Range and Libby Formations (RESULT# 9030; nominal age 1385 Ma) |  | ✓ | ✓ | ✓ |
 | McNamara Formation (RESULT# 9031; nominal age 1392 Ma) |  | ✓ | ✓ | ✓ |
 | Mistastin Pluton (RESULT# 2271; nominal age 1441 Ma) |  | ✓ | ✓ | ✓ |
-| MEAN Rocky Mountain intrusions (RESULT# new; nominal age 1430 Ma) |  | ✓ | ✓ |  |
+| MEAN Rocky Mountain intrusions (RESULT# new; nominal age 1430 Ma) | ✓ | ✓ | ✓ | ✓ |
 | Purcell Lava (RESULT# 9037; nominal age 1427 Ma) |  | ✓ | ✓ | ✓ |
 | Snowslip Formation (RESULT# 9038; nominal age 1449 Ma) |  | ✓ | ✓ | ✓ |
 | Spokane Formation (RESULT# 9039; nominal age 1458 Ma) |  | ✓ | ✓ | ✓ |

@@ -478,7 +478,7 @@ KEY_POLES = {
                    'hematite-held, with pigmentary and specular hematite '
                    'alongside magnetite and pyrrhotite, and site directions '
                    'are scattered (K=17.9 over B=15 sites). Its pole does lie '
-                   '4.0 deg from the coeval Rocky Mountain intrusions pole '
+                   '3.8 deg from the coeval Rocky Mountain intrusions pole '
                    '1209 km away, a similarity worth noting, but that '
                    'agreement cannot carry a pole whose primary remanence is '
                    'not established'),
