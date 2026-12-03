@@ -38,7 +38,7 @@ The compilation is intended to be a living document that is updated as new paleo
 
 ## Reproducing the compilation and figures
 
-Create the environment (Python 3.11 with PmagPy, cartopy, and JupyterBook 2 / MyST):
+Create the environment (Python 3.12 with PmagPy, cartopy, and JupyterBook 2 / MyST):
 
 ```bash
 make install
