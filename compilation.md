@@ -69,7 +69,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Greenland | [West Gardar Lamprophyre Dykes](pole_notebooks/1271_West_Gardar_lamprophyre.ipynb) | 1271 | B | 311.7 | 61.2 | 206.5 | 3.2 | 5.5 | 15.9 | Piper and Stearn (1977) |
 | Laurentia-Greenland | [Kungnat Ring Dyke](pole_notebooks/1275_Kungnat.ipynb) | 1275 | B | 311.7 | 61.2 | 198.6 | 3.4 | 3.3 | 11.0 | Piper and Stearn (1977) |
 | Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1275_North_Qoroq.ipynb) | 1275 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) |
-| Laurentia | [Nain Anorthosite](pole_notebooks/1305_Nain.ipynb) | 1305 | B | 298.2 | 56.5 | 206.8 | 11.8 | 2.5 | 28.2 | Murthy (1978) |
+| Laurentia | [Nain Anorthosite](pole_notebooks/1315_Nain.ipynb) | 1315 | B | 298.2 | 56.5 | 205.8 | 11.3 | 2.4 | 27.2 | Murthy (1978) |
 | Laurentia-Greenland | [Midsommersoe Dolerites](pole_notebooks/1382_Midsommersoe.ipynb) | 1382 | B | 333.4 | 81.6 | 242.1 | 6.9 | 5.2 | 39.0 | Marcussen and Abrahamsen (1983) |
 | Laurentia-Greenland | [Victoria Fjord dolerite dykes](pole_notebooks/1382_Victoria.ipynb) | 1382 | B | 315.3 | 81.5 | 232.2 | 12.5 | 4.6 | 38.7 | Abrahamsen and Van der Voo (1987) |
 | Laurentia-Greenland | [Zig-Zag Dal Basalts](pole_notebooks/1382_Zigzag.ipynb) | 1382 | B | 334.8 | 81.2 | 242.8 | 12.2 | 3.9 | 44.0 | Marcussen and Abrahamsen (1983) |

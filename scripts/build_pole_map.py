@@ -196,7 +196,7 @@ EXISTING_NOTEBOOKS = {
     "NW Ontario Lamprophyre Dykes and Abitibi Dykes": "1144_Lamprophyre",
     "Sudbury Dykes Combined": "1235_Sudbury",
     "Mackenzie dykes grand mean": "1267_Mackenzie",
-    "Nain Anorthosite": "1305_Nain",
+    "Nain Anorthosite": "1315_Nain",
     "Midsommersoe Dolerite": "1382_Midsommersoe",
     "Victoria Fjord dolerite dykes": "1382_Victoria",
     "Zig-Zag Dal Basalts": "1382_Zigzag",

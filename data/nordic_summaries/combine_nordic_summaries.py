@@ -589,7 +589,8 @@ KEY_POLES = {
                    'magnetization is set by a thermochronologic model rather '
                    'than dated directly (+/-23 Myr)'),
     'Nain Anorthosite': (
-        False, '', 'no field test, and the age is uncertain to +/-23 Myr'),
+        False, '', 'no field test, and the age, which rests on unpublished U-Pb '
+                   'dates, is bracketed only to 1283-1328 Ma'),
     'Wharton Group': (
         True, 'c', 'robustly positive, definitively intraformational '
                    'conglomerate test on rhyolite clasts within the Pitz '

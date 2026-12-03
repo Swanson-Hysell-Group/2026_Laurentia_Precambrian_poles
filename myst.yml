@@ -76,7 +76,7 @@ project:
         - file: pole_notebooks/1271_West_Gardar_lamprophyre.ipynb
         - file: pole_notebooks/1275_Kungnat.ipynb
         - file: pole_notebooks/1275_North_Qoroq.ipynb
-        - file: pole_notebooks/1305_Nain.ipynb
+        - file: pole_notebooks/1315_Nain.ipynb
         - file: pole_notebooks/1382_Midsommersoe.ipynb
         - file: pole_notebooks/1382_Victoria.ipynb
         - file: pole_notebooks/1382_Zigzag.ipynb
