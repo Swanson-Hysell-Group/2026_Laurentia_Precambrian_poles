@@ -101,7 +101,7 @@ def track_path(name, key):
 
 COLORMAP = "cmc.managua"
 
-# The ca. 1382 Ma Greenland poles (Midsommersoe, Victoria Fjord, Zig-Zag Dal) are
+# The ca. 1382 Ma Greenland poles (Zig-Zag Dal-Midsommersoe, Victoria Fjord) are
 # still plotted but excluded from the path fit: they conflict with the rest of the
 # path.
 FIT_EXCLUDE_GREENLAND_AGE = 1382

@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 101 poles — geochronology verified 40, notebook developed 100, MagIC developed 62, MagIC contributed 39.
+Totals: 100 poles — geochronology verified 40, notebook developed 99, MagIC developed 61, MagIC contributed 38.
 
 ## Laurentia
 
@@ -72,8 +72,7 @@ Totals: 101 poles — geochronology verified 40, notebook developed 100, MagIC d
 |---|:---:|:---:|:---:|:---:|
 | Melville Bugt diabase (RESULT# 9495; nominal age 1630 Ma) |  | ✓ | ✓ | ✓ |
 | Victoria Fjord Dolerite Dykes (RESULT# 489; nominal age 1382 Ma) | ✓ | ✓ | ✓ | ✓ |
-| Midsommersoe Dolerite (RESULT# 99; nominal age 1382 Ma) | ✓ | ✓ | ✓ | ✓ |
-| Zig-Zag Dal Basalts (RESULT# 98; nominal age 1382 Ma) |  | ✓ | ✓ | ✓ |
+| Zig-Zag Dal Basalts and Midsommersoe Dolerites (combined from RESULT# 98 and 99; nominal age 1382 Ma) | ✓ | ✓ | ✓ | ✓ |
 | Kungnat Ring Dyke (RESULT# 2107; nominal age 1275 Ma) |  | ✓ | ✓ |  |
 | North Qoroq Intr. (RESULT# 6607; nominal age 1275 Ma) |  | ✓ |  |  |
 | West Gardar Dolerite Dykes (RESULT# 2106; nominal age 1271 Ma) |  | ✓ | ✓ |  |

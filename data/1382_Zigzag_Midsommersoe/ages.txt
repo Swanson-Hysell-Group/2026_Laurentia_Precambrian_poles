@@ -1,0 +1,3 @@
+tab delimited	ages
+location	age	age_low	age_high	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Midsommerso Dolerites	1382.1	1380.3	1383.9	Ma	GM-UPB	10.1007/s00410-004-0634-7	Proterozoic	Mesoproterozoic	Ectasian	U-Pb ID-TIMS baddeleyite date on Midsommerso dolerite sill sample GGU 273242 (Upton et al., 2005): the weighted-mean 207Pb/206Pb date of three multigrain fractions, 1382.1 +/- 1.8 Ma (uncertainty level not stated), identical to the upper-intercept date of 1382.1 +/- 2.6 Ma. The Zig-Zag Dal basalts are undated; Upton et al. provisionally adopt this date as the best estimate of their age.

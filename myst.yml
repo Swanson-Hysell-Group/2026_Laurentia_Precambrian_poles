@@ -77,9 +77,8 @@ project:
         - file: pole_notebooks/1275_Kungnat.ipynb
         - file: pole_notebooks/1275_North_Qoroq.ipynb
         - file: pole_notebooks/1315_Nain.ipynb
-        - file: pole_notebooks/1382_Midsommersoe.ipynb
         - file: pole_notebooks/1382_Victoria.ipynb
-        - file: pole_notebooks/1382_Zigzag.ipynb
+        - file: pole_notebooks/1382_Zigzag_Midsommersoe.ipynb
         - file: pole_notebooks/1385_Garnet_Range.ipynb
         - file: pole_notebooks/1392_McNamara.ipynb
         - file: pole_notebooks/1427_Purcell_Lava.ipynb

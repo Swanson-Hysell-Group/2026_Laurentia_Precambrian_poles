@@ -107,13 +107,13 @@ TERRANE_EULER_POLES = {
 # recompilation, ~16 deg away); "Central Arizona diabases" vs "... -N" (~15 deg
 # away); "NW Ontario Lamprophyre Dykes" vs "... and Abitibi Dykes" (compilation
 # pole also includes the Abitibi dykes); "Chuar Group (combined)" (new combined
-# pole; legacy was "Kwagunt Formation"); "Lower Freda Formation" / "Upper Freda
+# pole; legacy was "Kwagunt Formation"); "Zig-Zag Dal Basalts and Midsommersoe
+# Dolerites" (new combined pole; legacy has the two units as separate poles); "Lower Freda Formation" / "Upper Freda
 # Formation" (new split of the legacy "Freda Sandstone").
 ROCKNAME_ALIASES = {
     'Giant Gabbro Dikes': 'Giant Gabbro Dykes',
     'Hviddal': 'Hviddal Giant Dyke',
     'McNamara': 'McNamara Formation',
-    'Midsommersoe Dolerites': 'Midsommersoe Dolerite',
     'Mean Rocky Mountain intrusions': 'MEAN Rocky Mountain intrusions',
     'Mistastin Batholith': 'Mistastin Pluton',
     'Narsaqq': 'Narssaq Gabbro',
@@ -217,9 +217,8 @@ POLE_REFERENCES = {
     'Kungnat Ring Dyke': ['Piper1977b'],
     'North Qoroq Intrusion': ['Piper1992a'],
     'Nain Anorthosite': ['Murthy1978a'],
-    'Midsommersoe Dolerites': ['Marcussen1983a'],
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': ['Marcussen1983a'],
     'Victoria Fjord dolerite dykes': ['Abrahamsen1987a'],
-    'Zig-Zag Dal Basalts': ['Marcussen1983a'],
     'Pilcher, Garnet Range, Libby': ['Elston2002a'],
     'McNamara': ['Elston2002a'],
     'Purcell Lava': ['Evans1975a', 'Elston2002a'],
@@ -315,7 +314,6 @@ KEY_POLES = {
     'Abitibi Dykes': (True, 'b', 'Buchan (2013) Table 1'),
     'Sudbury Dike Swarm': (True, 'b(p)', 'Buchan (2013) Table 1'),
     'Mackenzie dykes recompiled': (True, 'b', 'Buchan (2013) Table 1'),
-    'Midsommersoe Dolerites': (True, 'b', 'Buchan (2013) Table 1'),
     'Mistastin Batholith': (
         True, 'x', 'Buchan (2013) Table 1 -- regional consistency with the '
                    'ca. 1.46-1.42 Ga suite, not the impact-crater test'),
@@ -401,11 +399,14 @@ KEY_POLES = {
     # sills, dykes and related volcanics" is a grand mean of exactly these
     # three units -- his N of "10s, 9s, 19s" matches the site counts of the
     # Midsommerso dolerites (10), Victoria Fjord dykes (9) and Zig-Zag Dal
-    # basalts (19) compiled separately here, and his footnote j names all
-    # three. The baked-contact test earning his designation is the one in the
-    # Victoria Fjord dykes (Abrahamsen and Van der Voo, 1987), which he cites
-    # as the field-test reference for the grand mean. His call is therefore
-    # carried to all three components.
+    # basalts (19), and his footnote j names all three. Here the basalts and
+    # the dolerites, sampled in one study, are combined into one pole and the
+    # Victoria Fjord dykes stay a separate pole. The baked-contact test
+    # earning his designation is the one in the Victoria Fjord dykes
+    # (Abrahamsen and Van der Voo, 1987), which he cites as the field-test
+    # reference for the grand mean. His call is carried to the Victoria Fjord
+    # pole only: that test is not part of the Zig-Zag Dal-Midsommersoe pole,
+    # which has no field test of its own.
     'Victoria Fjord dolerite dykes': (
         True, 'b', 'component of the Buchan (2013) Table 1 Midsommerso grand '
                    'mean; carries the positive baked-contact test he cites '
@@ -413,10 +414,7 @@ KEY_POLES = {
                    '-- their age rests on the antipodality of their directions '
                    'to the dated Midsommerso dolerites, which Buchan accepted '
                    'in folding them into one 1382 +/- 2 Ma pole'),
-    'Zig-Zag Dal Basalts': (
-        True, 'b,x', 'component of the Buchan (2013) Table 1 Midsommerso grand '
-                     'mean; same 1382 +/- 2 Ma event as the baked-contact-'
-                     'tested Victoria Fjord dykes'),
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': (False, '', 'no field test'),
 
     # -- Gardar province, southern Greenland. Buchan lists none of these
     # despite the Piper (1977, 1992) data long predating his review. Two
