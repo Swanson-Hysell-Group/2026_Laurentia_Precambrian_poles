@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Kungnat Ring Dyke	1275.2	0.9	Ma	GM-UPB	10.1016/S0024-4937(03)00030-6	Proterozoic	Mesoproterozoic	Ectasian	U-Pb baddeleyite date, gabbro ring dyke, Kungnat, 1275.2 +/- 1.8 Ma (2 sigma; L. Heaman, unpublished; Upton et al., 2003, Table 1; also Upton, 2013, Table 1)
+Kungnat Ring Dyke	1219	8	Ma	GM-RBSR-I	10.1016/S0024-4937(03)00030-6	Proterozoic	Mesoproterozoic	Ectasian	Rb-Sr whole-rock isochron, gabbros and syenites of the Kungnat complex: 1219 +/- 16 Ma (2 sigma, lambda 1.42e-11/yr; Blaxland et al., 1978, as tabulated by Upton et al., 2003, Table 2). Piper & Stearn (1977) quote 1245 +/- 17 m.y. (lambda 1.39e-11/yr).

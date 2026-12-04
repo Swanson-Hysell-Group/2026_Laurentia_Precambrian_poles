@@ -1,0 +1,3 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+South Qoroq complex	1160	4	Ma	GM-RBSR-I	10.34194/geusb.v29.4692	Proterozoic	Mesoproterozoic	Stenian	Rb-Sr whole-rock regression, South Qoroq syenites and nepheline syenites: 1160 +/- 8 Ma (2 sigma; Blaxland et al., 1978, as compiled in Upton, 2013, Table 1).

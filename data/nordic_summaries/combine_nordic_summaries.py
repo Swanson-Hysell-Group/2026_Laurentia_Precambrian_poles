@@ -212,9 +212,7 @@ POLE_REFERENCES = {
         'Fahrig1969a', 'Robertson1969a', 'Irving1972c', 'Park1974a',
         'Fahrig1986a'
     ],
-    'West Gardar Dolerite Dykes': ['Piper1977b'],
-    'West Gardar Lamprophyre Dykes': ['Piper1977b'],
-    'Kungnat Ring Dyke': ['Piper1977b'],
+    'West Gardar Dykes': ['Piper1977b', 'Piper1995a'],
     'North Qoroq Intrusion': ['Piper1992a'],
     'Nain Anorthosite': ['Murthy1978a'],
     'Zig-Zag Dal Basalts and Midsommersoe Dolerites': ['Marcussen1983a'],
@@ -435,18 +433,14 @@ KEY_POLES = {
                    'criterion admits determinations this imprecise'),
     'Hviddal': (False, '', 'no field test; B=7 sites'),
     'Narsaqq': (False, '', 'no field test; B=4 sites, N=22'),
-    'West Gardar Dolerite Dykes': (
-        False, '', 'age rests on Rb-Sr biotite dates from an unpublished '
-                   'study; Buchan admits only U-Pb and occasionally Ar-Ar'),
-    'West Gardar Lamprophyre Dykes': (
-        False, '', 'age rests on Rb-Sr biotite dates from an unpublished '
-                   'study; Buchan admits only U-Pb and occasionally Ar-Ar'),
-    'Kungnat Ring Dyke': (
-        False, '', 'no field test; B=4 sites with K=455 record a spot reading '
-                   'rather than averaged secular variation'),
+    'West Gardar Dykes': (
+        False, '', 'no field test, and the age rests on an unpublished U-Pb '
+                   'date on the cross-cutting Kungnat ring dyke and on dated '
+                   'dykes of the swarm elsewhere'),
     'North Qoroq Intrusion': (
-        False, '', 'only an inverse baked-contact test; the U-Pb date is on '
-                   'the adjacent Motzfeldt complex'),
+        False, '', 'only an inverse baked-contact test; the age rests on '
+                   'U-Pb dates on the centres before and after it in the '
+                   'field sequence, not on the complex itself'),
 
     # -- Belt-Purcell basin. Every pole rests on a tectonic fold test and
     # nothing else. Belt-Purcell folding is Cretaceous-Paleogene, roughly

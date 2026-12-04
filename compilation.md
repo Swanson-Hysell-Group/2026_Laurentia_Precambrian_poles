@@ -65,10 +65,8 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Scotland | [Stoer Group](pole_notebooks/1199_Stoer.ipynb)&dagger; | 1199 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) |
 | Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.3 | -2.5 | 2.5 | 8.0 | Palmer et al. (1977) |
 | Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.5 | 2.6 | 2.8 | 9.8 | Fahrig et al. (2026) |
-| Laurentia-Greenland | [West Gardar Dolerite Dykes](pole_notebooks/1271_West_Gardar_dolerite.ipynb) | 1271 | B | 311.7 | 61.2 | 201.9 | 8.6 | 5.9 | 17.1 | Piper and Stearn (1977) |
-| Laurentia-Greenland | [West Gardar Lamprophyre Dykes](pole_notebooks/1271_West_Gardar_lamprophyre.ipynb) | 1271 | B | 311.7 | 61.2 | 206.5 | 3.2 | 5.5 | 15.9 | Piper and Stearn (1977) |
-| Laurentia-Greenland | [Kungnat Ring Dyke](pole_notebooks/1275_Kungnat.ipynb) | 1275 | B | 311.7 | 61.2 | 198.6 | 3.4 | 3.3 | 11.0 | Piper and Stearn (1977) |
-| Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1275_North_Qoroq.ipynb) | 1275 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) |
+| Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1269_North_Qoroq.ipynb) | 1269 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) |
+| Laurentia-Greenland | [West Gardar Dykes](pole_notebooks/1275_West_Gardar_dykes.ipynb) | 1275 | B | 311.8 | 61.2 | 208.6 | 5.8 | 4.0 | 19.3 | Piper et al. (1995) |
 | Laurentia | [Nain Anorthosite](pole_notebooks/1315_Nain.ipynb) | 1315 | B | 298.2 | 56.5 | 205.8 | 11.3 | 2.4 | 27.2 | Murthy (1978) |
 | Laurentia-Greenland | [Victoria Fjord dolerite dykes](pole_notebooks/1382_Victoria.ipynb) | 1382 | B | 315.3 | 81.5 | 232.2 | 12.5 | 4.6 | 38.7 | Abrahamsen and Van der Voo (1987) |
 | Laurentia-Greenland | [Zig-Zag Dal Basalts and Midsommersoe Dolerites](pole_notebooks/1382_Zigzag_Midsommersoe.ipynb) | 1382 | B | 332.3 | 81.5 | 242.6 | 10.4 | 3.1 | 42.3 | Marcussen and Abrahamsen (1983) |

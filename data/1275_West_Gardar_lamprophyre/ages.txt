@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+West Gardar Lamprophyre Dykes	1249	14.5	Ma	GM-RBSR	10.1016/0012-821X(78)90159-0	Proterozoic	Mesoproterozoic	Ectasian	Rb-Sr whole-rock-biotite age, lamprophyre dyke GGU 86192, Arsuk, 1249 +/- 29 Ma (2 sigma, lambda 1.42e-11/yr; Patchett et al., 1978, Table 2). Biotite age; the authors note possible resetting by the nearby Kungnat complex.
+West Gardar Lamprophyre Dykes	1228	14.5	Ma	GM-RBSR	10.1016/0012-821X(78)90159-0	Proterozoic	Mesoproterozoic	Ectasian	Rb-Sr whole-rock-biotite age, lamprophyre dyke GGU 81119, Arsuk, 1228 +/- 29 Ma (2 sigma, lambda 1.42e-11/yr; Patchett et al., 1978, Table 2). Biotite age; the authors note possible resetting by the nearby Kungnat complex.

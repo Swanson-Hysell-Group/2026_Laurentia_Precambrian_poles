@@ -72,10 +72,8 @@ project:
         - file: pole_notebooks/1199_Stoer.ipynb
         - file: pole_notebooks/1235_Sudbury.ipynb
         - file: pole_notebooks/1267_Mackenzie.ipynb
-        - file: pole_notebooks/1271_West_Gardar_dolerite.ipynb
-        - file: pole_notebooks/1271_West_Gardar_lamprophyre.ipynb
-        - file: pole_notebooks/1275_Kungnat.ipynb
-        - file: pole_notebooks/1275_North_Qoroq.ipynb
+        - file: pole_notebooks/1269_North_Qoroq.ipynb
+        - file: pole_notebooks/1275_West_Gardar_dykes.ipynb
         - file: pole_notebooks/1315_Nain.ipynb
         - file: pole_notebooks/1382_Victoria.ipynb
         - file: pole_notebooks/1382_Zigzag_Midsommersoe.ipynb
