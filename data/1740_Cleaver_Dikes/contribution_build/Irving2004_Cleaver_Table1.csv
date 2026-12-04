@@ -21,6 +21,11 @@
 # Irving et al. 1972a) excluded from the published mean -> quality b.
 # Sites 24,32,33,35,36 are Labine Group baked-contact/conglomerate controls.
 # Site 45 is the ca. 780 Ma Hottah (Gunbarrel) Gabbro sheet (younger intrusion).
+#
+# Checked against the page image of Table 1 (p. 256). Table 1 prints latitude 65.07 N for
+# sites 32, 33, 35 and 36, whereas the dykes they contact (22 and 34) are at 65.70 N; the
+# printed values are kept in this transcription, and the build stores 65.70 N
+# (LAT_TRANSPOSED in Cleaver_build_contribution.py).
 site,lat,lon_W,n_cores,n_spec,dec,inc,k,a95,location,role,quality,note
 5,65.72,118.13,6,12,132.1,64.6,53,6.0,Cleaver Dykes,pole,g,Cleaver dyke
 6,65.72,118.08,5,10,168.0,65.3,39,7.9,Cleaver Dykes,pole,g,Cleaver dyke
@@ -45,4 +50,4 @@ site,lat,lon_W,n_cores,n_spec,dec,inc,k,a95,location,role,quality,note
 33,65.07,118.07,7,9,131.5,59.6,104,5.1,Labine Group,baked_distal,g,Tuff 25 m from dyke 22 (Table 1 footnote)
 35,65.07,118.05,7,12,121.0,60.6,87,4.7,Labine Group,baked_contact,g,Baked andesite at contact of dyke 34; agrees with the dyke direction
 36,65.07,118.05,5,9,355.1,9.5,555,2.2,Labine Group,baked_distal,b,Andesite 50 m from dyke 34; distinct pre-Cleaver direction
-45,65.67,118.05,7,14,280.4,4.4,123,3.6,Hottah Gabbro,younger_intrusion,g,Hottah (Gunbarrel) Gabbro sheet ca. 780 Ma; direction differs from the Cleaver dykes
+45,65.67,118.15,7,14,280.4,4.4,123,3.6,Hottah Gabbro,younger_intrusion,g,Hottah (Gunbarrel) Gabbro sheet ca. 780 Ma; direction differs from the Cleaver dykes

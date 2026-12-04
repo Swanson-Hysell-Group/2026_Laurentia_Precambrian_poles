@@ -1,55 +1,67 @@
-"""Build the Cleaver Dykes MagIC contribution (sites.txt + locations.txt).
+"""Build the MagIC contribution for the Cleaver Dykes (Irving et al., 2004).
 
-Source data
------------
-``Irving2004_Cleaver_Table1.csv`` — the site-level directions of the Cleaver
-Dykes and associated rocks transcribed from Table 1 of Irving, Baker, Hamilton
-& Wynne (2004), *Precambrian Research* 129, 251-270
-(doi:10.1016/j.precamres.2003.10.002). This is an old (pre-MagIC) study with no
-specimen- or measurement-level data available, so the contribution is built at
-the site + location level, mirroring the legacy Lake Shore Traps contributions.
+Prepared for the compilation of Laurentia's Precambrian paleomagnetic poles of
+Swanson-Hysell et al. (2026), which recalculates each pole from site-level data.
 
-Provenance
-----------
-``student_contribution_11.May.2026.txt`` is the draft MagIC
-contribution assembled by an undergraduate student from the same Table 1.
-This script rebuilds the contribution from the published table and improves it
-for submission to the MagIC database:
+Irving, E., Baker, J., Hamilton, M., & Wynne, P. J. (2004). Early Proterozoic geomagnetic
+field in western Laurentia: implications for paleolatitudes, local rotations and
+stratigraphy. Precambrian Research 129, 251-270. doi:10.1016/j.precamres.2003.10.002
 
-- geologic_classes set to the controlled-vocabulary terms ``Intrusive`` /
-  ``Extrusive`` (the draft used the non-vocabulary term ``Igneous``);
-- the excluded Echo Bay re-sampling (site 172) is flagged ``result_quality='b'``
-  so ``pole_tools.load_magic_sites`` drops it and the pole uses exactly the 17
-  dykes of the published mean (B = 17);
-- the location pole result carries the positive baked-contact (``ST-C``) and
-  inverse baked-contact (``ST-C-I``) test codes that match the GPMDB 9139 /
-  Nordic compilation field-test record (``C+, C*+``); the conglomerate test
-  (``ST-G``) is recorded on the Labine Group location it tests, not on the
-  Cleaver pole;
-- per-site VGPs (``vgp_lat``/``vgp_lon``/``vgp_dp``/``vgp_dm``) are recomputed
-  from the published directions with ``pmag.dia_vgp``;
-- the Labine Group baked-contact/conglomerate controls and the ca. 780 Ma Hottah
-  (Gunbarrel) Gabbro are kept in their own location rows to document the field
-  tests, with the high-precision Labine Group ages of Ootes et al. (2015,
-  doi:10.1139/cjes-2015-0026).
+Dates: Harlan, S. S., Heaman, L., LeCheminant, A. N., & Premo, W. R. (2003). Gunbarrel
+mafic magmatic event: A key 780 Ma time marker for Rodinia plate reconstructions. Geology
+31, 1053-1056. doi:10.1130/G19944.1. Ootes, L., Davis, W. J., Jackson, V. A., & van
+Breemen, O. (2015). Chronostratigraphy of the Hottah terrane and Great Bear magmatic zone of
+Wopmay Orogen, Canada, and exploration of a terrane translation model. Canadian Journal of
+Earth Sciences 52, 1062-1092. doi:10.1139/cjes-2015-0026. Uncertainties are 95%
+confidence; age_sigma is 1 sigma.
 
-Outputs
--------
-``../sites.txt``     — all 24 site rows (17 pole dykes + excluded site 172 +
-                       5 Labine controls + Hottah Gabbro), MagIC v3.0.
-``../locations.txt`` — three location rows: the Cleaver Dykes pole result, the
-                       Labine Group test container, and the Hottah Gabbro.
+Sources and checks
+------------------
+- ``Irving2004_Cleaver_Table1.csv``: Table 1 (p. 256; site coordinates, cores s =
+  dir_n_samples, specimens n = dir_n_specimens, Dec, Inc, k, alpha95), checked against the
+  page image. Table 1 prints latitude 65.07 N for the Labine Group contact-test sites 32,
+  33, 35 and 36, whereas the dykes they contact (22 and 34) are at 65.70 N; the printed
+  values are stored and the difference is noted in the location description.
+- Irving et al. (2004) do not tabulate site VGPs; they are calculated from the site
+  directions and coordinates with pmag.dia_vgp.
+- Dyke 22 contact test: the text (p. 257) reports the baked tuff at the contact in
+  agreement with the dyke and the tuff 25 m away in a different direction. In Table 1 the
+  site 33 direction (labelled 25 m from the dyke) agrees with dyke 22 and the site 32
+  direction (labelled at the contact) does not; the NRM intensities (site 33 ten times site
+  32) also match the text if the two labels are exchanged. The sites are stored as labelled
+  in Table 1 and the test is not relied on; the dyke-34 test is.
+- The published pole (19.4 N, 83.3 W = 276.7 E, K 36, A95 6.1, B 17) and mean direction
+  (136.5/57.4, k 64, alpha95 4.5; Table 2) are not reproduced exactly by the 17 Table 1
+  site means, which give the pole asserted below (EXPECT; 1.9 deg from the published
+  pole) and a mean direction of 137.8/58.4 (k 50); the paper does not give the
+  calculation in more detail.
 
-Validation: the recreated Fisher mean of the 17 site VGPs reproduces the
-published Irving et al. (2004) Cleaver Dykes paleopole (19.4 deg N, 276.7 deg E,
-A95 6.1) to within ~1.5 deg, i.e. within mutual A95. The recreated mean direction
-is slightly more scattered than the published grand mean (k 50 vs 64): Irving et
-al. computed their mean from the underlying specimen-level line fits (213
-specimens), not from the 17 rounded site means tabulated in Table 1, and that
-difference -- not rounding of the table, which a +/-0.05 deg Monte Carlo
-perturbation shows shifts the pole by only ~0.01 deg and leaves k unchanged --
-accounts for the small offset and the slightly larger A95. The recreated value is
-the reproducible result of computing the pole strictly from the published table.
+Structure and interpretation
+----------------------------
+- Three locations. Cleaver Dykes: a row listing every dyke site (no result), then the pole
+  row: the Fisher mean of the VGPs of the 17 dykes of the published mean; the Echo Bay site
+  172 (resampling of site 144 of Irving et al., 1972a), excluded from the published mean,
+  is entered with result_quality 'b'. The pole row carries the positive baked-contact test
+  (contact_test C+, ST-C, at dyke 34) and the positive inverse contact test (ST-C-I: the
+  younger Western Channel Diabase and Hottah Gabbro that cut the dykes carry different
+  directions).
+- Labine Group (no result): host rocks of the contact tests and the volcanic breccia of the
+  conglomerate test (ST-G, site 24). Ootes et al. (2015) place eruption of the LaBine Group
+  at ca. 1878-1870 Ma; that range is the age of these sites. Their dated LaBine Group
+  samples (a felsic ash-tuff at DeVries Lake and an andesite at Beaverlodge Lake) are not
+  from the sampled outcrops and are given in the ages table at the location level. Table 1
+  prints 65.07 N for sites 32, 33, 35 and 36, which were sampled against dykes 22 and 34
+  (65.70 N, same longitudes); they are stored at 65.70 N (LAT_TRANSPOSED).
+- Hottah Gabbro (no result): site 45, the Gunbarrel Gabbro sheet, a younger intrusion dated
+  as the Gunbarrel gabbro of Harlan et al. (2003), 779.6 +/- 1.4 Ma.
+- dir_nrm_origin: p on the dykes and the Hottah Gabbro; s on the Labine rows carrying the
+  Cleaver direction (35, and 33, whose Table 1 label may be exchanged with 32); blank on
+  Labine 32, 36 and the breccia boulders 24, whose own magnetization the authors do not
+  interpret.
+- Ages: site rows carry rock-age brackets only (Cleaver Dykes 1736-1745, Labine Group
+  1870-1878, Hottah Gabbro 778.2-781.0 Ma); the Cleaver pole row adds the nominal 1740 Ma
+  (U-Pb baddeleyite upper intercept 1740 +5/-4 Ma, 2 sigma, on a thick Cleaver dyke at
+  Conjuror Bay). The ages table holds the measured dates.
 """
 
 import os
@@ -66,6 +78,28 @@ OUT_DIR = os.path.dirname(HERE)
 IRVING_DOI = '10.1016/j.precamres.2003.10.002'
 OOTES_DOI = '10.1139/cjes-2015-0026'  # Ootes et al. (2015) CJES 52, 1062-1092
 HARLAN_DOI = '10.1130/g19944.1'  # Harlan et al. (2003) Geology 31, 1053-1056
+LABINE = (1870, 1878)  # LaBine Group eruption interval (Ootes et al., 2015)
+HOTTAH = (778.2, 781.0)  # 779.6 +/- 1.4 Ma (95% conf.; Harlan et al., 2003)
+# Table 1 prints 65.07 N for the contact-test sites, which lie at the contact of, or 25-50 m
+# from, dykes 22 and 34 (65.70 N, same longitudes): a digit transposition, stored as 65.70
+LAT_TRANSPOSED = {'32', '33', '35', '36'}
+# dir_nrm_origin: p for the dykes and the Hottah Gabbro; s for the Labine rows that carry
+# the Cleaver direction (35, baked andesite at dyke 34; 33, which carries the dyke-22
+# direction although Table 1 labels it 25 m from the dyke); blank for the Labine rows with
+# other directions (32, 36) and the breccia boulders (24), whose own magnetization the
+# authors do not interpret
+ORIGIN = {'33': 's', '35': 's', '32': '', '36': '', '24': ''}
+LABEL_NOTE = {
+    '32': ('Its direction differs from that of dyke 22, whereas the text reports the tuff at '
+           'the contact in agreement with the dyke; the Table 1 labels of sites 32 and 33 '
+           'may be exchanged'),
+    '33': ('Its direction agrees with that of dyke 22, as the text reports for the tuff at '
+           'the contact, and its NRM intensity is ten times that of site 32; the Table 1 '
+           'labels of sites 32 and 33 may be exchanged'),
+}
+# expected Cleaver Dykes pole and mean direction from the 17 Table 1 site means
+EXPECT = dict(pole_lat=20.4, pole_lon=274.9, pole_alpha95=7.0, pole_k=27.1, n=17,
+              dir_dec=137.8, dir_inc=58.4, dir_alpha95=5.1, dir_k=50.4)
 
 # demagnetization / analysis method codes common to every site (AF + thermal
 # stepwise demagnetization, PCA best-fit lines, Fisher site means, geographic
@@ -95,30 +129,17 @@ def geology_for(row):
 
 
 def age_fields_for(row):
-    """Return dict of age columns for a CSV row (age | age_low/high | sigma)."""
-    role, note = row['role'], row['note'].lower()
+    """Return the rock-age bracket (age_low, age_high) of a Table 1 row."""
     if row['location'] == 'Cleaver Dykes':
-        return {'age': '', 'age_sigma': '', 'age_low': 1736, 'age_high': 1745,
-                'age_unit': 'Ma'}
+        return {'age_low': 1736, 'age_high': 1745, 'age_unit': 'Ma'}
     if row['location'] == 'Hottah Gabbro':
-        # Gunbarrel gabbro (named for Gunbarrel Inlet, SE Great Bear Lake -- the
-        # 'Gunbarrel Gabbro' of Park et al. 1995 = this Hottah sheet): U-Pb
-        # baddeleyite 779.6 +/- 1.4 Ma (95% conf.; Harlan et al., 2003), so
-        # age_sigma = 0.7 Ma (1sigma). NOT the Calder gabbro (779.5 +/- 1.8), a
-        # different Gunbarrel-event sheet.
-        return {'age': 779.6, 'age_sigma': 0.7, 'age_low': '', 'age_high': '',
-                'age_unit': 'Ma'}
-    # Labine Group controls (Ootes et al., 2015 U-Pb); the cited weighted-mean
-    # ages are 95% confidence, so age_sigma is the 1sigma (half of that)
-    if 'tuff' in note:
-        return {'age': 1876.4, 'age_sigma': 1.2, 'age_low': '', 'age_high': '',
-                'age_unit': 'Ma'}
-    if 'andesite' in note and row['role'] != 'conglomerate':
-        return {'age': 1872.6, 'age_sigma': 0.45, 'age_low': '', 'age_high': '',
-                'age_unit': 'Ma'}
-    # volcanic breccia (conglomerate test) — broad Labine Group age
-    return {'age': '', 'age_sigma': '', 'age_low': 1860, 'age_high': 1880,
-            'age_unit': 'Ma'}
+        # Gunbarrel gabbro (Gunbarrel Inlet, SE Great Bear Lake -- the 'Gunbarrel Gabbro'
+        # of Park et al. 1995 = this Hottah sheet): U-Pb baddeleyite 779.6 +/- 1.4 Ma
+        # (95% conf.; Harlan et al., 2003). NOT the Calder gabbro (779.5 +/- 1.8).
+        return {'age_low': HOTTAH[0], 'age_high': HOTTAH[1], 'age_unit': 'Ma'}
+    # Labine Group host rocks: the LaBine Group eruption interval, ca. 1878-1870 Ma
+    # (Ootes et al., 2015); no date is from the sampled outcrops
+    return {'age_low': LABINE[0], 'age_high': LABINE[1], 'age_unit': 'Ma'}
 
 
 def citations_for(row):
@@ -137,23 +158,30 @@ def build_sites(df):
     for _, r in df.iterrows():
         gc, gt, lith = geology_for(r)
         elon = round(360.0 - float(r['lon_W']), 2)
+        lat = 65.70 if str(r['site']) in LAT_TRANSPOSED else float(r['lat'])
+        note = r['note']
+        if str(r['site']) in LABEL_NOTE:
+            note += '. ' + LABEL_NOTE[str(r['site'])]
+        if str(r['site']) in LAT_TRANSPOSED:
+            note += (f". Table 1 prints latitude {r['lat']} N; stored as 65.70 N, the latitude "
+                     'of the dyke it is sampled against (a probable digit transposition)')
         dec, inc, a95 = float(r['dec']), float(r['inc']), float(r['a95'])
-        plon, plat, dp, dm = pmag.dia_vgp(dec, inc, a95, float(r['lat']), elon)
+        plon, plat, dp, dm = pmag.dia_vgp(dec, inc, a95, lat, elon)
         ages = age_fields_for(r)
         rows.append({
-            'age': ages['age'], 'age_high': ages['age_high'],
-            'age_low': ages['age_low'], 'age_sigma': ages['age_sigma'],
+            'age_high': ages['age_high'], 'age_low': ages['age_low'],
             'age_unit': ages['age_unit'],
             'citations': citations_for(r),
-            'description': r['note'],
+            'description': f"Site {r['site']} of Irving et al. (2004, Table 1): {note}.",
             'dir_alpha95': a95, 'dir_dec': dec, 'dir_inc': inc,
             'dir_k': float(r['k']),
             'dir_n_samples': int(r['n_cores']),
             'dir_n_specimens': int(r['n_spec']),
             'dir_polarity': 'n' if r['location'] == 'Cleaver Dykes' else '',
+            'dir_nrm_origin': ORIGIN.get(str(r['site']), 'p'),
             'dir_tilt_correction': 0,
             'geologic_classes': gc, 'geologic_types': gt,
-            'lat': float(r['lat']), 'lithologies': lith,
+            'lat': lat, 'lithologies': lith,
             'location': r['location'], 'lon': elon,
             'method_codes': SITE_METHODS,
             'result_quality': r['quality'], 'result_type': 'i',
@@ -177,7 +205,12 @@ def build_locations(df, sites_df):
     meandir = ipmag.fisher_mean(dec=pole_site_rows['dir_dec'].astype(float).tolist(),
                                 inc=pole_site_rows['dir_inc'].astype(float).tolist())
     n_samples = int(pole_site_rows['dir_n_samples'].sum())
-    n_specimens = int(pole_site_rows['dir_n_specimens'].sum())
+    got = dict(pole_lat=round(pole['inc'], 1), pole_lon=round(pole['dec'], 1),
+               pole_alpha95=round(pole['alpha95'], 1), pole_k=round(pole['k'], 1),
+               n=int(pole['n']), dir_dec=round(meandir['dec'], 1),
+               dir_inc=round(meandir['inc'], 1),
+               dir_alpha95=round(meandir['alpha95'], 1), dir_k=round(meandir['k'], 1))
+    assert got == EXPECT, got
     print('Recreated Cleaver Dykes pole (Fisher mean of %d site VGPs):' % pole['n'])
     print('  plon %.1f  plat %.1f  K %.1f  A95 %.1f  N_samples %d'
           % (pole['dec'], pole['inc'], pole['k'], pole['alpha95'], n_samples))
@@ -194,7 +227,7 @@ def build_locations(df, sites_df):
     lat_n, lat_s, lon_e, lon_w = bbox(cleaver_sites)
 
     cleaver = {
-        'age': '', 'age_high': 1745, 'age_low': 1736, 'age_sigma': '',
+        'age': 1740, 'age_high': 1745, 'age_low': 1736,
         'age_unit': 'Ma', 'citations': IRVING_DOI,
         'geologic_classes': 'Intrusive', 'lat_n': lat_n, 'lat_s': lat_s,
         'lithologies': 'Diabase', 'location': 'Cleaver Dykes',
@@ -203,19 +236,20 @@ def build_locations(df, sites_df):
         'description': (
             'Paleomagnetic pole for the ca. 1740 Ma Cleaver Dykes, a swarm of '
             'subvertical, post-orogenic diabase dykes of the Great Bear magmatic '
-            'zone (Hottah terrane), Wopmay Orogen, northwest Canadian Shield '
-            '(Irving et al., 2004). U-Pb baddeleyite age 1740 +5/-4 Ma. Pole is '
-            'the Fisher mean of the VGPs of the 17 Cleaver dyke site means of the '
-            "published 'Cleaver magnetization' (single, SE-and-down 'normal' "
-            'polarity carried by fine-grained magnetite, thermal unblocking '
-            '500-600 C). The Echo Bay re-sampling (site 172, the resampling of '
-            'site 144 of Irving et al. 1972a) is excluded from the mean. Directions '
-            'are in geographic coordinates; the subvertical dykes require no tilt '
-            'correction. Positive baked-contact test (dyke 34/22 bake adjacent '
-            'Labine Group andesite/tuff) and positive inverse baked-contact test '
-            '(the younger ca. 1590 Ma Western Channel Diabase and ca. 780 Ma Hottah '
-            'Gabbro that cut the dykes carry different directions) support that '
-            'the magnetization is primary.'),
+            'zone, Wopmay Orogen, northwest Canadian Shield (Irving et al., 2004). '
+            'The age is the U-Pb baddeleyite upper intercept 1740 +5/-4 Ma (2 '
+            'sigma) on a thick Cleaver dyke at Conjuror Bay. The pole is the Fisher '
+            "mean of the VGPs of the 17 dyke site means of the 'Cleaver "
+            "magnetization' (SE and down, 'normal' polarity, carried by fine-grained "
+            'magnetite with unblocking temperatures of 500-600 C); site VGPs are '
+            'calculated from the published site directions. The Echo Bay site 172 '
+            '(resampling of site 144 of Irving et al., 1972a) is excluded, as in the '
+            'published mean. Directions are in geographic coordinates; the '
+            'subvertical dykes need no tilt correction. Baked Labine Group andesite '
+            'at the contact of dyke 34 carries the Cleaver direction while andesite '
+            '50 m away does not (positive baked-contact test), and the younger '
+            'Western Channel Diabase and ca. 780 Ma Hottah Gabbro that cut the dykes '
+            'carry different directions (positive inverse contact test).'),
         'dir_tilt_correction': 0,
         'method_codes': ('LP-DIR-AF:LP-DIR-T:DE-BFL:DE-FM:DE-VGP:DA-DIR-GEO:'
                          'GM-UPB-CC:ST-C:ST-C-I'),
@@ -224,8 +258,7 @@ def build_locations(df, sites_df):
         'dir_alpha95': round(meandir['alpha95'], 1), 'dir_k': round(meandir['k'], 1),
         # stored as str so the count columns (absent on the container rows) are
         # not upcast to float (99.0) when the location rows are combined
-        'dir_n_sites': str(int(meandir['n'])), 'dir_n_samples': str(n_samples),
-        'dir_n_specimens': str(n_specimens),
+        'dir_n_sites': str(int(meandir['n'])),
         'pole_alpha95': round(pole['alpha95'], 1), 'pole_k': round(pole['k'], 1),
         'pole_lat': round(pole['inc'], 1), 'pole_lon': round(pole['dec'], 1),
         'pole_n_sites': int(pole['n']),
@@ -241,7 +274,7 @@ def build_locations(df, sites_df):
     labine_sites = ['24', '32', '33', '35', '36']
     lat_n2, lat_s2, lon_e2, lon_w2 = bbox(labine_sites)
     labine = {
-        'age': '', 'age_high': 1880, 'age_low': 1860, 'age_sigma': '',
+        'age_high': LABINE[1], 'age_low': LABINE[0],
         'age_unit': 'Ma', 'citations': f'{IRVING_DOI}:{OOTES_DOI}',
         'geologic_classes': 'Extrusive', 'lat_n': lat_n2, 'lat_s': lat_s2,
         'lithologies': 'Tuff:Andesite:Volcaniclastic Breccia',
@@ -249,32 +282,30 @@ def build_locations(df, sites_df):
         'lon_e': lon_e2, 'lon_w': lon_w2,
         'continent_ocean': 'North America', 'country': 'Canada',
         'description': (
-            'Labine Group (Great Bear magmatic zone, ca. 1875 Ma; Ootes et al., '
-            '2015) host rocks used for the Cleaver Dykes field tests (Irving et '
-            'al., 2004). The clearest positive baked-contact test is at dyke 34: '
-            'baked andesite at the contact (site 35) carries the Cleaver '
-            'magnetization while andesite 50 m away (site 36) retains a distinct '
-            'pre-Cleaver direction (ST-C). A companion test is recorded at dyke 22 '
-            'against Labine tuff (contact site 32, distal site 33); note that the '
-            'Table 1 directions of Irving et al. (2004) for the dyke-22 tuff pair '
-            'are inconsistent with the accompanying text (which reports the '
-            'contact tuff in agreement with the dyke), so only the dyke-34 test is '
-            'treated as unambiguous here. Site directions are archived exactly as '
-            'published in Table 1. Andesite boulders in a Labine Group volcanic '
-            'breccia (site 24) show dispersed directions (conglomerate test, '
-            'ST-G), indicating the host has not been regionally remagnetized.'),
+            'Labine Group host rocks of the Cleaver Dykes field tests (Irving et '
+            'al., 2004); the age range is the LaBine Group eruption interval, ca. '
+            '1878-1870 Ma (Ootes et al., 2015). Baked andesite at the contact of '
+            'dyke 34 (site 35) carries the Cleaver magnetization while andesite 50 m '
+            'away (site 36) retains a different direction (positive baked-contact '
+            'test, ST-C). At dyke 22 the text reports baked tuff at the contact in '
+            'agreement with the dyke and tuff 25 m away in a different direction; in '
+            'Table 1 it is the site 33 direction (labelled 25 m from the dyke) that '
+            'agrees with the dyke, and the site 33 NRM intensity is ten times that of '
+            'site 32, so the Table 1 labels of sites 32 and 33 may be exchanged. The '
+            'sites are stored as labelled in Table 1. Andesite boulders in a volcanic '
+            'breccia (site 24) have dispersed directions (conglomerate test, ST-G), '
+            'so the host rocks have not been regionally remagnetized. Table 1 '
+            'prints latitude 65.07 N for sites 32, 33, 35 and 36, whereas dykes 22 '
+            'and 34, against which they were sampled, are at 65.70 N with the same '
+            'longitudes; they are stored at 65.70 N (a probable digit transposition).'),
         'dir_tilt_correction': 0,
         'method_codes': 'LP-DIR-AF:LP-DIR-T:DE-BFL:DE-FM:ST-C:ST-G',
-        'pole_alpha95': '', 'pole_k': '', 'pole_lat': '', 'pole_lon': '',
-        'pole_n_sites': '',
-        'result_name': 'Labine Group baked-contact and conglomerate tests',
-        'result_quality': 'g', 'result_type': 'a',
         'sites': ':'.join(labine_sites),
     }
 
     lat_n3, lat_s3, lon_e3, lon_w3 = bbox(['45'])
     hottah = {
-        'age': 779.6, 'age_high': '', 'age_low': '', 'age_sigma': 0.7,
+        'age_low': HOTTAH[0], 'age_high': HOTTAH[1],
         'age_unit': 'Ma', 'citations': f'{IRVING_DOI}:{HARLAN_DOI}',
         'geologic_classes': 'Intrusive', 'lat_n': lat_n3, 'lat_s': lat_s3,
         'lithologies': 'Gabbro', 'location': 'Hottah Gabbro',
@@ -291,15 +322,31 @@ def build_locations(df, sites_df):
             'event).'),
         'dir_tilt_correction': 0,
         'method_codes': 'LP-DIR-AF:LP-DIR-T:DE-BFL:DE-FM',
-        'pole_alpha95': '', 'pole_k': '', 'pole_lat': '', 'pole_lon': '',
-        'pole_n_sites': '',
-        'result_name': 'Hottah (Gunbarrel) Gabbro ca. 780 Ma',
-        'result_quality': 'g', 'result_type': 'a',
         'sites': '45',
     }
-    # the pole row carries dir_*/contact_test columns the container rows lack;
-    # union the columns and leave them empty for Labine/Hottah
-    return pd.DataFrame([cleaver, labine, hottah]).fillna('')
+    all_cleaver = {k: cleaver[k] for k in (
+        'location', 'location_type', 'continent_ocean', 'country', 'geologic_classes',
+        'lithologies', 'age_unit')}
+    all_rows = sites_df[sites_df['location'] == 'Cleaver Dykes']
+    all_cleaver.update({
+        'sites': ':'.join(all_rows['site']), 'citations': IRVING_DOI,
+        'method_codes': 'LP-DIR-AF:LP-DIR-T:DE-BFL:DE-FM:DA-DIR-GEO:GM-UPB-CC',
+        'lat_n': all_rows['lat'].max(), 'lat_s': all_rows['lat'].min(),
+        'lon_e': all_rows['lon'].max(), 'lon_w': all_rows['lon'].min(),
+        'age_low': 1736, 'age_high': 1745,
+        'description': (
+            'All Cleaver Dyke sites of Irving et al. (2004, Table 1). Site in no pole: the '
+            'Echo Bay site 172 (resampling of site 144 of Irving et al., 1972a), excluded '
+            'from the published mean. Age bracket: the U-Pb baddeleyite upper intercept '
+            '1740 +5/-4 Ma (2 sigma) on a thick Cleaver dyke at Conjuror Bay (ages '
+            'table).'),
+    })
+    # the pole row carries dir_*/pole_*/contact_test columns the other rows lack;
+    # union the columns and leave them empty there
+    locs = pd.DataFrame([all_cleaver, cleaver, labine, hottah])
+    for c in ('age', 'pole_n_sites', 'dir_n_sites', 'dir_tilt_correction'):
+        locs[c] = pd.to_numeric(locs[c]).astype('Int64')
+    return locs
 
 
 AGE_COLS = ['location', 'age', 'age_sigma', 'age_low', 'age_high', 'age_unit',
@@ -326,21 +373,26 @@ def build_ages():
          'timescale_eon': 'Proterozoic', 'timescale_era': 'Paleoproterozoic',
          'timescale_period': 'Statherian',
          'description': ('U-Pb baddeleyite, modified York regression upper '
-                         'intercept 1740 +5/-4 Ma (Irving et al., 2004)')},
+                         'intercept 1740 +5/-4 Ma (2 sigma), thick Cleaver dyke at '
+                         'Conjuror Bay (Irving et al., 2004)')},
         {'location': 'Labine Group', 'age': '1876.4', 'age_sigma': '1.2',
          'age_low': '', 'age_high': '', 'age_unit': 'Ma',
          'method_codes': 'GM-UPB', 'citations': OOTES_DOI,
          'timescale_eon': 'Proterozoic', 'timescale_era': 'Paleoproterozoic',
          'timescale_period': 'Orosirian',
-         'description': ('Labine Group rhyolite tuff, weighted-mean 207Pb/206Pb '
-                         'U-Pb 1876.4 +/- 2.4 Ma (95% conf.; Ootes et al., 2015)')},
+         'description': ('LaBine Group felsic ash-tuff at DeVries Lake, zircon '
+                         'weighted-mean 207Pb/206Pb 1876.4 +/- 2.4 Ma (95% conf.; '
+                         'Ootes et al., 2015); a dated LaBine Group unit, not one '
+                         'of the sampled outcrops')},
         {'location': 'Labine Group', 'age': '1872.6', 'age_sigma': '0.45',
          'age_low': '', 'age_high': '', 'age_unit': 'Ma',
          'method_codes': 'GM-UPB', 'citations': OOTES_DOI,
          'timescale_eon': 'Proterozoic', 'timescale_era': 'Paleoproterozoic',
          'timescale_period': 'Orosirian',
-         'description': ('Labine Group andesite, U-Pb 1872.6 +/- 0.9 Ma '
-                         '(95% conf.; Ootes et al., 2015)')},
+         'description': ('LaBine Group fragmental andesite at Beaverlodge Lake, '
+                         'zircon weighted-mean 207Pb/206Pb 1872.6 +/- 0.9 Ma (95% '
+                         'conf.; Ootes et al., 2015); a dated LaBine Group unit, '
+                         'not one of the sampled outcrops')},
         {'location': 'Hottah Gabbro', 'age': '779.6', 'age_sigma': '0.7',
          'age_low': '', 'age_high': '', 'age_unit': 'Ma',
          'method_codes': 'GM-UPB', 'citations': HARLAN_DOI,
@@ -354,9 +406,9 @@ def build_ages():
 
 
 def write_table(df, path, table_name):
-    with open(path, 'w') as f:
+    with open(path, 'w', encoding='utf-8') as f:
         f.write(f'tab delimited\t{table_name}\n')
-    df.to_csv(path, sep='\t', index=False, mode='a')
+        df.to_csv(f, sep='\t', index=False)
     print(f'-I- wrote {path} ({len(df)} rows)')
 
 
@@ -390,19 +442,18 @@ def _validate(upload_path, tables):
     except Exception as exc:  # pragma: no cover
         print(f'-W- could not import validator ({exc}); skipping validation')
         return
-    if not validate_upload_file(upload_path, tables=tables):
-        print('-W- validation reported problems above; review before uploading')
+    if not validate_upload_file(upload_path, tables=tables, server=True):
+        raise SystemExit('MagIC validation failed')
 
 
 def write_combined_upload(loc_df, sites_df, ages_df):
     """Write the combined MagIC upload file (locations + sites + ages) for the
     three Cleaver locations, using canonical ``tab delimited`` markers and the
-    ``>>>>>>>>>>`` table separator. Named ``<Location-names>_<DD.Mon.YYYY>.txt``.
+    ``>>>>>>>>>>`` table separator. Named ``Irving2004_Cleaver_Dykes_<DD.Mon.YYYY>.txt``.
     """
-    names = '_'.join(loc.replace(' ', '-') for loc in sorted(loc_df['location']))
     stamp = date.today().strftime('%d.%b.%Y')
-    out = os.path.join(OUT_DIR, f'{names}_{stamp}.txt')
-    with open(out, 'w') as f:
+    out = os.path.join(OUT_DIR, f'Irving2004_Cleaver_Dykes_{stamp}.txt')
+    with open(out, 'w', encoding='utf-8') as f:
         for table, df in [('locations', loc_df), ('sites', sites_df),
                           ('ages', ages_df)]:
             if table != 'locations':
