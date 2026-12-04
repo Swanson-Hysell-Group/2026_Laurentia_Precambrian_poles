@@ -52,7 +52,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Osler Volcanic Group reverse upper](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1105 | A | 271.8 | 48.6 | 203.4 | 42.3 | 3.7 | 45.1 | Swanson-Hysell et al. (2019) |
 | Laurentia | [Coldwell Complex](pole_notebooks/1107_Coldwell.ipynb) | 1107 | B | 273.5 | 48.8 | 206.5 | 47.2 | 4.8 | 49.2 | Kulakov et al. (2014) |
 | Laurentia | [Osler Volcanic Group reverse middle](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1107 | A | 272.3 | 48.8 | 211.3 | 42.7 | 8.2 | 50.5 | Swanson-Hysell et al. (2014) |
-| Laurentia | [Nipigon sills](pole_notebooks/1108_Nipigon.ipynb) | 1108 | A | 271.3 | 48.9 | 220.3 | 51.2 | 5.2 | 59.0 | [This compilation](pole_notebooks/1108_Nipigon.ipynb) (Dubois, 1962; Robertson and Fahrig, 1971; Pesonen, 1979; Middleton et al., 2004; Borradaile and Middleton, 2006; Piispa et al., 2027) |
+| Laurentia | [Nipigon sills](pole_notebooks/1108_Nipigon.ipynb) | 1108 | A | 271.4 | 49.0 | 219.4 | 47.8 | 6.1 | 57.6 | [This compilation](pole_notebooks/1108_Nipigon.ipynb) (Dubois, 1962; Robertson and Fahrig, 1971; Pesonen, 1979; Middleton et al., 2004; Borradaile and Middleton, 2006; Piispa et al., 2027) |
 | Laurentia | [Osler Volcanic Group reverse lower](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1108 | A | 272.3 | 48.8 | 218.6 | 40.9 | 4.8 | 54.6 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Lowermost Mamainse Point volcanics -R1](pole_notebooks/1109_Mamainse_Point_Volcanics.ipynb) | 1109 | A | 275.3 | 47.1 | 227.0 | 49.5 | 5.3 | 62.9 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Abitibi Dykes](pole_notebooks/1141_Abitibi.ipynb) | 1141 | A | 279.0 | 48.0 | 213.4 | 50.4 | 12.6 | 54.6 | Ernst and Buchan (1993) |

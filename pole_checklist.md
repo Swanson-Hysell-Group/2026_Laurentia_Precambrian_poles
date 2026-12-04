@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 63, MagIC contributed 50.
+Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 64, MagIC contributed 51.
 
 ## Laurentia
 
@@ -46,7 +46,7 @@ Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC dev
 | Coldwell Complex (RESULT# 9838; nominal age 1107 Ma) |  | ✓ | ✓ | ✓ |
 | Lower third Osler volcanics -R (RESULT# 9515; nominal age 1108 Ma) |  | ✓ | ✓ |  |
 | Lowermost Mamainse Point volcanics -R1 (RESULT# 9510; nominal age 1109 Ma) |  | ✓ | ✓ | ✓ |
-| MEAN Nipigon sills and lavas (RESULT# new; nominal age 1111 Ma) |  | ✓ |  |  |
+| MEAN Nipigon sills and lavas (RESULT# new; nominal age 1108 Ma) |  | ✓ | ✓ | ✓ |
 | Abitibi Dykes (RESULT# 7193; nominal age 1141 Ma) |  | ✓ | ✓ | ✓ |
 | NW Ontario Lamprophyre Dykes (RESULT# 9886; nominal age 1144 Ma) |  | ✓ | ✓ | ✓ |
 | Sudbury Dykes Combined (RESULT# 2175; nominal age 1235 Ma) |  | ✓ | ✓ | ✓ |

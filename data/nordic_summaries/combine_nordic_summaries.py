@@ -192,7 +192,7 @@ POLE_REFERENCES = {
     'Osler Volcanic Group reverse middle': ['Swanson-Hysell2014b'],
     'Nipigon sills': [
         'Dubois1962a', 'Robertson1971a', 'Pesonen1979a',
-        'Middleton2004a', 'Borradaile2006a'
+        'Middleton2004a', 'Borradaile2006a', 'Piispa2027a'
     ],
     'Osler Volcanic Group reverse lower': ['Swanson-Hysell2014b'],
     'Lowermost Mamainse Point volcanics -R1': ['Swanson-Hysell2014a'],
