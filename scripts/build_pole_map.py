@@ -632,6 +632,28 @@ def _province_legend_html(provinces):
         '<br>Whitmeyer &amp; Karlstrom (2007)</div></div>')
 
 
+MAGIC_URL = "https://earthref.org/MagIC/{}"
+
+
+def magic_id(row):
+    """The pole's MagIC contribution id as a string, or '' when it has none.
+
+    Args:
+        row (pd.Series): A pole row; ``MAGIC #`` may be blank, NaN or carry a
+            trailing ``.0`` from a numeric round trip.
+
+    Returns:
+        str: e.g. ``'20999'``, or ``''``.
+    """
+    value = row.get("MAGIC #", "")
+    if pd.isna(value):
+        return ""
+    value = str(value).strip()
+    if value.endswith(".0"):
+        value = value[:-2]
+    return value if value.isdigit() else ""
+
+
 def _pole_marker(row, color, slug):
     """Build a clickable pole marker: circle for Grade A, square for Grade B."""
     slat, slon = float(row["SLAT"]), to_pm180(row["SLONG"])
@@ -672,6 +694,8 @@ def _pole_marker(row, color, slug):
         f"{pole_lines}"
         f"{paleolat_line}"
         f"{pole_reference(row)}"
+        + (f"<br>MagIC: <a href='{MAGIC_URL.format(magic_id(row))}' target='_blank' "
+           f"rel='noopener'>{magic_id(row)}</a>" if magic_id(row) else "")
         + (f"<br>{notebook_line}" if notebook_line else "")
         + "</div>")
     popup = folium.Popup(popup_html, max_width=320)
@@ -770,8 +794,8 @@ def build_table(df):
         str: A GitHub-flavored Markdown table.
     """
     header = ("| Terrane | Unit | Age (Ma) | Rating | Site lon | Site lat "
-              "| Plon | Plat | A95 | Duluth paleolat | Pole reference |")
-    sep = "|" + "|".join(["---"] * 11) + "|"
+              "| Plon | Plat | A95 | Duluth paleolat | Pole reference | MagIC |")
+    sep = "|" + "|".join(["---"] * 12) + "|"
     lines = [header, sep]
     for _, row in df.iterrows():
         # Published notebooks (stem prefix <= PUBLISH_AGE_MAX) link; older poles
@@ -790,9 +814,16 @@ def build_table(df):
             f"| {fmt(row['_plat_uncorrected'])} "
             f"| {fmt(row['_a95_uncorrected'])} "
             f"| {fmt(row['_duluth_paleolat_uncorrected'])} "
-            f"| {pole_reference(row, nb_href)} |"
+            f"| {pole_reference(row, nb_href)} "
+            f"| {magic_cell(row)} |"
         )
     return "\n".join(lines)
+
+
+def magic_cell(row):
+    """Markdown link to the pole's MagIC contribution, or '–' when it has none."""
+    mid = magic_id(row)
+    return f"[{mid}]({MAGIC_URL.format(mid)})" if mid else "–"
 
 
 def build_kent_table(df):
@@ -836,7 +867,7 @@ def build_kent_table(df):
 
 
 USE_COLS = ["Terrane", "ROCKNAME", "SLAT", "SLONG", "PLAT", "PLONG", "A95",
-            "nominal age", "Grade", "POLE AUTHORS", "YEAR"]
+            "nominal age", "Grade", "POLE AUTHORS", "YEAR", "MAGIC #"]
 
 
 def _prep(df):
