@@ -483,6 +483,29 @@ def apply_kent_poles(df, verbose=True):
     return df
 
 
+# Poles that first appear in this compilation, recombined or recompiled from
+# site-level data of more than one study or unit, with no published counterpart.
+# Their reference cell reads "This compilation" and links to the notebook, which
+# names every source study (the LaTeX pole table cites them from bib keys).
+NEW_COMPILATION_POLES = {
+    'Mackenzie dykes recompiled',
+    'Nipigon sills',
+    'West Gardar Dykes',
+    'Gardar Younger Giant Dyke Complex',
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites',
+    'Chuar Group (combined)',
+}
+
+
+def pole_reference(row, notebook_href=None):
+    """Reference label for a pole: 'This compilation' (linked to the notebook
+    when ``notebook_href`` is given) for poles new to this compilation, else
+    the first-author short reference."""
+    if row['ROCKNAME'] in NEW_COMPILATION_POLES:
+        return f"[This compilation]({notebook_href})" if notebook_href else "This compilation"
+    return short_reference(row['POLE AUTHORS'], row['YEAR'])
+
+
 def short_reference(authors, year):
     """Compact 'first-author et al. (year)' reference string.
 
@@ -635,7 +658,7 @@ def _pole_marker(row, color, slug):
         f"Site: {fmt(row['SLAT'])}&deg;N, {fmt(slon)}&deg;E<br>"
         f"{pole_lines}"
         f"{paleolat_line}"
-        f"{short_reference(row['POLE AUTHORS'], row['YEAR'])}"
+        f"{pole_reference(row)}"
         + (f"<br>{notebook_line}" if notebook_line else "")
         + "</div>")
     popup = folium.Popup(popup_html, max_width=320)
@@ -740,8 +763,8 @@ def build_table(df):
     for _, row in df.iterrows():
         # Published notebooks (stem prefix <= PUBLISH_AGE_MAX) link; older poles
         # are still listed as plain text.
-        link = (f"[{row['ROCKNAME']}](pole_notebooks/{row['_stem']}.ipynb)"
-                if row["_publish"] else str(row["ROCKNAME"]))
+        nb_href = f"pole_notebooks/{row['_stem']}.ipynb" if row["_publish"] else None
+        link = f"[{row['ROCKNAME']}]({nb_href})" if nb_href else str(row["ROCKNAME"])
         # Every pole is listed as measured. A dagger marks the sedimentary units
         # whose inclination-shallowing correction is tabulated separately below.
         if row.get("_kent", False):
@@ -754,7 +777,7 @@ def build_table(df):
             f"| {fmt(row['_plat_uncorrected'])} "
             f"| {fmt(row['_a95_uncorrected'])} "
             f"| {fmt(row['_duluth_paleolat_uncorrected'])} "
-            f"| {short_reference(row['POLE AUTHORS'], row['YEAR'])} |"
+            f"| {pole_reference(row, nb_href)} |"
         )
     return "\n".join(lines)
 
