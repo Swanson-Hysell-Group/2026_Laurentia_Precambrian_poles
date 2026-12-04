@@ -101,7 +101,7 @@ def site_row(t):
         codes = (['SO-MAG'] if site == 'D10' else ['SO-SUN']) + codes
     geo = {'dyke': ('Intrusive', 'Volcanic Dike', 'Diabase'),
            'gneiss': ('Metamorphic', 'Baked Contact', 'Gneiss'),
-           'qdiorite': ('Intrusive', 'Baked Contact', 'Quartz Diorite')}[kind]
+           'qdiorite': ('Intrusive', 'Baked Contact', 'Quartz diorite')}[kind]
     plon, plat, dp, dm = pmag.dia_vgp(dec, inc, a95, LAT, LON)
     return {
         'site': site, 'site_alternatives': alt, 'location': LOCATION,

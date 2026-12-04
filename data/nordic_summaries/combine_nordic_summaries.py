@@ -392,25 +392,30 @@ KEY_POLES = {
                    'adopted here'),
 
     # -- Northeastern Greenland, ca. 1382 Ma. Buchan's key pole "Midsommerso
-    # sills, dykes and related volcanics" is a grand mean of exactly these
-    # three units -- his N of "10s, 9s, 19s" matches the site counts of the
-    # Midsommerso dolerites (10), Victoria Fjord dykes (9) and Zig-Zag Dal
-    # basalts (19), and his footnote j names all three. Here the basalts and
-    # the dolerites, sampled in one study, are combined into one pole and the
-    # Victoria Fjord dykes stay a separate pole. The baked-contact test
-    # earning his designation is the one in the Victoria Fjord dykes
-    # (Abrahamsen and Van der Voo, 1987), which he cites as the field-test
-    # reference for the grand mean. His call is carried to the Victoria Fjord
-    # pole only: that test is not part of the Zig-Zag Dal-Midsommersoe pole,
-    # which has no field test of its own.
+    # sills, dykes and related volcanics" (11N, 239E, A95 10) is the mean of
+    # three unit poles -- his N of "10s, 9s, 19s" and footnote j are the
+    # Midsommerso dolerites, the Victoria Fjord dykes and the Zig-Zag Dal
+    # basalts. Its dual polarity and its baked-contact test come from the
+    # Victoria Fjord dykes, and its age from the Midsommerso dolerites. Here
+    # the basalts and dolerites are combined into one pole and the Victoria
+    # Fjord dykes are kept separate, because the inverted Zig-Zag
+    # Dal-Midsommerso pole lies 10.4 deg from the Victoria Fjord pole and the
+    # two fail common-mean tests. Neither pole alone meets his criteria, so
+    # neither is flagged.
     'Victoria Fjord dolerite dykes': (
-        True, 'b', 'component of the Buchan (2013) Table 1 Midsommerso grand '
-                   'mean; carries the positive baked-contact test he cites '
-                   'for it. NOTE: these dykes have no direct radiometric date '
-                   '-- their age rests on the antipodality of their directions '
-                   'to the dated Midsommerso dolerites, which Buchan accepted '
-                   'in folding them into one 1382 +/- 2 Ma pole'),
-    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': (False, '', 'no field test'),
+        False, '', 'not flagged: one of the three units of the Buchan (2013) '
+                   'Midsommerso key pole, a mean of unit poles, to which it '
+                   'contributes the baked-contact test and dual polarity. '
+                   'Kept separate because it lies 10.4 deg from the inverted '
+                   'Zig-Zag Dal-Midsommerso pole and fails common-mean tests '
+                   'with it; on its own it has no radiometric date'),
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': (
+        False, '', 'not flagged: two of the three units of the Buchan (2013) '
+                   'Midsommerso key pole, a mean of unit poles. Its field '
+                   'test and dual polarity came from the Victoria Fjord '
+                   'dykes, which are kept separate (10.4 deg apart, failing '
+                   'common-mean tests); on its own this pole has no field '
+                   'test'),
 
     # -- Gardar province, southern Greenland. Buchan lists none of these
     # despite the Piper (1977, 1992) data long predating his review. Two
