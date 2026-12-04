@@ -11,6 +11,11 @@ The compilation spans 1800 Ma to the present. Precambrian poles are the site-lev
 Paleolatitude of Duluth implied by Laurentia poles from 1800 Ma to the present.
 :::
 
+The same figure is interactive below: hover over a pole for its name, age, grade and implied paleolatitude, and click a pole of the compilation to open its assessment page. Clicking a legend entry hides or shows that group of poles, and the toolbar zooms and pans.
+
+:::{embed} #duluth-paleolat-interactive
+:::
+
 The updated compilation is compared with the compilation as of the 2017 Nordic workshop for 1180–700 Ma interval. The upper panel is that 2017 compilation ([Evans et al., 2021](https://doi.org/10.1016/B978-0-12-818533-9.00007-2)) and the lower panel is the updated one. Bands mark the Grenvillian Orogeny (Rodinia assembly), the stable supercontinent interior, and Rodinia break-up.
 
 :::{figure} _static/Laurentia_paleolatitude_comparison_1180_700.png

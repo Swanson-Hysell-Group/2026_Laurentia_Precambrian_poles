@@ -9,6 +9,7 @@ dependencies:
   - matplotlib
   - cartopy
   - folium
+  - bokeh
   - nbformat
   - openpyxl
   - pip

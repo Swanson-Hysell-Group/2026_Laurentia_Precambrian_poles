@@ -16,9 +16,11 @@ tables: ## Rebuild the combined pole CSVs and the manuscript LaTeX tables
 	python data/nordic_summaries/combine_nordic_summaries.py
 	python data/nordic_summaries/build_kent_poles.py
 
-figures: tables ## Regenerate the pole map, compilation table, and paleolatitude figure from the CSVs
+figures: tables ## Regenerate the pole map, compilation table, and paleolatitude figures from the CSVs
 	python scripts/build_pole_map.py
 	python scripts/build_paleolatitude_figure.py
+	python scripts/build_paleolatitude_compilation_figure.py
+	python scripts/build_paleolatitude_interactive.py
 
 build: figures ## Build the book (static HTML)
 	jupyter book build --html
