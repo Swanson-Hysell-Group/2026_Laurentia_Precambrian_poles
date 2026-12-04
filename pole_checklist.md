@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 63, MagIC contributed 44.
+Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 63, MagIC contributed 45.
 
 ## Laurentia
 
@@ -50,7 +50,7 @@ Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC dev
 | Abitibi Dykes (RESULT# 7193; nominal age 1141 Ma) |  | ✓ | ✓ | ✓ |
 | NW Ontario Lamprophyre Dykes (RESULT# 9886; nominal age 1144 Ma) |  | ✓ | ✓ | ✓ |
 | Sudbury Dykes Combined (RESULT# 2175; nominal age 1238 Ma) |  | ✓ | ✓ |  |
-| Mackenzie dykes grand mean (RESULT# B+00; nominal age 1267 Ma) |  | ✓ | ✓ |  |
+| Mackenzie dykes grand mean (RESULT# B+00; nominal age 1267 Ma) |  | ✓ | ✓ | ✓ |
 | Nain Anorthosite (RESULT# 2180; nominal age 1315 Ma) |  | ✓ | ✓ | ✓ |
 | Pilcher, Garnet Range and Libby Formations (RESULT# 9030; nominal age 1385 Ma) |  | ✓ | ✓ | ✓ |
 | McNamara Formation (RESULT# 9031; nominal age 1392 Ma) |  | ✓ | ✓ | ✓ |

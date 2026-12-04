@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_sigma	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Mackenzie igneous event	1267	1	Ma	GM-UPB-CC-T0	10.1016/0012-821X(89)90122-2	Proterozoic	Mesoproterozoic	Ectasian	U-Pb baddeleyite upper-intercept age of four Mackenzie diabase dykes (Snow Bunting Lake, Overby Lake, Schultz Lake and Tremblay Lake), 1267 +/- 2 Ma (two sigma; LeCheminant and Heaman, 1989).
+Mackenzie igneous event	1270	2	Ma	GM-UPB-CC-T0	10.1016/0012-821X(89)90122-2	Proterozoic	Mesoproterozoic	Ectasian	U-Pb baddeleyite and zircon upper-intercept age of the Muskox intrusion, 1270 +/- 4 Ma (two sigma; LeCheminant and Heaman, 1989).

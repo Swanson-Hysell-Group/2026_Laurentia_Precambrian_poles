@@ -63,7 +63,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Greenland | [Hviddal](pole_notebooks/1184_Hviddal.ipynb) | 1184 | B | 313.7 | 60.9 | 215.6 | 34.1 | 9.6 | 44.1 | Piper (1977) |
 | Laurentia-Scotland | [Stoer Group](pole_notebooks/1199_Stoer.ipynb)&dagger; | 1199 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) |
 | Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.3 | -2.5 | 2.5 | 8.0 | Palmer et al. (1977) |
-| Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.5 | 2.6 | 2.8 | 9.8 | Fahrig et al. (2026) |
+| Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.3 | 2.5 | 2.8 | 9.6 | Fahrig et al. (2026) |
 | Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1269_North_Qoroq.ipynb) | 1269 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) |
 | Laurentia-Greenland | [West Gardar Dykes](pole_notebooks/1275_West_Gardar_dykes.ipynb) | 1275 | B | 311.8 | 61.2 | 208.6 | 5.8 | 4.0 | 19.3 | Piper et al. (1995) |
 | Laurentia | [Nain Anorthosite](pole_notebooks/1315_Nain.ipynb) | 1315 | B | 298.2 | 56.5 | 205.8 | 11.3 | 2.4 | 27.2 | Murthy (1978) |
