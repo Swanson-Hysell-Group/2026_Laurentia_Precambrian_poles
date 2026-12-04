@@ -26,7 +26,10 @@ Each pole credits every study that contributed sites to it, taken from
 ``POLE AUTHORS`` and ``YEAR`` by :func:`citekey`. The keys are written out
 rather than looked up, so the table renders identically wherever it is built;
 whether every key resolves is settled by the manuscript's BibTeX file at
-compile time.
+compile time. A second reference column credits the source(s) of the
+geochronology each pole's age rests on, taken from :data:`AGE_REFERENCES`,
+which was compiled from the "Age constraints" section and ``REF_method`` text
+of each pole notebook and keyed against the same bib.
 
 Usage:
     python combine_nordic_summaries.py
@@ -67,14 +70,14 @@ EXCLUDED_POLES = {
         'out of scope: the compilation covers Laurentia from ca. 1800 Ma, and '
         'the Baker Lake Group strata sampled by Park et al. (1973) are ca. '
         '1830-1790 Ma (Rainbird et al., 2003, 2006). The ca. 1756 Ma Wharton '
-        'Group pole of Raub et al. (2026) carries the upper Dubawnt '
+        'Group pole of Raub et al. (2027) carries the upper Dubawnt '
         'Supergroup in the compilation instead. There is a second, '
         'independent reason for caution: the Baker Lake pole sits only 1.6 '
         'deg from the Wharton pole despite an age gap of ~40 Myr, and up to '
         '77 Myr against the older bound of its bracket. Either apparent polar '
         'wander was near-stationary across that interval, or the Baker Lake '
         'remanence was reset during Wharton time -- a possibility the Park et '
-        'al. (1973) data carry no field test to exclude. Raub et al. (2026) '
+        'al. (1973) data carry no field test to exclude. Raub et al. (2027) '
         'describe the two as complementary rather than raising '
         'remagnetization, but the coincidence is worrisome'),
 }
@@ -150,6 +153,20 @@ ROCKNAME_ALIASES = {
 # added with it: Larochelle (1967), Murthy et al. (1968), Evans et al. (1975),
 # Stupavsky & Symons (1982) and Fahrig (1986).
 #
+# Rule: a pole credits every study whose paleomagnetic data (site, cooling-unit
+# or study means) enter its mean, as set by the notebook's selection of sites,
+# and only those. Studies cited for the age, for a field test or for comparison,
+# and compilations that only re-averaged earlier data (e.g. Denyszyn et al.,
+# 2009 for the Franklin VGPs), are not credited. The exception is a pole taken from a compilation
+# rather than calculated here: the Torridon and Stoer poles are the Lulea
+# Working Group grand means carried in Evans et al. (2021), so they cite Evans et
+# al. (2021) followed by the studies it averages (POLE_MEAN_OF). Where a site row cites both an earlier
+# study and a later one that re-reported it (e.g. Swanson-Hysell et al., 2009
+# and 2014a at Mamainse Point; Harlan et al., 1997 and Park et al., 1995 as
+# compiled by Ding et al., 2025), both are credited. Lists run oldest first.
+# As in AGE_REFERENCES, an entry that is not a citation key is a data study not
+# yet in the bib; it is set as plain text, in order, and listed by the build.
+#
 # Keys follow the manuscript's SurnameYYYY[a-z] convention. A ROCKNAME absent
 # from this mapping falls back to citekey() on its own POLE AUTHORS/YEAR, which
 # gives the "a" suffix and so needs checking against the bib; the table build
@@ -161,10 +178,13 @@ POLE_REFERENCES = {
     'Baie des Moutons complex A': ['McCausland2011a'],
     'Baie des Moutons complex B': ['McCausland2011a'],
     'Long Range Dykes': ['Murthy1992a'],
-    'Franklin event grand mean': ['Denyszyn2009b'],
+    'Franklin event grand mean': [
+        'Fahrig1971a', 'Fahrig1973a', 'Park1974a', 'Palmer1975a', 'Park1981b',
+        'Christie1983a', 'Palmer1983a'
+    ],
     'Chuar Group (combined)': ['Weil2004a', 'Eyster2020a'],
     'Uinta Mountain Group': ['Weil2006b'],
-    'Gunbarrel LIP': ['Harlan1997a', 'Harlan2003a', 'Ding2025a'],
+    'Gunbarrel LIP': ['Park1995b', 'Harlan1997a', 'Ding2025a'],
     'Adirondack metamorphic anorthosite': ['Brown2012a'],
     'Torridon Group': ['Evans2021a'],
     'Jacobsville Formation': ['Zhang2024a'],
@@ -176,13 +196,19 @@ POLE_REFERENCES = {
     'Lake Shore Traps': ['Diehl1994a', 'Kulakov2013a'],
     'Schroeder Lutsen Basalts': ['Tauxe2009a', 'Fairchild2017a'],
     'Portage Lake Volcanics': ['Books1972a', 'Hnat2006a', 'Swanson-Hysell2019a'],
-    'Uppermost Mamainse Point volcanics -N': ['Swanson-Hysell2014a'],
+    'Uppermost Mamainse Point volcanics -N': [
+        'Swanson-Hysell2009a', 'Swanson-Hysell2014a'
+    ],
     'North Shore Volcanic Group -N (combined)': [
         'Books1972a', 'Tauxe2009a', 'Swanson-Hysell2019a'
     ],
     'Central Arizona diabases': ['Harlan1993a', 'Donadini2011b', 'Zhang2024b'],
-    'Mamainse Point volcanics -C (lower N, upper R)': ['Swanson-Hysell2014a'],
-    'Lower Mamainse Point volcanics -R2': ['Swanson-Hysell2014a'],
+    'Mamainse Point volcanics -C (lower N, upper R)': [
+        'Swanson-Hysell2009a', 'Swanson-Hysell2014a'
+    ],
+    'Lower Mamainse Point volcanics -R2': [
+        'Swanson-Hysell2009a', 'Swanson-Hysell2014a'
+    ],
     'Osler Volcanic Group reverse upper': [
         'Halls1974a', 'Swanson-Hysell2014b', 'Swanson-Hysell2019a'
     ],
@@ -193,7 +219,9 @@ POLE_REFERENCES = {
         'Middleton2004a', 'Borradaile2006a', 'Piispa2027a'
     ],
     'Osler Volcanic Group reverse lower': ['Swanson-Hysell2014b'],
-    'Lowermost Mamainse Point volcanics -R1': ['Swanson-Hysell2014a'],
+    'Lowermost Mamainse Point volcanics -R1': [
+        'Swanson-Hysell2009a', 'Swanson-Hysell2014a'
+    ],
     'Abitibi Dykes': ['Ernst1993a', 'Halls2005a'],
     'NW Ontario Lamprophyre Dykes': ['Piispa2018a'],
     'NE-SW Trending Dyke Swarm': ['Piper1992a'],
@@ -219,15 +247,104 @@ POLE_REFERENCES = {
     'Mean Rocky Mountain intrusions': ['Harlan1994a', 'Harlan1998a'],
     'Mistastin Batholith': ['Fahrig1976a', 'Herve2015a'],
     'Snowslip': ['Elston2002a'],
-    'Spokane': ['Elston2002a'],
-    'St. Francois Mountains Acidic Rocks': ['Meert2002b', 'Bray2021a'],
+    'Spokane': ['Vitorello1977a', 'Elston2002a'],
+    'St. Francois Mountains Acidic Rocks': ['Meert2002b'],
     'Michikamau Intrusion Combined': ['Murthy1968a', 'Emslie1976a'],
     'Western Channel diabase': ['Irving1972b'],
     'Melville Bugt diabase dykes': ['Halls2011a'],
-    'Cleaver Dykes': ['Harlan2003a', 'Irving2004a', 'Ootes2015a'],
-    'Wharton Group': ['Raub2026a'],
+    'Cleaver Dykes': ['Irving2004a'],
+    'Wharton Group': ['Raub2027a'],
     'NE trending ECMB Diabase Dykes': ['Swanson-Hysell2021b'],
 }
+
+# The age-reference column credits the source(s) of the geochronology that each
+# pole's nominal age and bracket (``nominal age``, ``lomagage``, ``himagage``)
+# rest on -- not every paper the notebook discusses. The lists were taken from
+# the "Age constraints" section of each pole notebook and its ``REF_method``
+# text (the ``REF/method`` column), and resolved to keys against the manuscript
+# bib by DOI or by author, year and title. Ages from unpublished U-Pb dates are
+# credited to the compilations the notebooks cite them from (the Gardar dates
+# of L. M. Heaman and M. A. Hamilton through Upton et al., 2003 and Upton,
+# 2013). Poles dated stratigraphically against a dated unit, or by an age
+# model, credit the dates or model the bracket is taken from.
+#
+# The mapping is written out by hand rather than parsed from ``REF/method``:
+# that text also cites superseded, supporting and contextual dates, and several
+# references carry a bib key whose suffix or year cannot be derived from the
+# author and year it is cited by (e.g. Rooney et al., 2018 is Rooney2017a).
+# An entry that is not a citation key (SurnameYYYYa) is a reference the
+# notebooks give that is not yet in the bib; it is set as plain text and listed
+# by the table build so that it can be added to the bib and keyed.
+AGE_REFERENCES = {
+    'Sept-Iles Layered Intrusion': ['Higgins1998a', 'Legros2026a'],
+    'Catoctin Basalts': ['Aleinikoff1995a'],
+    'Callander Alkaline Complex': ['Symons1991a'],
+    'Baie des Moutons complex A': ['McCausland2011a'],
+    'Baie des Moutons complex B': ['McCausland2011a'],
+    'Long Range Dykes': ['Kamo1989a', 'Kamo1994a'],
+    'Franklin event grand mean': ['Pu2022b'],
+    'Chuar Group (combined)': ['Dehler2023a'],
+    'Uinta Mountain Group': ['Dehler2023a', 'Rooney2017a'],
+    'Gunbarrel LIP': ['Harlan2003a'],
+    'Adirondack metamorphic anorthosite': ['Zhang2026c'],
+    'Torridon Group': ['Rainbird2001a', 'Krabbendam2017a', 'Krabbendam2022a'],
+    'Jacobsville Formation': ['Hodgin2022a'],
+    'Upper Freda Formation': ['Fuentes2025a'],
+    'Lower Freda Formation': ['Fuentes2025a'],
+    'Nonesuch Formation': ['Fuentes2025a'],
+    'Cardenas Basalts': ['Mohr2024a'],
+    'Michipicoten Island Formation': ['Fairchild2017a'],
+    'Lake Shore Traps': ['Fairchild2017a'],
+    'Schroeder Lutsen Basalts': ['Fairchild2017a'],
+    'Portage Lake Volcanics': ['Swanson-Hysell2019a'],
+    'Uppermost Mamainse Point volcanics -N': ['Swanson-Hysell2019a'],
+    'North Shore Volcanic Group -N (combined)': [
+        'Swanson-Hysell2019a', 'Davis1997a'
+    ],
+    'Central Arizona diabases': ['Mohr2024a'],
+    'Mamainse Point volcanics -C (lower N, upper R)': ['Swanson-Hysell2014a'],
+    'Lower Mamainse Point volcanics -R2': ['Swanson-Hysell2019a'],
+    'Osler Volcanic Group reverse upper': ['Swanson-Hysell2019a'],
+    'Coldwell Complex': ['Heaman1992b'],
+    'Osler Volcanic Group reverse middle': ['Swanson-Hysell2019a', 'Davis1985a'],
+    'Nipigon sills': ['Davis1985a', 'Bleeker2020a'],
+    'Osler Volcanic Group reverse lower': ['Swanson-Hysell2019a', 'Davis1985a'],
+    'Lowermost Mamainse Point volcanics -R1': ['Swanson-Hysell2019a'],
+    'Abitibi Dykes': ['Krogh1987a'],
+    'NW Ontario Lamprophyre Dykes': ['Queen1996a'],
+    'NE-SW Trending Dyke Swarm': ['Upton2003a', 'Upton2013a'],
+    'Gardar Younger Giant Dyke Complex': ['Upton2003a', 'Upton2013a', 'Finch2026a'],
+    'South Qoroq Intrusion': ['Upton2013a', 'Finch2026a'],
+    'Hviddal': ['Upton2003a', 'Upton2013a', 'Finch2026a'],
+    'Stoer Group': ['Turnbull1996a', 'Parnell2011a'],
+    'Sudbury Dike Swarm': ['Dudas1994a'],
+    'Mackenzie dykes recompiled': ['LeCheminant1989a'],
+    'West Gardar Dykes': ['Upton2003a', 'Bartels2016a', 'Finch2026a'],
+    'North Qoroq Intrusion': ['Finch2026a'],
+    'Nain Anorthosite': ['Myers2008a', 'DePaolo1985a'],
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': ['Upton2005a'],
+    'Victoria Fjord dolerite dykes': ['Upton2005a'],
+    'Pilcher, Garnet Range, Libby': [
+        'Evans2000c', 'Doughty1996a'
+    ],
+    'McNamara': ['Evans2000c', 'Doughty1996a'],
+    'Purcell Lava': ['Constenius et al. (2027)'],
+    'Mean Rocky Mountain intrusions': [
+        'Scoates1995a', 'Scoates2003a', 'Frost1999a', 'Harlan1994a', 'Harlan1998a'
+    ],
+    'Mistastin Batholith': ['Marion2010a'],
+    'Snowslip': ['Evans2000c', 'Constenius et al. (2027)'],
+    'Spokane': ['Sears1998a', 'Evans2000c'],
+    'St. Francois Mountains Acidic Rocks': ['Bray2021a'],
+    'Michikamau Intrusion Combined': ['Kerr2010a'],
+    'Western Channel diabase': ['Hamilton2010a', 'Rogers2018a'],
+    'Melville Bugt diabase dykes': ['Halls2011a'],
+    'Cleaver Dykes': ['Irving2004a'],
+    'Wharton Group': ['Raub2027a', 'Peterson2015a'],
+    'NE trending ECMB Diabase Dykes': ['Swanson-Hysell2021b'],
+}
+# a manuscript citation key: surname (hyphens allowed), year, suffix letter
+CITEKEY_PATTERN = re.compile(r'^[A-Za-z-]+\d{4}[a-z]$')
 
 # --- key-pole flag ----------------------------------------------------------
 # The key-pole flag is a SEPARATE axis from the R-criteria columns. The R
@@ -589,7 +706,7 @@ KEY_POLES = {
     'Wharton Group': (
         True, 'c', 'robustly positive, definitively intraformational '
                    'conglomerate test on rhyolite clasts within the Pitz '
-                   'Formation section at McRae Lake (Raub et al., 2026); the '
+                   'Formation section at McRae Lake (Raub et al., 2027); the '
                    'pole is dated directly by a 1756.4 +/- 0.9 Ma U-Pb zircon '
                    'age on one of its contributing flows. Raub et al. reach '
                    'the same conclusion independently, writing that the pole '
@@ -603,7 +720,7 @@ KEY_POLES = {
                    'interior. NOTE: this application of the regional '
                    'consistency test is provisional and is the least settled '
                    'flag in the compilation. Apparent polar wander is slow '
-                   'across this interval -- Raub et al. (2026) call it "a '
+                   'across this interval -- Raub et al. (2027) call it "a '
                    'short arc" -- so agreement between poles tens of Myr '
                    'apart is only weakly diagnostic of primary remanence, '
                    'unlike in the rapidly moving Midcontinent Rift where '
@@ -865,6 +982,21 @@ def citekey(authors, year):
     return f'{surname}{years[0]}a'
 
 
+# Poles taken from a compilation rather than calculated in this study: the cell
+# cites the compilation (POLE_REFERENCES) and then '(mean of ...)' the studies
+# whose data it averages, oldest first.
+POLE_MEAN_OF = {
+    'Torridon Group': [
+        'Irving1957a', 'Stewart1974a', 'Smith1983a', 'Torsvik1987a',
+        'Potts1990a', 'Williams1997a', 'Borradaile2008a'
+    ],
+    'Stoer Group': [
+        'Stewart1974a', 'Smith1983a', 'Torsvik1987a', 'Darabi2004a',
+        'Borradaile2008a'
+    ],
+}
+
+
 def pole_citation(rockname, authors, year):
     """The ``\\citet`` command for a row's pole reference.
 
@@ -880,11 +1012,90 @@ def pole_citation(rockname, authors, year):
         :data:`POLE_REFERENCES`. A row that yields no key at all is
         rendered as a dash.
     """
-    keys = POLE_REFERENCES.get(rockname)
-    if keys:
-        return r'\citet{' + ','.join(keys) + '}', True
+    entries = POLE_REFERENCES.get(rockname)
+    if entries:
+        cell = reference_cell(entries)
+        averaged = POLE_MEAN_OF.get(rockname)
+        if averaged:
+            assert all(CITEKEY_PATTERN.match(k) for k in averaged), averaged
+            cell += r' (mean of \citealp{' + ','.join(averaged) + '})'
+        return cell, True
     key = citekey(authors, year)
     return (r'\citet{' + key + '}') if key else '--', False
+
+
+def reference_cell(entries):
+    """A LaTeX reference cell from citation keys and plain-text references.
+
+    Entries are set in the order given: each run of citation keys
+    (:data:`CITEKEY_PATTERN`) becomes one ``\\citet``, and an entry that is
+    not a key -- a reference not yet in the bib -- is set as escaped plain
+    text, the parts separated by semicolons.
+
+    Args:
+        entries (list[str]): Citation keys and plain-text references.
+
+    Returns:
+        str: The cell, or ``--`` for an empty list.
+    """
+    parts, run = [], []
+    for entry in entries:
+        if CITEKEY_PATTERN.match(entry):
+            run.append(entry)
+            continue
+        if run:
+            parts.append(r'\citet{' + ','.join(run) + '}')
+            run = []
+        parts.append(latex_escape(entry))
+    if run:
+        parts.append(r'\citet{' + ','.join(run) + '}')
+    return '; '.join(parts) or '--'
+
+
+def age_citation(rockname):
+    """The LaTeX cell for a row's age reference(s).
+
+    Args:
+        rockname (str): Summary ``ROCKNAME``, looked up in
+            :data:`AGE_REFERENCES`.
+
+    Returns:
+        tuple[str, list[str]]: The cell (see :func:`reference_cell`) and the
+        list of its plain-text references, which are not yet in the bib. A
+        pole with no entry is rendered as a dash.
+    """
+    entries = AGE_REFERENCES.get(rockname, [])
+    not_in_bib = [e for e in entries if not CITEKEY_PATTERN.match(e)]
+    return reference_cell(entries), not_in_bib
+
+
+def age_reference_surnames_missing(rockname, ref_method):
+    """Age references whose first author is not named in the REF/method text.
+
+    A consistency check on :data:`AGE_REFERENCES`: the notebooks name the
+    sources of an age in ``REF_method``, so an entry whose surname is absent
+    from that text may be stale after a notebook's age was revised. Some
+    poles dated by stratigraphic position describe their bracket without
+    naming its sources, so a hit is a prompt to look, not an error.
+
+    Args:
+        rockname (str): Summary ``ROCKNAME``.
+        ref_method (str): The row's ``REF/method`` text.
+
+    Returns:
+        list[str]: The entries of :data:`AGE_REFERENCES` for this pole whose
+        first-author surname does not appear in ``ref_method``.
+    """
+    text = ref_method.lower()
+    missing = []
+    for entry in AGE_REFERENCES.get(rockname, []):
+        if CITEKEY_PATTERN.match(entry):
+            surname = re.sub(r'\d{4}[a-z]$', '', entry)
+        else:
+            surname = entry.split()[0]
+        if surname.lower() not in text:
+            missing.append(entry)
+    return missing
 
 
 def rotate_pole(euler, pole_lat, pole_lon):
@@ -1062,39 +1273,79 @@ def _east_longitude(value):
         return '--'
 
 
-def _age_cell(nominal, lomagage, himagage):
+def _age_cell(nominal, lomagage, himagage, decimals=0):
     """Nominal age with its magnetization-age bounds as scripts.
 
     The minimum (younger) age is set as a superscript and the maximum (older)
     age as a subscript, so the whole age fits on one line at the reduced
     script size (e.g. ``1109`` with ``1104`` above and ``1114`` below).
+    ``decimals`` is 0 except for the poles in :data:`AGE_CELL_OVERRIDES`.
     """
-    age = _number(nominal, 0)
-    lo, hi = _number(lomagage, 0), _number(himagage, 0)
+    age = _number(nominal, decimals)
+    lo, hi = _number(lomagage, decimals), _number(himagage, decimals)
     if '--' in (lo, hi):
         return age
     return f'{age}$^{{{lo}}}_{{{hi}}}$'
 
 
+# The summary CSVs store the ages as integers (the Nordic-format convention of
+# pole_tools.make_nordic_summary), so a pole whose bracket is narrower than
+# ~1 Myr collapses onto its nominal age in the table. These poles are set from
+# the dates in their notebooks instead, as ROCKNAME -> (nominal age, minimum
+# age, maximum age, decimals). The precision is lost before this script reads
+# the CSV, so no general rule here can recover it.
+#   Osler Volcanic Group reverse upper: 1105.15 +/- 0.33 Ma (Agate Point
+#     rhyolite; Swanson-Hysell et al., 2019), i.e. 1104.82-1105.48 Ma in the
+#     notebook, with the bounds rounded outward to whole Myr.
+# The build warns if a nominal age here no longer rounds to the CSV's.
+AGE_CELL_OVERRIDES = {
+    'Osler Volcanic Group reverse upper': (1105, 1104, 1106, 0),
+}
+
+
+# Unit names as printed in the LaTeX pole tables, where they differ from the
+# ROCKNAME of the notebook summaries (which stays the key throughout), so that the
+# tables name formations consistently (e.g. 'Jacobsville Formation').
+TABLE_UNIT_NAMES = {
+    'Pilcher, Garnet Range, Libby': 'Pilcher, Garnet Range and Libby formations',
+    'McNamara': 'McNamara Formation',
+    'Snowslip': 'Snowslip Formation',
+    'Spokane': 'Spokane Formation',
+}
+
+
+def table_unit_name(rockname):
+    """The unit name printed in the LaTeX tables for a ROCKNAME."""
+    return TABLE_UNIT_NAMES.get(rockname, rockname)
+
+
 MAGIC_URL = 'https://earthref.org/MagIC/{}'
 
+# Text for the MagIC cell of a pole whose contribution is not yet in MagIC but
+# will be by publication, keyed by ROCKNAME. Used only while the pole's
+# ``MAGIC #`` is blank, so the cell becomes a link once the id is recorded.
+MAGIC_CELL_PENDING = {
+    'Wharton Group': r'\shortstack{add at\\proofs}',
+}
 
-def _magic_link(value):
+
+def _magic_link(value, rockname=''):
     """A MagIC contribution id as an ``\\href`` to its earthref.org page.
 
     Args:
         value (str): The ``MAGIC #`` cell, e.g. ``'20710'``; may be blank or
             carry a trailing ``.0`` from a numeric round trip.
+        rockname (str): The pole's ROCKNAME, for :data:`MAGIC_CELL_PENDING`.
 
     Returns:
-        str: ``\\href{https://earthref.org/MagIC/20710}{20710}``, or ``--``
-        for a pole with no contribution yet.
+        str: ``\\href{https://earthref.org/MagIC/20710}{20710}``; for a pole
+        with no contribution yet, its :data:`MAGIC_CELL_PENDING` text or ``--``.
     """
     value = (value or '').strip()
     if value.endswith('.0'):
         value = value[:-2]
     if not value.isdigit():
-        return '--'
+        return MAGIC_CELL_PENDING.get(rockname, '--')
     return r'\href{' + MAGIC_URL.format(value) + '}{' + value + '}'
 
 
@@ -1151,17 +1402,25 @@ TEX_CAPTION = (
     r'which are reported in the accompanying compilation; a blank marks a '
     r'pole assessed against these key pole criteria and found not to meet them.'
     r' Longitudes run $0$--$360^{\circ}$E. '
+    r"``N'' is the number of sites whose virtual geomagnetic poles are "
+    r'averaged into the pole, the $n$ behind its $A_{95}$ (for the '
+    r'sedimentary poles of the Jacobsville, Freda and Nonesuch formations '
+    r'each sample is a site); it is not given (--) for the Torridon and Stoer '
+    r'Group poles, which are published grand means of study means. '
     r"``Duluth paleolat'' is "
     r'the paleolatitude of Duluth, Minnesota ($46.8^{\circ}$N, '
     r'$267.9^{\circ}$E) implied by the pole, with the bounds set by $A_{95}$ '
     r'given as a superscript and a subscript. Site and pole positions are '
     r'present-day; the Greenland and Scotland poles are rotated back into '
     r'Laurentia coordinates before their Duluth paleolatitude is computed, so '
-    r"that column is comparable across the whole table. ``MagIC'' gives the "
+    r"that column is comparable across the whole table. ``Pole reference'' "
+    r'credits every study that contributed sites to the pole, and ``Age '
+    r"reference'' the source(s) of the geochronology on which its age and "
+    r"bounds rest. ``MagIC'' gives the "
     r'identifier of the MagIC contribution holding the site-level data and the '
     r'pole, linked to it at earthref.org/MagIC.')
 
-# The three text columns and the reference column are ``p`` columns whose
+# The three text columns and the two reference columns are ``p`` columns whose
 # cells start with \raggedright, so unit names and citations are not stretched
 # to fill the measure. Rows are therefore ended with \tabularnewline rather
 # than \\, which \raggedright would otherwise clobber in the final column; this
@@ -1176,6 +1435,19 @@ TEX_CAPTION = (
 # multi-author \citet keys are what most need the room. The Duluth column
 # gains a little too, clearing the negative-with-both-bounds-negative cells
 # that were fractionally overfull at 1.6cm.
+# Adding the age-reference column took the table from ~629pt to ~686pt wide,
+# past the 650pt measure of a 1in-margin landscape letter page. The room was
+# found by narrowing columns to their widest unbreakable content at
+# \footnotesize and trimming \tabcolsep from 3pt to 2.5pt (15 columns, so
+# 15pt), which brings it back to ~649pt: Terrane 1.5cm ("Laurentia-", 42pt),
+# Unit 2.2cm ("Midsommersoe", 60pt), and both reference columns 2.2cm
+# ("Swanson-Hysell", 63pt, is the longest unbreakable name in either). The Age
+# column is 1.2cm, which holds a whole-Myr cell (e.g. 1779$^{1777}_{1781}$,
+# 34pt).
+# The site-count column N (~18pt with its \tabcolsep) was paid for by stacking
+# the "Site lon" and "Site lat" headers on three lines ("Site" / "lon" / unit),
+# which narrows those two columns from their bold headers (~33pt) to their
+# values (e.g. 301.0, ~19pt).
 # Column-unit labels. Stacking the unit under the column name with \shortstack
 # keeps the column no wider than the longer of the two lines (a `c`/`r` column
 # is sized by its header here), and lets both tables state their conventions in
@@ -1189,16 +1461,19 @@ def unit_header(label, unit):
     """Bold column label with its unit stacked beneath it.
 
     Args:
-        label (str): Column name, e.g. ``'Plon'``.
+        label (str): Column name, e.g. ``'Plon'``; a newline in it stacks the
+            name itself on two lines (e.g. ``'Site\\nlon'``).
         unit (str): Unit, e.g. :data:`DEG_E`; wrapped in parentheses.
 
     Returns:
-        str: A ``\shortstack`` cell for the header row.
+        str: A ``\\shortstack`` cell for the header row.
     """
-    return r'\shortstack{\textbf{' + label + r'}\\\textbf{(' + unit + r')}}'
+    lines = [r'\textbf{' + part + '}' for part in label.split('\n')]
+    lines.append(r'\textbf{(' + unit + r')}')
+    return r'\shortstack{' + r'\\'.join(lines) + '}'
 
 
-TEX_COLUMN_SPEC = r'p{1.8cm}p{2.7cm}p{1.5cm}cccrrrrrp{1.7cm}p{2.7cm}c'
+TEX_COLUMN_SPEC = r'p{1.5cm}p{2.2cm}p{1.2cm}cccrrrrrrp{1.7cm}p{2.2cm}p{2.2cm}c'
 RAGGED = r'\raggedright '
 ROW_END = r' \tabularnewline'
 
@@ -1206,15 +1481,19 @@ TEX_HEADER_ROW = ' & '.join([
     r'\textbf{Terrane}', r'\textbf{Unit}', r'\textbf{Age (Ma)}',
     r'\textbf{Rating}', r'\textbf{R1--R7}',
     r'\shortstack{\textbf{Key}\\\textbf{pole}}',
-    unit_header('Site lon', DEG_E), unit_header('Site lat', DEG_N),
+    unit_header('Site\nlon', DEG_E), unit_header('Site\nlat', DEG_N),
     unit_header('Plon', DEG_E), unit_header('Plat', DEG_N),
-    unit_header('A95', DEG),
+    unit_header('A95', DEG), r'\textbf{N}',
     r'\textbf{Duluth}\newline\textbf{paleolat}\newline\textbf{(' + DEG_N + r')}',
-    r'\textbf{Pole reference}', r'\textbf{MagIC}',
+    # on one line "Pole reference" and "Age reference" are wider than their
+    # 2.2cm columns and hyphenate
+    r'\textbf{Pole}\newline\textbf{reference}',
+    r'\textbf{Age}\newline\textbf{reference}',
+    r'\textbf{MagIC}',
 ]) + ROW_END
 
 
-# A hairline between body rows. The table is 13 columns wide with many two-line
+# A hairline between body rows. The table is 16 columns wide with many two-line
 # cells, so the eye has a long way to travel from unit name to reference; a rule
 # lighter than \midrule keeps rows tied together without the heavy banding a
 # full-weight rule would give across 64 rows. Set to None for plain booktabs
@@ -1244,15 +1523,26 @@ def build_pole_table_tex(header, rows):
         tuple[str, dict]: The LaTeX source, and a report with the
         ``key_poles`` (list of ROCKNAMEs flagged),
         ``unassessed`` (ROCKNAMEs with no entry in :data:`KEY_POLES`),
-        ``unkeyed`` (ROCKNAMEs with no author/year to build a key from), and
+        ``unkeyed`` (ROCKNAMEs with no author/year to build a key from),
         ``unused_overrides`` (:data:`POLE_REFERENCES` entries matching no
-        row, which are stale and should be renamed or dropped).
+        row, which are stale and should be renamed or dropped),
+        ``no_age_reference`` (ROCKNAMEs with no entry in
+        :data:`AGE_REFERENCES`), ``age_refs_not_in_bib`` (ROCKNAME ->
+        plain-text age references still to be added to the bib),
+        ``age_refs_not_named`` (ROCKNAME -> age references whose first author
+        the row's ``REF/method`` text does not name; see
+        :func:`age_reference_surnames_missing`) and ``unused_age_overrides``
+        (:data:`AGE_REFERENCES` entries matching no row) and
+        ``stale_age_overrides`` (:data:`AGE_CELL_OVERRIDES` entries whose
+        nominal age no longer rounds to the CSV's) and
+        ``pole_refs_not_in_bib`` (ROCKNAME -> plain-text pole references
+        still to be added to the bib).
     """
     col = {name: header.index(name) for name in
            ('Terrane', 'ROCKNAME', 'nominal age', 'lomagage', 'himagage',
             'Grade', 'SLAT', 'SLONG', 'PLAT', 'PLONG', 'A95',
             'R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7',
-            'POLE AUTHORS', 'YEAR', 'TITLE', 'MAGIC #')}
+            'POLE AUTHORS', 'YEAR', 'TITLE', 'MAGIC #', 'REF/method', 'B')}
 
     def cell(row, name):
         i = col[name]
@@ -1260,6 +1550,9 @@ def build_pole_table_tex(header, rows):
 
     body, key_poles, unassessed, unkeyed = [], [], [], []
     overrides_used = set()
+    no_age_reference, age_refs_not_in_bib, age_refs_not_named = [], {}, {}
+    stale_age_overrides = []
+    pole_refs_not_in_bib = {}
     basis_notes, caveats = [], []
     for row in rows:
         rockname = cell(row, 'ROCKNAME')
@@ -1276,8 +1569,35 @@ def build_pole_table_tex(header, rows):
             rockname, cell(row, 'POLE AUTHORS'), cell(row, 'YEAR'))
         if from_override:
             overrides_used.add(rockname)
+            pole_not_in_bib = [e for e in POLE_REFERENCES[rockname]
+                               if not CITEKEY_PATTERN.match(e)]
+            if pole_not_in_bib:
+                pole_refs_not_in_bib[rockname] = pole_not_in_bib
         elif reference == '--':
             unkeyed.append(rockname)
+
+        if rockname in AGE_CELL_OVERRIDES:
+            nominal, lo, hi, decimals = AGE_CELL_OVERRIDES[rockname]
+            age_cell = _age_cell(nominal, lo, hi, decimals)
+            try:
+                stale = round(nominal) != round(float(cell(row, 'nominal age')))
+            except ValueError:
+                stale = True
+            if stale:
+                stale_age_overrides.append(rockname)
+        else:
+            age_cell = _age_cell(cell(row, 'nominal age'),
+                                 cell(row, 'lomagage'), cell(row, 'himagage'))
+
+        age_reference, not_in_bib = age_citation(rockname)
+        if rockname not in AGE_REFERENCES:
+            no_age_reference.append(rockname)
+        if not_in_bib:
+            age_refs_not_in_bib[rockname] = not_in_bib
+        not_named = age_reference_surnames_missing(
+            rockname, cell(row, 'REF/method'))
+        if not_named:
+            age_refs_not_named[rockname] = not_named
 
         try:
             plat, plon = float(cell(row, 'PLAT')), float(cell(row, 'PLONG'))
@@ -1295,9 +1615,8 @@ def build_pole_table_tex(header, rows):
 
         body.append(' & '.join([
             RAGGED + latex_escape(cell(row, 'Terrane')),
-            RAGGED + latex_escape(rockname),
-            RAGGED + _age_cell(cell(row, 'nominal age'),
-                               cell(row, 'lomagage'), cell(row, 'himagage')),
+            RAGGED + latex_escape(table_unit_name(rockname)),
+            RAGGED + age_cell,
             latex_escape(cell(row, 'Grade')) or '--',
             _r_criteria([cell(row, f'R{i}') for i in range(1, 8)]),
             {True: r'$\checkmark$', False: '', None: '--'}[is_key],
@@ -1306,9 +1625,11 @@ def build_pole_table_tex(header, rows):
             _east_longitude(cell(row, 'PLONG')),
             _number(cell(row, 'PLAT')),
             _number(cell(row, 'A95')),
+            _number(cell(row, 'B'), 0),   # Nordic B: sites averaged (see caption)
             r'\hfill ' + duluth,
             RAGGED + reference,
-            _magic_link(cell(row, 'MAGIC #')),
+            RAGGED + age_reference,
+            _magic_link(cell(row, 'MAGIC #'), rockname),
         ]) + ROW_END)
 
     notes = TEX_PREAMBLE_NOTE
@@ -1332,7 +1653,7 @@ def build_pole_table_tex(header, rows):
         notes.rstrip('\n'),
         r'\begingroup',
         r'\footnotesize',
-        r'\setlength{\tabcolsep}{3pt}',
+        r'\setlength{\tabcolsep}{2.5pt}',
         # The age, paleolatitude and f cells carry sub- and superscripts that
         # reach beyond the normal row box, so rows set at the default height
         # read as crowded. Stretching them is local to this \begingroup.
@@ -1348,7 +1669,7 @@ def build_pole_table_tex(header, rows):
         r'\midrule',
         r'\endhead',
         r'\midrule',
-        r'\multicolumn{14}{r}{\textit{continued on next page}}' + ROW_END,
+        r'\multicolumn{16}{r}{\textit{continued on next page}}' + ROW_END,
         r'\endfoot',
         r'\bottomrule',
         r'\endlastfoot',
@@ -1360,7 +1681,15 @@ def build_pole_table_tex(header, rows):
     return tex, {'key_poles': key_poles, 'unassessed': unassessed,
                  'unkeyed': unkeyed,
                  'unused_overrides': sorted(set(POLE_REFERENCES)
-                                            - overrides_used)}
+                                            - overrides_used),
+                 'no_age_reference': no_age_reference,
+                 'age_refs_not_in_bib': age_refs_not_in_bib,
+                 'age_refs_not_named': age_refs_not_named,
+                 'stale_age_overrides': stale_age_overrides,
+                 'pole_refs_not_in_bib': pole_refs_not_in_bib,
+                 'unused_age_overrides': sorted(
+                     set(AGE_REFERENCES)
+                     - {cell(row, 'ROCKNAME') for row in rows})}
 
 
 def write_pole_table(header, rows, summary_dir=SUMMARY_DIR):
@@ -1394,6 +1723,33 @@ def write_pole_table(header, rows, summary_dir=SUMMARY_DIR):
         print(f'  -W- {len(report["unused_overrides"])} POLE_REFERENCES '
               'entry(ies) match no row and are stale: '
               + ', '.join(report['unused_overrides']))
+    if report['pole_refs_not_in_bib']:
+        print('  -W- pole references set as plain text because they are not '
+              'yet in the bib (add them and key them in POLE_REFERENCES):')
+        for rockname, refs in report['pole_refs_not_in_bib'].items():
+            print(f'      {rockname}: ' + '; '.join(refs))
+    if report['no_age_reference']:
+        print(f'  -W- {len(report["no_age_reference"])} pole(s) have no '
+              'AGE_REFERENCES entry (shown as -- in the table): '
+              + ', '.join(report['no_age_reference']))
+    if report['stale_age_overrides']:
+        print('  -W- AGE_CELL_OVERRIDES nominal age differs from the summary '
+              'CSV (update the override from the notebook): '
+              + ', '.join(report['stale_age_overrides']))
+    if report['unused_age_overrides']:
+        print(f'  -W- {len(report["unused_age_overrides"])} AGE_REFERENCES '
+              'entry(ies) match no row and are stale: '
+              + ', '.join(report['unused_age_overrides']))
+    if report['age_refs_not_in_bib']:
+        print('  -W- age references set as plain text because they are not '
+              'yet in the bib (add them and key them in AGE_REFERENCES):')
+        for rockname, refs in report['age_refs_not_in_bib'].items():
+            print(f'      {rockname}: ' + '; '.join(refs))
+    if report['age_refs_not_named']:
+        print('  -I- age references whose first author the REF/method text '
+              'does not name (check that AGE_REFERENCES is current):')
+        for rockname, refs in report['age_refs_not_named'].items():
+            print(f'      {rockname}: ' + ', '.join(refs))
     return tex_path
 
 

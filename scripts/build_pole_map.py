@@ -114,7 +114,7 @@ PUBLISH_AGE_MAX = 1779
 # Notebooks that exist but are deliberately not published yet, so the
 # compilation table and map list the pole without linking to a page that does
 # not exist in the book. Currently the Wharton Group notebook, which
-# transcribes site-level data from the unpublished Raub et al. (2026)
+# transcribes site-level data from the unpublished Raub et al. (2027)
 # manuscript; the pole summary itself is public, the site table is not. Remove
 # the entry and add the notebook to myst.yml once that paper is out.
 WITHHELD_NOTEBOOKS = frozenset({"1756_Wharton_Group"})
@@ -547,11 +547,18 @@ def short_reference(authors, year):
 
 
 def fmt_year(year):
-    """Format a publication year, or '—' when missing."""
+    """Format a publication year, or '—' when missing.
+
+    A pole built from several studies carries their years joined by ';' (e.g.
+    '1994; 1998'), matching the ';'-joined author groups; the first year goes
+    with the first author group, which is the one the label names.
+    """
     try:
         return f"{int(year)}"
     except (TypeError, ValueError):
-        return "—"
+        pass
+    first = str(year).split(";")[0].strip()
+    return first if re.fullmatch(r"\d{4}", first) else "—"
 
 
 def fmt(value, decimals=1):

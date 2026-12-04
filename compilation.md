@@ -72,8 +72,8 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Pilcher, Garnet Range, Libby](pole_notebooks/1385_Garnet_Range.ipynb)&dagger; | 1385 | B | 246.3 | 46.7 | 217.6 | -20.6 | 7.9 | 8.8 | Elston et al. (2002) |
 | Laurentia | [McNamara](pole_notebooks/1392_McNamara.ipynb)&dagger; | 1392 | B | 246.3 | 47.1 | 210.2 | -14.3 | 7.9 | 10.1 | Elston et al. (2002) |
 | Laurentia | [Purcell Lava](pole_notebooks/1427_Purcell_Lava.ipynb) | 1427 | B | 245.1 | 49.2 | 215.5 | -13.6 | 8.2 | 13.6 | Elston et al. (2002) |
-| Laurentia | [Mean Rocky Mountain intrusions](pole_notebooks/1430_Rocky.ipynb) | 1430 | B | 253.8 | 40.3 | 217.6 | -10.4 | 3.3 | 17.4 | Harlan et al. (—) |
-| Laurentia | [Mistastin Batholith](pole_notebooks/1441_Mistastin.ipynb) | 1441 | B | 296.4 | 55.6 | 205.0 | -1.4 | 7.2 | 17.1 | Fahrig et al. (—) |
+| Laurentia | [Mean Rocky Mountain intrusions](pole_notebooks/1430_Rocky.ipynb) | 1430 | B | 253.8 | 40.3 | 217.6 | -10.4 | 3.3 | 17.4 | Harlan et al. (1994) |
+| Laurentia | [Mistastin Batholith](pole_notebooks/1441_Mistastin.ipynb) | 1441 | B | 296.4 | 55.6 | 205.0 | -1.4 | 7.2 | 17.1 | Fahrig and Jones (1976) |
 | Laurentia | [Snowslip](pole_notebooks/1449_Snowslip.ipynb)&dagger; | 1449 | B | 245.9 | 47.9 | 212.1 | -25.2 | 3.3 | 2.2 | Elston et al. (2002) |
 | Laurentia | [Spokane](pole_notebooks/1458_Spokane.ipynb)&dagger; | 1458 | B | 246.6 | 48.2 | 216.1 | -16.4 | 7.3 | 11.6 | Elston et al. (2002) |
 | Laurentia | [St. Francois Mountains Acidic Rocks](pole_notebooks/1466_Francois.ipynb) | 1466 | A | 269.5 | 37.5 | 219.1 | -12.1 | 6.0 | 16.8 | Meert and Stuckey (2002) |
