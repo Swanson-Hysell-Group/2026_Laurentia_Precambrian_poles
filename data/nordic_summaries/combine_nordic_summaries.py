@@ -425,9 +425,10 @@ KEY_POLES = {
         False, '', 'no field test; the Narssaq gabbro is not dated and is '
                    'assigned to the complex on petrological grounds'),
     'South Qoroq Intrusion': (
-        False, '', 'has a baked-contact test, but its age is one of the '
-                   'unpublished Heaman determinations and it sits in the '
-                   'Gardar rift province. Its A95 of 14.9 deg over 9 sites is '
+        False, '', 'has a baked-contact test, but its age rests on dates on '
+                   'the units before and after it in the field sequence, not '
+                   'on the complex itself, and it sits in the Gardar rift '
+                   'province. Its A95 of 14.9 deg over 9 sites is '
                    'NOT the basis for exclusion: Buchan flagged the Long '
                    'Range dykes at A95 18 deg on 5 dykes, so his quality '
                    'criterion admits determinations this imprecise'),
