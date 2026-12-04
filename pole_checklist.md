@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 65, MagIC contributed 52.
+Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 65, MagIC contributed 53.
 
 ## Laurentia
 
@@ -37,7 +37,7 @@ Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC dev
 | Cardenas Basalts (RESULT# new; nominal age 1082 Ma) |  | ✓ | ✓ | ✓ |
 | Chengwatana Volcanics (RESULT# 8163; nominal age 1095 Ma) |  | ✓ |  |  |
 | Portage Lake Volcanics (RESULT# 9507; nominal age 1092 Ma) |  | ✓ | ✓ |  |
-| North Shore lavas -N (RESULT# 9856; nominal age 1095 Ma) |  | ✓ | ✓ |  |
+| North Shore lavas -N (RESULT# 9856; nominal age 1095 Ma) |  | ✓ | ✓ | ✓ |
 | Uppermost Mamainse Point volcanics -N (RESULT# 9513; nominal age 1094 Ma) |  | ✓ | ✓ | ✓ |
 | Mamainse Point volcanics -C (lower N, upper R) (RESULT# 9512; nominal age 1100 Ma) |  | ✓ | ✓ | ✓ |
 | Upper third Osler volcanics -R (RESULT# 9514; nominal age 1105 Ma) |  | ✓ | ✓ |  |
