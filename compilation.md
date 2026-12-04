@@ -132,8 +132,8 @@ Where the directional distribution of a unit permits it, *f* is determined from 
 <!-- KENT_TABLE_START -->
 | Unit | Age (Ma) | *f* source | *f* | Plon | Plat | &zeta;95 | &eta;95 | Duluth paleolat as measured | Duluth paleolat corrected |
 |---|---|---|---|---|---|---|---|---|---|
-| [Chuar Group (combined)](pole_notebooks/755_Chuar_Group.ipynb) | 755 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 167.6 | 10.8 | 7.9 | 4.2 | -4.3 | 0.9 |
-| [Uinta Mountain Group](pole_notebooks/759_Uinta_Mountain_Group.ipynb) | 759 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 160.1 | 1.3 | 2.2 | 2.2 | -11.3 | -11.1 |
+| [Chuar Group (combined)](pole_notebooks/755_Chuar_Group.ipynb) | 755 | SVEI (Tauxe et al., 2024) | 0.75 (0.50&ndash;1.00) | 165.7 | 9.4 | 7.0 | 4.6 | -4.3 | -1.4 |
+| [Uinta Mountain Group](pole_notebooks/759_Uinta_Mountain_Group.ipynb) | 759 | SVEI (Tauxe et al., 2024) | 0.85 (0.71&ndash;1.00) | 160.1 | 1.3 | 2.3 | 2.3 | -11.3 | -11.1 |
 | [Torridon Group](pole_notebooks/975_Torridon.ipynb) | 975 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 213.3 | -29.6 | 16.0 | 7.2 | -8.6 | -22.2 |
 | [Jacobsville Formation](pole_notebooks/990_Jacobsville.ipynb) | 990 | E/I (Tauxe & Kent, 2004) | 0.64 (0.51&ndash;0.83) | 183.4 | -16.9 | 4.1 | 3.1 | -5.1 | -8.6 |
 | [Upper Freda Formation](pole_notebooks/1045_Upper_Freda.ipynb) | 1045 | SVEI (Tauxe et al., 2024) | 0.73 (0.59&ndash;0.87) | 168.8 | 3.6 | 2.8 | 2.4 | -2.1 | -3.6 |

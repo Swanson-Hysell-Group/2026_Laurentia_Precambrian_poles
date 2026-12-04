@@ -782,6 +782,91 @@ def svei_test_vgps(sites_tc, study_lon, study_lat, model='TK03_GAD',
                           num_sims=num_sims, plot=plot)
 
 
+def svei_f_range(di_block, model='TK03_GAD', kappa=50, f_min=0.30, f_step=0.01,
+                 num_sims=1000, random_seed=1):
+    """Range of flattening factors for which directions pass the SVEI tests.
+
+    Steps the flattening factor f from 1 down to ``f_min``, unflattens the
+    inclinations (``pmag.unsquish``) and runs ``svei.svei_test`` (Tauxe et al.,
+    2024) at each step, as ``svei.find_flat`` does. ``find_flat`` stops when the
+    data pass at f = 1; this scan continues, so a data set consistent with no
+    shallowing still yields the range of f its distribution allows. The range
+    is the input to ``ipmag.find_svei_kent``.
+
+    Args:
+        di_block (array-like): Directions as [dec, inc] pairs (tilt corrected).
+        model (str): GGP field model for ``svei_test`` (default TK03.GAD, the
+            model of the SVEI diagnostics in the pole notebooks; ``find_flat``
+            defaults to THG24).
+        kappa (float): Within-site precision for the simulations (default 50,
+            as in ``find_flat``).
+        f_min (float): Smallest flattening factor tested.
+        f_step (float): Step in f.
+        num_sims (int): Monte Carlo simulations per test.
+        random_seed (int): Seed, so the range is reproducible.
+
+    Returns:
+        dict: ``f_low``, ``f_high`` (smallest and largest passing f, or None),
+        ``passing`` (all passing f values) and ``contiguous`` (whether the
+        passing values form one interval).
+    """
+    di = np.asarray(di_block, dtype=float)[:, :2]
+    steps = np.round(np.arange(1.0, f_min - f_step / 2, -f_step), 4)
+    passing = []
+    for f in steps:
+        inc = pmag.unsquish(di[:, 1], f)
+        res = svei.svei_test(np.column_stack((di[:, 0], inc)), model_name=model,
+                             kappa=kappa, num_sims=num_sims, random_seed=random_seed)
+        if res['H'] == 0 and res['V2_result'] == 1 and res['E_result'] == 1:
+            passing.append(float(f))
+    if not passing:
+        return {'f_low': None, 'f_high': None, 'passing': [], 'contiguous': True}
+    idx = [int(round((1.0 - f) / f_step)) for f in passing]
+    contiguous = idx == list(range(idx[0], idx[0] + len(idx)))
+    return {'f_low': min(passing), 'f_high': max(passing), 'passing': passing,
+            'contiguous': contiguous}
+
+
+def svei_kent_pole(di_block, pole_mean, study_lon, study_lat, f_low, f_high,
+                   random_seed=1, **kwargs):
+    """Kent mean pole over an SVEI flattening range, for dual-polarity directions.
+
+    ``ipmag.find_svei_kent`` averages the VGPs of the directions as given, so
+    directions of both polarities are first brought into the polarity whose VGP
+    lies in the hemisphere of ``pole_mean`` (the uncorrected compilation pole).
+    The flattening transformation is symmetric under taking the antipode, so this
+    does not change the correction.
+
+    Args:
+        di_block (array-like): Tilt-corrected directions as [dec, inc] pairs.
+        pole_mean (dict): Uncorrected pole (``dec`` = longitude, ``inc`` =
+            latitude) that sets the polarity.
+        study_lon (float): Sampling-locality longitude (degrees east).
+        study_lat (float): Sampling-locality latitude (degrees).
+        f_low (float): Lower bound of the flattening range (e.g. from
+            ``svei_f_range``).
+        f_high (float): Upper bound of the flattening range.
+        random_seed (int): Seed for the resampling.
+        **kwargs: Passed to ``ipmag.find_svei_kent``.
+
+    Returns:
+        dict: Kent statistics of the corrected pole (``dec``, ``inc``, ``Zdec``,
+        ``Zinc``, ``Zeta``, ``Edec``, ``Einc``, ``Eta``, ``n``).
+    """
+    di = np.asarray(di_block, dtype=float)[:, :2].copy()
+    ref = [pole_mean['dec'], pole_mean['inc']]
+    for i, (dec, inc) in enumerate(di):
+        plon, plat = pmag.dia_vgp(dec, inc, 0, study_lat, study_lon)[:2]
+        if pmag.angle([plon, plat], ref)[0] > 90:
+            di[i] = [(dec + 180) % 360, -inc]
+    kwargs.setdefault('central_longitude', pole_mean['dec'])
+    kwargs.setdefault('central_latitude', pole_mean['inc'])
+    kent = ipmag.find_svei_kent(di.tolist(), study_lat, study_lon % 360, f_low, f_high,
+                                random_seed=random_seed, **kwargs)
+    _rasterize_dense_scatter(plt.gca())
+    return kent
+
+
 def fetch_magic_contribution(contribution_id, dir_path, verbose=True):
     """Fetch a published MagIC contribution by ID, with a local fallback.
 
