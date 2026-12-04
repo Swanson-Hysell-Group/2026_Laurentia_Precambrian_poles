@@ -1,3 +1,0 @@
-tab 	contribution
-contributor	data_model_version	id	lab_names	reference	timestamp	version
-@yimingzhang	3.0	20655	Rock Magnetism Laboratory (USGS Denver, USA)	10.1139/E93-122	2026-04-30T19:37:45.531Z	1

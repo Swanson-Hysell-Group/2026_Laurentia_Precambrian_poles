@@ -182,7 +182,7 @@ POLE_REFERENCES = {
     'North Shore Volcanic Group -N (combined)': [
         'Books1972a', 'Tauxe2009a', 'Swanson-Hysell2019a'
     ],
-    'Central Arizona diabases': ['Harlan1993a', 'Donadini2011b'],
+    'Central Arizona diabases': ['Harlan1993a', 'Donadini2011b', 'Zhang2024b'],
     'Mamainse Point volcanics -C (lower N, upper R)': ['Swanson-Hysell2014a'],
     'Lower Mamainse Point volcanics -R2': ['Swanson-Hysell2014a'],
     'Osler Volcanic Group reverse upper': [

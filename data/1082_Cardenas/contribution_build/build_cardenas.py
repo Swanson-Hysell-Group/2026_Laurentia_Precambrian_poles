@@ -42,8 +42,8 @@ Structure and interpretation
 - Origin (dir_nrm_origin) follows Zhang et al. (2024): 'p' for the titanomagnetite remanence
   of the sills, intrusions and lava flows, the early-oxidation hematite of the lava flows,
   the baked interflow sandstone CBS1 and the pooled mt+ht means; 's' for the low-temperature
-  present-field overprint, whose rows carry the age of the Brunhes Chron (0-0.773 Ma) with the
-  rock age in their description; empty for the CB4 mht component (a tentative self-reversal)
+  present-field overprint (a Brunhes Chron remanence, stated in the description; the row
+  carries the rock age, as every site row does); empty for the CB4 mht component (a tentative self-reversal)
   and the fits of the sills not interpreted (CS3, CS5, CS14).
 - Polarity is set from the tilt-corrected directions of the characteristic components;
   the low-temperature overprint rows and the CS3 rows are left blank.
@@ -57,8 +57,16 @@ Structure and interpretation
   and the Cardenas Basalt pole, the Fisher mean of the tilt-corrected VGPs of 18 lava-flow
   sites (the pole used in the compilation).
 
-Outputs: ``../{sites,samples,specimens,measurements,locations,ages}.txt`` and
-``../Zhang2024_Death_Valley_Cardenas_<DD.Mon.YYYY>.txt`` (combined upload file).
+- Central Arizona. Zhang et al. (2024, Section 5.4, Table S3) compiled the site data of
+  Harlan (1993) and Donadini et al. (2011) for the central Arizona diabase sills into
+  individual cooling units and calculated normal- and reversed-polarity poles. The upload
+  file adds that compilation as a third location, 'Central Arizona diabases', from the
+  tables written by data/1098_Central_Arizona_sills/contribution_build/build_central_arizona.py
+  (its sites, locations and ages tables are appended as they are).
+
+Outputs: ``../{sites,samples,specimens,measurements,locations,ages}.txt`` (Death Valley and
+Grand Canyon) and ``../Zhang2024_Death_Valley_Cardenas_Central_Arizona_<DD.Mon.YYYY>.txt``
+(combined upload file, with the Central Arizona tables).
 Run from any directory: ``python build_cardenas.py``.
 """
 import io
@@ -325,30 +333,27 @@ def revise_sites(sites, specimens):
                             'to the hematite and titanomagnetite directions of the same specimens, '
                             'as a self-reversal associated with the oxidation of magnetite to '
                             'maghemite that subsequently inverted to hematite.')
-        # ages: the rock age, or the Brunhes Chron for the present-field overprint
+        # ages: the rock age on every row, including the present-field overprint rows
         for c in ('age', 'age_sigma', 'age_low', 'age_high'):
             sites.at[i, c] = ''
         sites.at[i, 'age_unit'] = 'Ma'
         columns, rock_text = rock_age(site)
+        for c, v in columns.items():
+            sites.at[i, c] = v
         if comp == 'lt':
-            sites.at[i, 'age_low'], sites.at[i, 'age_high'] = '0', '0.773'
             offset = (' Its geographic direction lies ca. 35 degrees from the present local '
                       'field direction.' if site == 'CS15' else '')
             notes[i].append('Low-temperature overprint interpreted by Zhang et al. (2024) as a '
-                            'geologically recent viscous remanence acquired in the present field; '
-                            'the age is that of the Brunhes Chron (base 0.773 Ma, International '
-                            f'Chronostratigraphic Chart).{offset} Rock age: {rock_text}.')
-        else:
-            for c, v in columns.items():
-                sites.at[i, c] = v
-            if site.startswith('CS') and site not in DATES:
-                notes[i].append('Undated sill; age bracket by correlation with the dated Death '
-                                'Valley sills (Mohr et al., 2024), not a measured age.')
-            elif site in UNDATED_UI:
-                notes[i].append('Undated intrusion; the age bracket spans the ca. 1098 Ma and ca. '
-                                '1082 Ma magmatic episodes, as Zhang et al. (2024) consider it a '
-                                'possible feeder of the Cardenas Basalt or part of the older '
-                                'episode. Not a measured age.')
+                            'geologically recent viscous remanence acquired in the present field '
+                            '(Brunhes Chron); the age given is that of the rock.' + offset)
+        if site.startswith('CS') and site not in DATES:
+            notes[i].append('Undated sill; age bracket by correlation with the dated Death '
+                            'Valley sills (Mohr et al., 2024), not a measured age.')
+        elif site in UNDATED_UI:
+            notes[i].append('Undated intrusion; the age bracket spans the ca. 1098 Ma and ca. '
+                            '1082 Ma magmatic episodes, as Zhang et al. (2024) consider it a '
+                            'possible feeder of the Cardenas Basalt or part of the older '
+                            'episode. Not a measured age.')
         sites.at[i, 'citations'] = f'This study:{MOHR2024}'
 
     # polarity from the tilt-corrected direction of the characteristic components
@@ -550,13 +555,25 @@ def main():
         with open(os.path.join(POLE_DIR, f'{name}.txt'), 'w', encoding='utf-8', newline='') as f:
             f.write(text)
 
+    # append the Central Arizona compilation (Zhang et al., 2024, Section 5.4)
+    az_dir = os.path.join(REPO, 'data', '1098_Central_Arizona_sills')
+    az = {k: pd.read_csv(os.path.join(az_dir, f'{k}.txt'), sep='\t', header=1, dtype=str,
+                         keep_default_na=False) for k in ('locations', 'sites', 'ages')}
+    assert not set(az['sites']['site']) & set(sites['site'])
+    full = {'locations': pd.concat([locations.astype(str).replace('nan', ''), az['locations']], ignore_index=True).fillna(''),
+            'sites': pd.concat([sites.astype(str).replace('nan', ''), az['sites']], ignore_index=True).fillna(''),
+            'ages': pd.concat([ages.astype(str).replace('nan', ''), az['ages']], ignore_index=True).fillna('')}
+    upload_texts = dict(texts)
+    for k, df in full.items():
+        upload_texts[k] = table_text(k, df)
+
     order = ['locations', 'sites', 'samples', 'specimens', 'measurements', 'ages']
     stamp = date.today().strftime('%d.%b.%Y')
-    upload = os.path.join(POLE_DIR, f'Zhang2024_Death_Valley_Cardenas_{stamp}.txt')
+    upload = os.path.join(POLE_DIR, f'Zhang2024_Death_Valley_Cardenas_Central_Arizona_{stamp}.txt')
     with open(upload, 'w', encoding='utf-8', newline='') as f:
-        f.write((SEP + '\n').join(texts[t] for t in order))
-    print(f'-I- wrote {upload}: {len(locations)} locations, {len(sites)} sites, '
-          f'{len(samples)} samples rows, {len(ages)} ages; specimens and measurements from 20009')
+        f.write((SEP + '\n').join(upload_texts[t] for t in order))
+    print(f'-I- wrote {upload}: {len(full["locations"])} location rows, {len(full["sites"])} sites, '
+          f'{len(samples)} samples rows, {len(full["ages"])} ages; specimens and measurements from 20009')
 
     sys.path.insert(0, os.path.join(REPO, 'scripts'))
     from validate_magic_contribution import validate_upload_file

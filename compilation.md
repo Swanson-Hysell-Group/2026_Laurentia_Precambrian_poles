@@ -46,7 +46,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Portage Lake Volcanics](pole_notebooks/1092_Portage_Lake_Volcanics.ipynb) | 1092 | A | 271.6 | 47.3 | 183.0 | 27.1 | 2.4 | 22.7 | Swanson-Hysell et al. (2019) |
 | Laurentia | [Uppermost Mamainse Point volcanics -N](pole_notebooks/1109_Mamainse_Point_Volcanics.ipynb) | 1094 | A | 275.2 | 47.1 | 183.2 | 31.2 | 2.5 | 25.6 | Swanson-Hysell et al. (2014) |
 | Laurentia | [North Shore Volcanic Group -N (combined)](pole_notebooks/1095_North_Shore_Volcanic_Group.ipynb) | 1095 | A | 268.7 | 46.3 | 180.1 | 35.1 | 1.9 | 26.1 | Swanson-Hysell et al. (2019) |
-| Laurentia | [Central Arizona diabases](pole_notebooks/1098_Central_Arizona_intrusions.ipynb) | 1098 | A | 249.5 | 33.8 | 177.4 | 30.6 | 8.9 | 21.5 | Harlan et al. (—) |
+| Laurentia | [Central Arizona diabases](pole_notebooks/1098_Central_Arizona_intrusions.ipynb) | 1098 | B | 249.5 | 33.8 | 177.4 | 30.7 | 8.9 | 21.5 | Zhang et al. (2024) |
 | Laurentia | [Mamainse Point volcanics -C (lower N, upper R)](pole_notebooks/1109_Mamainse_Point_Volcanics.ipynb) | 1100 | A | 275.3 | 47.1 | 189.7 | 36.1 | 4.9 | 32.9 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Lower Mamainse Point volcanics -R2](pole_notebooks/1109_Mamainse_Point_Volcanics.ipynb) | 1105 | A | 275.3 | 47.1 | 205.2 | 37.5 | 4.5 | 43.9 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Osler Volcanic Group reverse upper](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1105 | A | 271.8 | 48.6 | 203.4 | 42.3 | 3.7 | 45.1 | Swanson-Hysell et al. (2019) |
