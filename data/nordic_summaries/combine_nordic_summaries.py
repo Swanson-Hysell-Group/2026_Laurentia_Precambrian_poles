@@ -175,9 +175,7 @@ POLE_REFERENCES = {
     'Michipicoten Island Formation': ['Palmer1987a', 'Fairchild2017a'],
     'Lake Shore Traps': ['Diehl1994a', 'Kulakov2013a'],
     'Schroeder Lutsen Basalts': ['Tauxe2009a', 'Fairchild2017a'],
-    'Portage Lake Volcanics': [
-        'Books1972a', 'Hnat2006a', 'Foucher2018a', 'Swanson-Hysell2019a'
-    ],
+    'Portage Lake Volcanics': ['Books1972a', 'Hnat2006a', 'Swanson-Hysell2019a'],
     'Uppermost Mamainse Point volcanics -N': ['Swanson-Hysell2014a'],
     'North Shore Volcanic Group -N (combined)': [
         'Books1972a', 'Tauxe2009a', 'Swanson-Hysell2019a'
