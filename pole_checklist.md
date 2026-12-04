@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 65, MagIC contributed 53.
+Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 65, MagIC contributed 56.
 
 ## Laurentia
 
@@ -40,11 +40,11 @@ Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC dev
 | North Shore lavas -N (RESULT# 9856; nominal age 1095 Ma) |  | ✓ | ✓ | ✓ |
 | Uppermost Mamainse Point volcanics -N (RESULT# 9513; nominal age 1094 Ma) |  | ✓ | ✓ | ✓ |
 | Mamainse Point volcanics -C (lower N, upper R) (RESULT# 9512; nominal age 1100 Ma) |  | ✓ | ✓ | ✓ |
-| Upper third Osler volcanics -R (RESULT# 9514; nominal age 1105 Ma) |  | ✓ | ✓ |  |
+| Upper third Osler volcanics -R (RESULT# 9514; nominal age 1105 Ma) |  | ✓ | ✓ | ✓ |
 | Lower Mamainse Point volcanics -R2 (RESULT# 9511; nominal age 1105 Ma) |  | ✓ | ✓ | ✓ |
-| Middle third Osler volcanics -R (RESULT# 10017; nominal age 1107 Ma) |  | ✓ | ✓ |  |
+| Middle third Osler volcanics -R (RESULT# 10017; nominal age 1107 Ma) |  | ✓ | ✓ | ✓ |
 | Coldwell Complex (RESULT# 9838; nominal age 1107 Ma) |  | ✓ | ✓ | ✓ |
-| Lower third Osler volcanics -R (RESULT# 9515; nominal age 1108 Ma) |  | ✓ | ✓ |  |
+| Lower third Osler volcanics -R (RESULT# 9515; nominal age 1108 Ma) |  | ✓ | ✓ | ✓ |
 | Lowermost Mamainse Point volcanics -R1 (RESULT# 9510; nominal age 1109 Ma) |  | ✓ | ✓ | ✓ |
 | MEAN Nipigon sills and lavas (RESULT# new; nominal age 1108 Ma) |  | ✓ | ✓ | ✓ |
 | Abitibi Dykes (RESULT# 7193; nominal age 1141 Ma) |  | ✓ | ✓ | ✓ |
