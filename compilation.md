@@ -30,7 +30,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Baie des Moutons complex B](pole_notebooks/583_Baie_des_Moutons.ipynb) | 583 | B | 301.0 | 50.8 | 321.9 | -33.9 | 15.7 | -4.2 | McCausland et al. (2011) |
 | Laurentia | [Long Range Dykes](pole_notebooks/615_Long_Range.ipynb) | 615 | B | 303.3 | 53.7 | 165.4 | -12.3 | 20.0 | -17.5 | Murthy et al. (1992) |
 | Laurentia | [Franklin event grand mean](pole_notebooks/719_Franklin_LIP.ipynb) | 719 | A | 275.4 | 73.0 | 162.1 | 6.6 | 3.0 | -5.8 | Denyszyn et al. (2009) |
-| Laurentia | [Chuar Group (combined)](pole_notebooks/755_Chuar_Group.ipynb)&dagger; | 755 | A | 248.1 | 36.2 | 163.1 | 7.7 | 4.1 | -4.3 | [This compilation](pole_notebooks/755_Chuar_Group.ipynb) |
+| Laurentia | [Chuar Group (combined)](pole_notebooks/755_Chuar_Group.ipynb)&dagger; | 755 | A | 248.1 | 36.2 | 163.1 | 7.7 | 4.1 | -4.3 | [This compilation](pole_notebooks/755_Chuar_Group.ipynb) (Weil et al., 2004; Eyster et al., 2020) |
 | Laurentia | [Uinta Mountain Group](pole_notebooks/759_Uinta_Mountain_Group.ipynb)&dagger; | 759 | B | 250.7 | 40.8 | 159.9 | 1.2 | 2.2 | -11.3 | Weil et al. (2006) |
 | Laurentia | [Gunbarrel LIP](pole_notebooks/780_Gunbarrel.ipynb) | 780 | A | 250.1 | 45.0 | 151.5 | 3.2 | 8.0 | -15.3 | Ding et al. (2025) |
 | Laurentia | [Adirondack metamorphic anorthosite](pole_notebooks/887_Adirondack.ipynb) | 887 | B | 286.1 | 44.2 | 143.5 | -27.5 | 12.5 | -42.8 | Brown and McEnroe (2012) |
@@ -52,23 +52,23 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Osler Volcanic Group reverse upper](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1105 | A | 271.8 | 48.6 | 203.4 | 42.3 | 3.7 | 45.1 | Swanson-Hysell et al. (2019) |
 | Laurentia | [Coldwell Complex](pole_notebooks/1107_Coldwell.ipynb) | 1107 | B | 273.5 | 48.8 | 206.5 | 47.2 | 4.8 | 49.2 | Kulakov et al. (2014) |
 | Laurentia | [Osler Volcanic Group reverse middle](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1107 | A | 272.3 | 48.8 | 211.3 | 42.7 | 8.2 | 50.5 | Swanson-Hysell et al. (2014) |
-| Laurentia | [Nipigon sills](pole_notebooks/1108_Nipigon.ipynb) | 1108 | A | 271.3 | 48.9 | 220.3 | 51.2 | 5.2 | 59.0 | [This compilation](pole_notebooks/1108_Nipigon.ipynb) |
+| Laurentia | [Nipigon sills](pole_notebooks/1108_Nipigon.ipynb) | 1108 | A | 271.3 | 48.9 | 220.3 | 51.2 | 5.2 | 59.0 | [This compilation](pole_notebooks/1108_Nipigon.ipynb) (Dubois, 1962; Robertson and Fahrig, 1971; Pesonen, 1979; Middleton et al., 2004; Borradaile and Middleton, 2006; Piispa et al., 2027) |
 | Laurentia | [Osler Volcanic Group reverse lower](pole_notebooks/1108_Osler_Volcanic_Group.ipynb) | 1108 | A | 272.3 | 48.8 | 218.6 | 40.9 | 4.8 | 54.6 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Lowermost Mamainse Point volcanics -R1](pole_notebooks/1109_Mamainse_Point_Volcanics.ipynb) | 1109 | A | 275.3 | 47.1 | 227.0 | 49.5 | 5.3 | 62.9 | Swanson-Hysell et al. (2014) |
 | Laurentia | [Abitibi Dykes](pole_notebooks/1141_Abitibi.ipynb) | 1141 | A | 279.0 | 48.0 | 213.4 | 50.4 | 12.6 | 54.6 | Ernst and Buchan (1993) |
 | Laurentia | [NW Ontario Lamprophyre Dykes](pole_notebooks/1144_Lamprophyre.ipynb) | 1144 | A | 273.6 | 48.4 | 223.3 | 58.0 | 9.2 | 61.2 | Piispa et al. (2018) |
 | Laurentia-Greenland | [NE-SW Trending Dyke Swarm](pole_notebooks/1160_NE-SW.ipynb) | 1160 | B | 314.6 | 61.2 | 231.3 | 34.1 | 5.8 | 54.2 | Piper (1992) |
 | Laurentia-Greenland | [South Qoroq Intrusion](pole_notebooks/1163_South_Qoroq.ipynb) | 1163 | A | 314.6 | 61.2 | 217.0 | 42.2 | 14.9 | 49.6 | Piper (1992) |
-| Laurentia-Greenland | [Gardar Younger Giant Dyke Complex](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) | 1164 | B | 313.7 | 60.9 | 226.4 | 40.9 | 7.6 | 55.0 | [This compilation](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) |
+| Laurentia-Greenland | [Gardar Younger Giant Dyke Complex](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) | 1164 | B | 313.7 | 60.9 | 226.4 | 40.9 | 7.6 | 55.0 | [This compilation](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) (Piper, 1977) |
 | Laurentia-Greenland | [Hviddal](pole_notebooks/1184_Hviddal.ipynb) | 1184 | B | 313.7 | 60.9 | 215.6 | 34.1 | 9.6 | 44.1 | Piper (1977) |
 | Laurentia-Scotland | [Stoer Group](pole_notebooks/1199_Stoer.ipynb)&dagger; | 1199 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) |
-| Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.3 | -2.5 | 2.5 | 8.0 | Palmer et al. (1977) |
-| Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.3 | 2.5 | 2.8 | 9.6 | [This compilation](pole_notebooks/1267_Mackenzie.ipynb) |
+| Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.4 | -2.4 | 2.7 | 8.1 | [This compilation](pole_notebooks/1235_Sudbury.ipynb) (Larochelle, 1967; Palmer et al., 1977; Stupavsky and Symons, 1982) |
+| Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.3 | 2.5 | 2.8 | 9.6 | [This compilation](pole_notebooks/1267_Mackenzie.ipynb) (Fahrig and Jones, 1969; Robertson, 1969; Irving et al., 1972; Park, 1974; Fahrig, 1986) |
 | Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1269_North_Qoroq.ipynb) | 1269 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) |
-| Laurentia-Greenland | [West Gardar Dykes](pole_notebooks/1275_West_Gardar_dykes.ipynb) | 1275 | B | 311.8 | 61.2 | 208.6 | 5.8 | 4.0 | 19.3 | [This compilation](pole_notebooks/1275_West_Gardar_dykes.ipynb) |
+| Laurentia-Greenland | [West Gardar Dykes](pole_notebooks/1275_West_Gardar_dykes.ipynb) | 1275 | B | 311.8 | 61.2 | 208.6 | 5.8 | 4.0 | 19.3 | [This compilation](pole_notebooks/1275_West_Gardar_dykes.ipynb) (Piper and Stearn, 1977; Piper, 1995) |
 | Laurentia | [Nain Anorthosite](pole_notebooks/1315_Nain.ipynb) | 1315 | B | 298.2 | 56.5 | 205.8 | 11.3 | 2.4 | 27.2 | Murthy (1978) |
 | Laurentia-Greenland | [Victoria Fjord dolerite dykes](pole_notebooks/1382_Victoria.ipynb) | 1382 | B | 315.3 | 81.5 | 232.2 | 12.5 | 4.6 | 38.7 | Abrahamsen and Van der Voo (1987) |
-| Laurentia-Greenland | [Zig-Zag Dal Basalts and Midsommersoe Dolerites](pole_notebooks/1382_Zigzag_Midsommersoe.ipynb) | 1382 | B | 332.3 | 81.5 | 242.6 | 10.4 | 3.1 | 42.3 | [This compilation](pole_notebooks/1382_Zigzag_Midsommersoe.ipynb) |
+| Laurentia-Greenland | [Zig-Zag Dal Basalts and Midsommersoe Dolerites](pole_notebooks/1382_Zigzag_Midsommersoe.ipynb) | 1382 | B | 332.3 | 81.5 | 242.6 | 10.4 | 3.1 | 42.3 | [This compilation](pole_notebooks/1382_Zigzag_Midsommersoe.ipynb) (Marcussen and Abrahamsen, 1983) |
 | Laurentia | [Pilcher, Garnet Range, Libby](pole_notebooks/1385_Garnet_Range.ipynb)&dagger; | 1385 | B | 246.3 | 46.7 | 217.6 | -20.6 | 7.9 | 8.8 | Elston et al. (2002) |
 | Laurentia | [McNamara](pole_notebooks/1392_McNamara.ipynb)&dagger; | 1392 | B | 246.3 | 47.1 | 210.2 | -14.3 | 7.9 | 10.1 | Elston et al. (2002) |
 | Laurentia | [Purcell Lava](pole_notebooks/1427_Purcell_Lava.ipynb) | 1427 | B | 245.1 | 49.2 | 215.5 | -13.6 | 8.2 | 13.6 | Elston et al. (2002) |

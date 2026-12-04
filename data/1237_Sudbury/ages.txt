@@ -1,0 +1,4 @@
+tab delimited	ages
+location	age	age_low	age_high	age_unit	method_codes	citations	timescale_eon	timescale_era	timescale_period	description
+Sudbury Dike Swarm	1235	1232	1242	Ma	GM-UPB-CC-T0	10.4095/195175	Proterozoic	Mesoproterozoic	Ectasian	U-Pb baddeleyite upper-intercept age of Sudbury diabase dykes of the Southern Province, 1235 +7/-3 Ma, from the four best baddeleyite fractions of dykes at Whitefish Falls, Lake Panache and Bell Lake Road (Dudas et al., 1994); uncertainty level not stated for the intercept.
+Sudbury Dike Swarm	1238	1234	1242	Ma	GM-UPB	10.4095/195175	Proterozoic	Mesoproterozoic	Ectasian	U-Pb baddeleyite age of a Sudbury dyke 5 km north of Espanola, 1238 +/- 4 Ma (Krogh et al., 1987, Geological Association of Canada Special Paper 34, p. 147-152, as reported by Dudas et al., 1994; uncertainty level not stated).

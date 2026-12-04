@@ -483,26 +483,32 @@ def apply_kent_poles(df, verbose=True):
     return df
 
 
-# Poles that first appear in this compilation, recombined or recompiled from
-# site-level data of more than one study or unit, with no published counterpart.
-# Their reference cell reads "This compilation" and links to the notebook, which
-# names every source study (the LaTeX pole table cites them from bib keys).
+# Poles that are new recalculations for this compilation, recombined or recompiled from
+# site-level data of more than one study or unit, with no published counterpart. Their
+# reference cell reads "This compilation", linked to the notebook, followed by the
+# underlying studies (author-year forms from the bib keys in POLE_REFERENCES of
+# combine_nordic_summaries.py, which the LaTeX pole table cites).
 NEW_COMPILATION_POLES = {
-    'Mackenzie dykes recompiled',
-    'Nipigon sills',
-    'West Gardar Dykes',
-    'Gardar Younger Giant Dyke Complex',
-    'Zig-Zag Dal Basalts and Midsommersoe Dolerites',
-    'Chuar Group (combined)',
+    'Mackenzie dykes recompiled': ('Fahrig and Jones, 1969; Robertson, 1969; Irving et al., '
+                                   '1972; Park, 1974; Fahrig, 1986'),
+    'Nipigon sills': ('Dubois, 1962; Robertson and Fahrig, 1971; Pesonen, 1979; Middleton et '
+                      'al., 2004; Borradaile and Middleton, 2006; Piispa et al., 2027'),
+    'West Gardar Dykes': 'Piper and Stearn, 1977; Piper, 1995',
+    'Gardar Younger Giant Dyke Complex': 'Piper, 1977',
+    'Zig-Zag Dal Basalts and Midsommersoe Dolerites': 'Marcussen and Abrahamsen, 1983',
+    'Chuar Group (combined)': 'Weil et al., 2004; Eyster et al., 2020',
+    'Sudbury Dike Swarm': 'Larochelle, 1967; Palmer et al., 1977; Stupavsky and Symons, 1982',
 }
 
 
 def pole_reference(row, notebook_href=None):
-    """Reference label for a pole: 'This compilation' (linked to the notebook
-    when ``notebook_href`` is given) for poles new to this compilation, else
-    the first-author short reference."""
-    if row['ROCKNAME'] in NEW_COMPILATION_POLES:
-        return f"[This compilation]({notebook_href})" if notebook_href else "This compilation"
+    """Reference label for a pole: 'This compilation' (linked to the notebook when
+    ``notebook_href`` is given) with the underlying studies in parentheses for poles that
+    are new recalculations here, else the first-author short reference."""
+    sources = NEW_COMPILATION_POLES.get(row['ROCKNAME'])
+    if sources is not None:
+        label = f"[This compilation]({notebook_href})" if notebook_href else "This compilation"
+        return f"{label} ({sources})"
     return short_reference(row['POLE AUTHORS'], row['YEAR'])
 
 
