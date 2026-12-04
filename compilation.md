@@ -79,7 +79,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [St. Francois Mountains Acidic Rocks](pole_notebooks/1466_Francois.ipynb) | 1466 | A | 269.5 | 37.5 | 219.1 | -12.1 | 6.0 | 16.8 | Meert and Stuckey (2002) |
 | Laurentia | [Michikamau Intrusion Combined](pole_notebooks/1469_Michikamau.ipynb) | 1469 | A | 296.0 | 54.5 | 217.8 | -1.4 | 4.3 | 24.9 | Emslie et al. (1976) |
 | Laurentia | [Western Channel diabase](pole_notebooks/1592_Western_Channel.ipynb) | 1592 | A | 242.2 | 66.3 | 245.5 | 9.2 | 4.3 | 47.9 | Irving et al. (1972) |
-| Laurentia-Greenland | [Melville Bugt diabase dykes](pole_notebooks/1630_Melville.ipynb) | 1630 | B | 301.6 | 74.4 | 274.5 | 4.0 | 9.3 | 44.5 | Halls et al. (2011) |
+| Laurentia-Greenland | [Melville Bugt diabase dykes](pole_notebooks/1630_Melville.ipynb) | 1630 | B | 301.6 | 74.4 | 273.8 | 5.0 | 8.7 | 45.5 | Halls et al. (2011) |
 | Laurentia | [Cleaver Dykes](pole_notebooks/1740_Cleaver_Dikes.ipynb) | 1740 | A | 242.0 | 65.7 | 274.9 | 20.4 | 7.0 | 63.0 | Irving et al. (2004) |
 | Laurentia | Wharton Group | 1756 | A | 261.5 | 63.6 | 277.0 | 9.2 | 11.4 | 51.6 | Raub et al. (2026) |
 | Laurentia | [NE trending ECMB Diabase Dykes](pole_notebooks/1779_East_Central_Minnesota_Batholith.ipynb) | 1779 | A | 265.8 | 45.5 | 265.8 | 20.5 | 4.5 | 63.7 | Swanson-Hysell et al. (2021) |
