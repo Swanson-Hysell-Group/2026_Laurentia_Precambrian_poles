@@ -65,10 +65,9 @@ project:
         - file: pole_notebooks/1141_Abitibi.ipynb
         - file: pole_notebooks/1144_Lamprophyre.ipynb
         - file: pole_notebooks/1160_NE-SW.ipynb
-        - file: pole_notebooks/1163_Giant_Gabbro.ipynb
         - file: pole_notebooks/1163_South_Qoroq.ipynb
+        - file: pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb
         - file: pole_notebooks/1184_Hviddal.ipynb
-        - file: pole_notebooks/1184_Narssaq.ipynb
         - file: pole_notebooks/1199_Stoer.ipynb
         - file: pole_notebooks/1235_Sudbury.ipynb
         - file: pole_notebooks/1267_Mackenzie.ipynb

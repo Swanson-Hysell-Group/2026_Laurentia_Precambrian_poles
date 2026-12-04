@@ -58,10 +58,9 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia | [Abitibi Dykes](pole_notebooks/1141_Abitibi.ipynb) | 1141 | A | 279.0 | 48.0 | 213.4 | 50.4 | 12.6 | 54.6 | Ernst and Buchan (1993) |
 | Laurentia | [NW Ontario Lamprophyre Dykes](pole_notebooks/1144_Lamprophyre.ipynb) | 1144 | A | 273.6 | 48.4 | 223.3 | 58.0 | 9.2 | 61.2 | Piispa et al. (2018) |
 | Laurentia-Greenland | [NE-SW Trending Dyke Swarm](pole_notebooks/1160_NE-SW.ipynb) | 1160 | B | 314.6 | 61.2 | 231.3 | 34.1 | 5.8 | 54.2 | Piper (1992) |
-| Laurentia-Greenland | [Giant Gabbro Dikes](pole_notebooks/1163_Giant_Gabbro.ipynb) | 1163 | B | 313.6 | 60.9 | 227.6 | 42.3 | 9.2 | 56.4 | Piper (1977) |
 | Laurentia-Greenland | [South Qoroq Intrusion](pole_notebooks/1163_South_Qoroq.ipynb) | 1163 | A | 314.6 | 61.2 | 217.0 | 42.2 | 14.9 | 49.6 | Piper (1992) |
+| Laurentia-Greenland | [Gardar Younger Giant Dyke Complex](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) | 1164 | B | 313.7 | 60.9 | 226.4 | 40.9 | 7.6 | 55.0 | Piper (1977) |
 | Laurentia-Greenland | [Hviddal](pole_notebooks/1184_Hviddal.ipynb) | 1184 | B | 313.7 | 60.9 | 215.6 | 34.1 | 9.6 | 44.1 | Piper (1977) |
-| Laurentia-Greenland | [Narsaqq](pole_notebooks/1184_Narssaq.ipynb) | 1184 | B | 313.9 | 60.9 | 225.7 | 31.8 | 10.6 | 49.2 | Piper (1977) |
 | Laurentia-Scotland | [Stoer Group](pole_notebooks/1199_Stoer.ipynb)&dagger; | 1199 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) |
 | Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.3 | -2.5 | 2.5 | 8.0 | Palmer et al. (1977) |
 | Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.5 | 2.6 | 2.8 | 9.8 | Fahrig et al. (2026) |

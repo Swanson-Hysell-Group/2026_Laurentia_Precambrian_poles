@@ -9,7 +9,7 @@ Build-status tracker for each Laurentia pole. A ✓ marks a completed stage; a b
 - MagIC developed — a site-level MagIC contribution (`data/<pole>/sites.txt`) has been built locally.
 - MagIC contributed — the contribution has been uploaded to the MagIC database (earthref.org).
 
-Totals: 98 poles — geochronology verified 40, notebook developed 97, MagIC developed 62, MagIC contributed 42.
+Totals: 97 poles — geochronology verified 40, notebook developed 96, MagIC developed 63, MagIC contributed 44.
 
 ## Laurentia
 
@@ -75,10 +75,9 @@ Totals: 98 poles — geochronology verified 40, notebook developed 97, MagIC dev
 | Zig-Zag Dal Basalts and Midsommersoe Dolerites (combined from RESULT# 98 and 99; nominal age 1382 Ma) | ✓ | ✓ | ✓ | ✓ |
 | West Gardar Dykes (combined; supersedes RESULT# 2106, 2107, 2108; nominal age 1275 Ma) |  | ✓ | ✓ | ✓ |
 | North Qoroq Intr. (RESULT# 6607; nominal age 1269 Ma) |  | ✓ | ✓ | ✓ |
-| Hviddal Giant Dyke (RESULT# 2132; nominal age 1184 Ma) |  | ✓ |  |  |
-| Narssaq Gabbro (RESULT# 2133; nominal age 1184 Ma) |  | ✓ | ✓ |  |
+| Hviddal Giant Dyke (RESULT# 2132; nominal age 1184 Ma) |  | ✓ | ✓ | ✓ |
+| Gardar Younger Giant Dyke Complex (combined; supersedes RESULT# 2131, 2133; nominal age 1164 Ma) |  | ✓ | ✓ | ✓ |
 | South Qoroq Intr. (RESULT# 6610; nominal age 1163 Ma) |  | ✓ | ✓ | ✓ |
-| Giant Gabbro Dykes (RESULT# 2131; nominal age 1163 Ma) |  | ✓ |  |  |
 | NE-SW Trending Dyke Swarm (RESULT# 6609; nominal age 1160 Ma) |  | ✓ | ✓ | ✓ |
 
 ## Laurentia-Greenland-Nain

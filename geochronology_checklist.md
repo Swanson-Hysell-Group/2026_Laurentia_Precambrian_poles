@@ -59,9 +59,8 @@ This checklist mirrors the compilation order in the CSV and includes 99 pole ent
 - [x] West Gardar Dykes (combined; supersedes RESULT# 2106, 2107, 2108; nominal age 1275 Ma)
 - [x] North Qoroq Intr. (RESULT# 6607; nominal age 1269 Ma)
 - [x] Hviddal Giant Dyke (RESULT# 2132; nominal age 1184 Ma)
-- [x] Narssaq Gabbro (RESULT# 2133; nominal age 1184 Ma)
+- [x] Gardar Younger Giant Dyke Complex (combined; supersedes RESULT# 2131, 2133; nominal age 1164 Ma)
 - [x] South Qoroq Intr. (RESULT# 6610; nominal age 1163 Ma)
-- [x] Giant Gabbro Dykes (RESULT# 2131; nominal age 1163 Ma)
 - [x] NE-SW Trending Dyke Swarm (RESULT# 6609; nominal age 1160 Ma)
 
 ## Laurentia-Greenland-Nain

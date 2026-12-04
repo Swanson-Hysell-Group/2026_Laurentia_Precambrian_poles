@@ -108,15 +108,14 @@ TERRANE_EULER_POLES = {
 # away); "NW Ontario Lamprophyre Dykes" vs "... and Abitibi Dykes" (compilation
 # pole also includes the Abitibi dykes); "Chuar Group (combined)" (new combined
 # pole; legacy was "Kwagunt Formation"); "Zig-Zag Dal Basalts and Midsommersoe
-# Dolerites" (new combined pole; legacy has the two units as separate poles); "Lower Freda Formation" / "Upper Freda
+# Dolerites" (new combined pole; legacy has the two units as separate poles); "Gardar Younger Giant Dyke
+# Complex" (new combined pole; legacy has the Giant Gabbro Dykes and Narssaq Gabbro as separate poles); "Lower Freda Formation" / "Upper Freda
 # Formation" (new split of the legacy "Freda Sandstone").
 ROCKNAME_ALIASES = {
-    'Giant Gabbro Dikes': 'Giant Gabbro Dykes',
     'Hviddal': 'Hviddal Giant Dyke',
     'McNamara': 'McNamara Formation',
     'Mean Rocky Mountain intrusions': 'MEAN Rocky Mountain intrusions',
     'Mistastin Batholith': 'Mistastin Pluton',
-    'Narsaqq': 'Narssaq Gabbro',
     'Nipigon sills and lavas': 'MEAN Nipigon sills and lavas',
     # This compilation uses the modern lithostratigraphic name; the legacy
     # compilation and the GPMDB carry the unit as the "Nonesuch Shale".
@@ -200,10 +199,9 @@ POLE_REFERENCES = {
     'Abitibi Dykes': ['Ernst1993a', 'Halls2005a'],
     'NW Ontario Lamprophyre Dykes': ['Piispa2018a'],
     'NE-SW Trending Dyke Swarm': ['Piper1992a'],
-    'Giant Gabbro Dikes': ['Piper1977a'],
+    'Gardar Younger Giant Dyke Complex': ['Piper1977a'],
     'South Qoroq Intrusion': ['Piper1992a'],
     'Hviddal': ['Piper1977a'],
-    'Narsaqq': ['Piper1977a'],
     'Stoer Group': ['Evans2021a'],
     'Sudbury Dike Swarm': [
         'Larochelle1967a', 'Palmer1977a', 'Stupavsky1982b'
@@ -423,7 +421,9 @@ KEY_POLES = {
     # analysis outright. Each pole below also fails a specific criterion.
     'NE-SW Trending Dyke Swarm': (
         False, '', 'no field test; age bracketed only by unpublished dates'),
-    'Giant Gabbro Dikes': (False, '', 'no field test'),
+    'Gardar Younger Giant Dyke Complex': (
+        False, '', 'no field test; the Narssaq gabbro is not dated and is '
+                   'assigned to the complex on petrological grounds'),
     'South Qoroq Intrusion': (
         False, '', 'has a baked-contact test, but its age is one of the '
                    'unpublished Heaman determinations and it sits in the '
@@ -432,7 +432,6 @@ KEY_POLES = {
                    'Range dykes at A95 18 deg on 5 dykes, so his quality '
                    'criterion admits determinations this imprecise'),
     'Hviddal': (False, '', 'no field test; B=7 sites'),
-    'Narsaqq': (False, '', 'no field test; B=4 sites, N=22'),
     'West Gardar Dykes': (
         False, '', 'no field test, and the age rests on an unpublished U-Pb '
                    'date on the cross-cutting Kungnat ring dyke and on dated '
