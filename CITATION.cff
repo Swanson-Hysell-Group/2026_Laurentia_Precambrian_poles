@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this compilation, please cite it using the metadata below."
+type: dataset
+title: "Laurentia Precambrian paleomagnetic pole compilation"
+abstract: >-
+  A curated compilation of Laurentia's Precambrian paleomagnetic poles. Poles
+  from the ca. 1780 Ma amalgamation of Laurentia onward are recomputed as
+  Fisher means of site-level virtual geomagnetic poles compiled in MagIC
+  format, and each is documented in a Jupyter notebook with its geochronology,
+  field tests, Nordic workshop grade, R-scores and key-pole assessment. The
+  repository also holds the manuscript tables and figures, the scripts that
+  generate them, inclination-shallowing-corrected poles for sedimentary units,
+  and a spherical-spline apparent polar wander path. It accompanies the
+  manuscript "From sites to supercontinents: reconstructing Proterozoic
+  Laurentia with a curated paleomagnetic pole compilation".
+authors:
+  - given-names: Nicholas L.
+    family-names: Swanson-Hysell
+    affiliation: "Institute for Rock Magnetism, Department of Earth and Environmental Sciences, University of Minnesota"
+  - given-names: Yiming
+    family-names: Zhang
+    affiliation: "Institute for Rock Magnetism, Department of Earth and Environmental Sciences, University of Minnesota"
+  - given-names: Sarah P.
+    family-names: Slotznick
+    affiliation: "Department of Earth and Planetary Sciences, Dartmouth College"
+  - given-names: Laurie A.
+    family-names: Zielinski
+    affiliation: "Department of Earth and Planetary Sciences, Dartmouth College"
+  - given-names: Athena
+    family-names: Eyster
+    affiliation: "Department of Earth and Climate Sciences, Tufts University"
+  - given-names: Elisa J.
+    family-names: Piispa
+    affiliation: "Institute of Earth Sciences, University of Iceland"
+license: CC-BY-4.0
+repository-code: "https://github.com/Swanson-Hysell-Group/Laurentia_Precambrian_poles"
+url: "https://swanson-hysell-group.github.io/Laurentia_Precambrian_poles/"
+version: 1.0.0
+date-released: "2026-12-04"
+keywords:
+  - paleomagnetism
+  - Laurentia
+  - Precambrian
+  - Proterozoic
+  - apparent polar wander
+  - paleogeography
+  - Nuna
+  - Rodinia
+  - MagIC
