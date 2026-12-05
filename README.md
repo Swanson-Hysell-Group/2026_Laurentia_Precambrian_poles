@@ -4,6 +4,12 @@ A curated, openly documented compilation of Precambrian paleomagnetic poles for 
 
 **Rendered site:** <https://swanson-hysell-group.github.io/Laurentia_Precambrian_poles/>
 
+<p align="center">
+  <img src="_static/Laurentia_apwp_lambert.png" width="700" alt="Apparent polar wander path for Laurentia from ca. 1779 to 719 Ma: compiled poles colored by age with a spherical-spline path through them">
+</p>
+
+*Apparent polar wander path for Laurentia from ca. 1779 to 719 Ma. Poles are colored by nominal age; sedimentary poles are shown with Kent ellipses that include the uncertainty of the inclination-shallowing correction, and Greenland and Scotland poles are rotated into the Laurentia reference frame. The curve is a spherical-spline fit to the poles (Sapienza et al., 2025).*
+
 ## Associated manuscript
 
 This repository accompanies the manuscript:
@@ -33,8 +39,7 @@ The compilation is intended to be a living document that is updated as new paleo
 | [scripts/sphereude/](scripts/sphereude/) | A self-contained Julia project that fits a spherical-spline APWP to the poles using [SphereUDE.jl](https://github.com/ODINN-SciML/SphereUDE.jl) (Sapienza et al., 2025). See its [README](scripts/sphereude/README.md). |
 | [_static/](_static/) | Generated figures (APWP, paleolatitude, reconstruction ladder) and site assets. |
 | [resources/](resources/) | The R-criteria scoring framework, a MagIC data-entry guide, the `pole_tools` API reference, and MagIC data-model and controlled-vocabulary files. |
-| `index.md`, `compilation.md`, `paleolatitude.md`, `changes.md`, `pole_map.ipynb` | Top-level pages of the JupyterBook site. |
-| `pole_checklist.md`, `geochronology_checklist.md` | Working trackers of per-pole progress (geochronology verification, notebook, MagIC contribution). |
+| `index.md`, `pole_map.ipynb`, `compilation.md`, `paleolatitude.md`, `paleolatitude_interactive.ipynb`, `inclination_shallowing.ipynb` | Top-level pages of the JupyterBook site. |
 
 ## Reproducing the compilation and figures
 
