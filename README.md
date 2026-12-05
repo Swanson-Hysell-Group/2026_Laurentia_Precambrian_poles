@@ -2,7 +2,7 @@
 
 A curated, openly documented compilation of Precambrian paleomagnetic poles for Laurentia (the Precambrian craton at the core of North America and Greenland) from its ca. 1800 Ma amalgamation through the Ediacaran. Wherever possible, each pole is rebuilt from published site-level data, recomputed as a Fisher mean of site virtual geomagnetic poles (VGPs), and assessed against Nordic Paleomagnetism Workshop grades (A/B), the R-criteria of Meert et al. (2020), and the key-pole criteria of Buchan (2013).
 
-**Rendered site:** <https://swanson-hysell-group.github.io/2026_Laurentia_Precambrian_poles/>
+**Rendered site:** <https://swanson-hysell-group.github.io/Laurentia_Precambrian_poles/>
 
 ## Associated manuscript
 

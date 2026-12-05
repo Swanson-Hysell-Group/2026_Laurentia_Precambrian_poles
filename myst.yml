@@ -13,7 +13,7 @@ project:
     - paleomagnetic poles
   license:
     content: CC-BY-4.0
-  github: Swanson-Hysell-Group/2026_Laurentia_Precambrian_poles
+  github: Swanson-Hysell-Group/Laurentia_Precambrian_poles
   execute:
     enabled: false
 

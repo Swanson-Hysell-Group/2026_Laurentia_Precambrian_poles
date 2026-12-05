@@ -104,7 +104,7 @@ KENT_TABLE_END = "<!-- KENT_TABLE_END -->"
 # deploy base. The GitHub Pages workflow builds with BASE_URL=/<repo-name>;
 # default to that and allow an env override (e.g. BASE_URL='' for a root-served
 # local preview).
-BASE_URL = os.environ.get("BASE_URL", "/2026_Laurentia_Precambrian_poles")
+BASE_URL = os.environ.get("BASE_URL", "/Laurentia_Precambrian_poles")
 
 # Only assessment notebooks with a stem prefix at or below this age (Ma) are
 # published in the book. Poles whose notebook stem prefix is larger are still

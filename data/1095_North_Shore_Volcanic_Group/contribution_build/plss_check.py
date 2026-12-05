@@ -8,7 +8,7 @@ T. 61 N., R. 1 E., sec. 27 (not a land section); with R. 1 W. the computed posit
 (47.73259 N, 269.56402 E) agrees with the compilation within 5 m. The coordinates in
 build_nsvg.py are the PLSS-computed values (R. 1 W. for NS265). Run 2026-09-28.
 """
-import json, math, urllib.request, urllib.parse
+import json, math, os, urllib.request, urllib.parse
 import pandas as pd
 # site: (ft1, dir1, ft2, dir2, corner, sec, twp, rng, rdir)  -- transcribed from Table 12 page image
 B = {
@@ -51,7 +51,7 @@ def corner(pts, c):
     tx = max(lons) if 'E' in c else min(lons); ty = max(lats) if 'N' in c else min(lats)
     return min(pts, key=lambda p: (p[0]-tx)**2 + (p[1]-ty)**2)
 out = []
-src = pd.read_csv('/Users/unimos/0000_Github/2026_Laurentia_Precambrian_poles/data/1095_North_Shore_Volcanic_Group/contribution_build/Books1972_NSVG_sites_source.txt', sep='\t', header=1).set_index('site')
+src = pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'Books1972_NSVG_sites_source.txt'), sep='\t', header=1).set_index('site')
 for s, (f1, d1, f2, d2, c, sec, twp, rng, rdir) in B.items():
     pts = section(sec, twp, rng, rdir); note = ''
     if pts is None:  # section absent from CadNSDI: use the section to the north, one mile south

@@ -49,6 +49,8 @@ jobs:
         run: |
           python scripts/build_pole_map.py
           python scripts/build_paleolatitude_figure.py
+          python scripts/build_paleolatitude_compilation_figure.py
+          python scripts/build_paleolatitude_interactive.py
 
       - name: Build the book
         env:

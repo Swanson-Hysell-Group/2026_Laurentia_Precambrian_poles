@@ -2,7 +2,8 @@
 import json, glob, re, sys, io
 import pandas as pd
 
-REPO = '/Users/unimos/0000_Github/2026_Laurentia_Precambrian_poles'
+import os
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 dm = json.load(open(glob.glob(f'{REPO}/resources/MagIC Data Model*.json')[0], encoding='utf-8-sig'))['tables']
 cv = json.load(open(f'{REPO}/resources/EarthRef Controlled Vocabularies.json', encoding='utf-8-sig'))
 mcj = json.load(open(f'{REPO}/resources/MagIC Method Codes.json', encoding='utf-8-sig'))
