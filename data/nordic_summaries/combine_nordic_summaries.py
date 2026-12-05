@@ -538,20 +538,28 @@ KEY_POLES = {
     # unpublished Heaman determinations summarised by Upton (2013), and the
     # Gardar is a continental rift on the southern margin of the Greenland
     # shield, whereas Buchan (section 6) excludes cratonic margins from his
-    # analysis outright. Each pole below also fails a specific criterion.
+    # analysis outright. The Gardar rift lies within the Ketilidian belt, long
+    # stabilized by Gardar time, as the Cleaver and Western Channel poles lie in
+    # the Wopmay orogen, so setting alone is not used to exclude a pole. Each
+    # pole below except South Qoroq fails a specific criterion.
     'NE-SW Trending Dyke Swarm': (
         False, '', 'no field test; age bracketed only by unpublished dates'),
     'Gardar Younger Giant Dyke Complex': (
         False, '', 'no field test; the Narssaq gabbro is not dated and is '
                    'assigned to the complex on petrological grounds'),
     'South Qoroq Intrusion': (
-        False, '', 'has a baked-contact test, but its age rests on dates on '
-                   'the units before and after it in the field sequence, not '
-                   'on the complex itself, and it sits in the Gardar rift '
-                   'province. Its A95 of 14.9 deg over 9 sites is '
-                   'NOT the basis for exclusion: Buchan flagged the Long '
-                   'Range dykes at A95 18 deg on 5 dykes, so his quality '
-                   'criterion admits determinations this imprecise'),
+        True, 'b', 'positive baked-contact test (Piper, 1992): basal Eriksfjord '
+                   'lavas within 1.5 km of the contact are remagnetized in the '
+                   'South Qoroq direction, with declinations swinging as the '
+                   'contact is approached and a residual shallow westerly '
+                   'component in some aureole samples, while lavas remote from '
+                   'the intrusions retain that distinct shallow westerly '
+                   'direction. The age, 1161-1165 Ma, rests on CA-ID-TIMS U-Pb '
+                   'dates on the Ostfjordsdal Syenite, which Finch et al. (2026) '
+                   'treat as the first unit of the South Qoroq centre, and on the '
+                   'cross-cutting Igdlerfigssalik complex. Its A95 of 14.9 deg '
+                   'over 9 sites is within what Buchan admits (Long Range dykes, '
+                   'A95 18 deg on 5 dykes)'),
     'Hviddal': (False, '', 'no field test; B=7 sites'),
     'West Gardar Dykes': (
         False, '', 'no field test, and the age rests on an unpublished U-Pb '
