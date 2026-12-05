@@ -35,7 +35,7 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/Swanson-Hysell-Group/Laurentia_Precambrian_poles"
 url: "https://swanson-hysell-group.github.io/Laurentia_Precambrian_poles/"
-version: 1.0.0
+version: "1.0"
 date-released: "2026-12-04"
 keywords:
   - paleomagnetism
