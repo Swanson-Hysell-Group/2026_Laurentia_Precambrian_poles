@@ -80,8 +80,8 @@ def fmt_age(age, lo, hi):
     if lo == 0 and hi == 0:
         return f"{age:g} Ma"
     if np.isclose(lo, hi):
-        return f"{age:g} &plusmn; {lo:g} Ma"
-    return f"{age:g} +{hi:g}/&minus;{lo:g} Ma"
+        return f"{age:g} ± {lo:g} Ma"
+    return f"{age:g} +{hi:g}/−{lo:g} Ma"
 
 
 def compilation_source(sub, stem_by_rock, group):
@@ -98,11 +98,11 @@ def compilation_source(sub, stem_by_rock, group):
         age_young=ages - age_lo, age_old=ages + age_hi,
         plat_lo=plat - err, plat_hi=plat + err,
         alpha=np.where(ages < EDIACARAN_BASE, EDIACARAN_ALPHA, 1.0),
-        name=[html.escape(str(r)) for r in sub["ROCKNAME"]],
+        name=[str(r) for r in sub["ROCKNAME"]],
         age_text=[fmt_age(a, lo, hi) for a, lo, hi in
                   zip(ages, age_lo, age_hi)],
         group=[f"{group} (grade {g})" for g in grade],
-        plat_text=[f"{p:.1f}&deg; &plusmn; {e:.1f}&deg;"
+        plat_text=[f"{p:.1f}° ± {e:.1f}°"
                    for p, e in zip(plat, err)],
         url=urls,
         link_text=["click to open its assessment page" if u
@@ -117,13 +117,13 @@ def torsvik_source(torsvik):
     return ColumnDataSource(dict(
         age=ages, plat=plat, age_young=ages, age_old=ages,
         plat_lo=plat - err, plat_hi=plat + err, alpha=np.ones(len(ages)),
-        name=[html.escape(str(f)) for f in torsvik["Formation"]],
+        name=[str(f) for f in torsvik["Formation"]],
         age_text=[f"{a:g} Ma" for a in ages],
         group=["Torsvik et al. (2012)"] * len(ages),
-        plat_text=[f"{p:.1f}&deg; &plusmn; {e:.1f}&deg;"
+        plat_text=[f"{p:.1f}° ± {e:.1f}°"
                    for p, e in zip(plat, err)],
         url=[""] * len(ages),
-        link_text=[html.escape(str(r)) for r in
+        link_text=[str(r) for r in
                    torsvik["GPDB RefNo/Reference"]]))
 
 
