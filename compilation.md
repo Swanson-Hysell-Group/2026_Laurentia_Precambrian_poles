@@ -60,8 +60,8 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Greenland | [NE-SW Trending Dyke Swarm](pole_notebooks/1160_NE-SW.ipynb) | 1160 | B | 314.6 | 61.2 | 231.3 | 34.1 | 5.8 | 54.2 | Piper (1992) | [20978](https://earthref.org/MagIC/20978) |
 | Laurentia-Greenland | [South Qoroq Intrusion](pole_notebooks/1163_South_Qoroq.ipynb) | 1163 | A | 314.6 | 61.2 | 217.0 | 42.2 | 14.9 | 49.6 | Piper (1992) | [20978](https://earthref.org/MagIC/20978) |
 | Laurentia-Greenland | [Gardar Younger Giant Dyke Complex](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) | 1164 | B | 313.7 | 60.9 | 226.4 | 40.9 | 7.6 | 55.0 | [This compilation](pole_notebooks/1164_Gardar_Younger_Giant_Dykes.ipynb) (Piper, 1977) | [20987](https://earthref.org/MagIC/20987) |
+| Laurentia-Scotland | [Stoer Group](pole_notebooks/1177_Stoer.ipynb)&dagger; | 1177 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) | – |
 | Laurentia-Greenland | [Hviddal](pole_notebooks/1184_Hviddal.ipynb) | 1184 | B | 313.7 | 60.9 | 215.6 | 34.1 | 9.6 | 44.1 | Piper (1977) | [20987](https://earthref.org/MagIC/20987) |
-| Laurentia-Scotland | [Stoer Group](pole_notebooks/1199_Stoer.ipynb)&dagger; | 1199 | B | 354.5 | 58.0 | 238.4 | 37.2 | 7.7 | 43.9 | Luleå Working Group Mean (2009) | – |
 | Laurentia | [Sudbury Dike Swarm](pole_notebooks/1235_Sudbury.ipynb) | 1235 | A | 278.6 | 46.3 | 192.4 | -2.4 | 2.7 | 8.1 | [This compilation](pole_notebooks/1235_Sudbury.ipynb) (Larochelle, 1967; Palmer et al., 1977; Stupavsky and Symons, 1982) | [20989](https://earthref.org/MagIC/20989) |
 | Laurentia | [Mackenzie dykes recompiled](pole_notebooks/1267_Mackenzie.ipynb) | 1267 | A | 250.0 | 65.0 | 189.3 | 2.5 | 2.8 | 9.6 | [This compilation](pole_notebooks/1267_Mackenzie.ipynb) (Fahrig and Jones, 1969; Robertson, 1969; Irving et al., 1972; Park, 1974; Fahrig, 1986) | [20988](https://earthref.org/MagIC/20988) |
 | Laurentia-Greenland | [North Qoroq Intrusion](pole_notebooks/1269_North_Qoroq.ipynb) | 1269 | B | 314.6 | 61.2 | 202.5 | 13.5 | 10.6 | 21.2 | Piper (1992) | [20978](https://earthref.org/MagIC/20978) |
@@ -140,7 +140,7 @@ Where the directional distribution of a unit permits it, *f* is determined from 
 | [Upper Freda Formation](pole_notebooks/1045_Upper_Freda.ipynb) | 1045 | SVEI (Tauxe et al., 2024) | 0.73 (0.59&ndash;0.87) | 168.8 | 3.6 | 2.8 | 2.4 | -2.1 | -3.6 |
 | [Lower Freda Formation](pole_notebooks/1075_Lower_Freda.ipynb) | 1075 | SVEI (Tauxe et al., 2024) | 0.73 (0.59&ndash;0.87) | 179.8 | 1.3 | 2.6 | 2.5 | 2.1 | 2.2 |
 | [Nonesuch Formation](pole_notebooks/1078_Nonesuch.ipynb) | 1077 | E/I (Tauxe & Kent, 2004) | 0.43 (0.39&ndash;0.60) | 182.9 | 6.6 | 2.8 | 2.0 | 4.6 | 8.2 |
-| [Stoer Group](pole_notebooks/1199_Stoer.ipynb) | 1199 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 246.1 | 46.1 | 14.8 | 7.8 | 43.9 | 53.7 |
+| [Stoer Group](pole_notebooks/1177_Stoer.ipynb) | 1177 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 246.1 | 46.1 | 14.8 | 7.8 | 43.9 | 53.7 |
 | [Pilcher, Garnet Range, Libby](pole_notebooks/1385_Garnet_Range.ipynb) | 1385 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 221.2 | -11.1 | 14.5 | 8.0 | 8.8 | 18.7 |
 | [McNamara](pole_notebooks/1392_McNamara.ipynb) | 1392 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 215.0 | -4.2 | 15.3 | 8.0 | 10.1 | 21.0 |
 | [Snowslip](pole_notebooks/1449_Snowslip.ipynb) | 1449 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 214.8 | -19.0 | 9.0 | 3.3 | 2.2 | 8.7 |

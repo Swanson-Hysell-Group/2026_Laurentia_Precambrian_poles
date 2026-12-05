@@ -71,7 +71,7 @@ SEDIMENTARY_POLES = {
     'Upper Freda Formation': '1045_Upper_Freda',
     'Lower Freda Formation': '1075_Lower_Freda',
     'Nonesuch Formation': '1078_Nonesuch',
-    'Stoer Group': '1199_Stoer',
+    'Stoer Group': '1177_Stoer',
     'Pilcher, Garnet Range, Libby': '1385_Garnet_Range',
     'McNamara': '1392_McNamara',
     'Snowslip': '1449_Snowslip',
