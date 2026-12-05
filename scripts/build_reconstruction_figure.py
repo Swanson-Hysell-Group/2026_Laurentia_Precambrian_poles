@@ -106,7 +106,7 @@ POLE_PANELS = {
     "Melville Bugt diabase dykes": "Melville Bugt\ndykes",
     "Western Channel diabase": "Western Channel\ndiabase",
     "St. Francois Mountains Acidic Rocks": "St. Francois\nMountains",
-    "Pilcher, Garnet Range, Libby": "Pilcher, Garnet\nRange, Libby",
+    "Pilcher, Garnet Range, Libby": "Pilcher, Garnet\nRange, Libby\nformations",
     "Mackenzie dykes recompiled": "Mackenzie\ndykes",
     "NW Ontario Lamprophyre Dykes": "NW Ontario\nlamprophyre dykes",
     "Osler Volcanic Group reverse upper": "Osler Volcanic\nGroup (upper R)",
@@ -160,10 +160,13 @@ CLOSE_BUFFER = 4.5
 MIN_POLY_AREA = 1.0
 # Sizes (pt) of the paleolatitude axis label, which the globe titles match,
 # and of the panel letters.
-AXIS_LABEL_FONTSIZE = 19
+AXIS_LABEL_FONTSIZE = 20
 PANEL_LETTER_FONTSIZE = 28
+# Size (pt) of the legends, age labels, latitude grid labels, globe pole
+# labels and arrow text.
+LABEL_FONTSIZE = 16
 # Size (pt) of the pole names beneath the age labels on the ladder.
-POLE_LABEL_FONTSIZE = 13
+POLE_LABEL_FONTSIZE = 14
 # Paleolatitude graticule lines (deg); the equator is emphasized.
 LAT_GRID = [-60, -30, 0, 30, 60]
 
@@ -482,7 +485,7 @@ def draw_ladder(ax, slices, x_centers, limits, labeled=False):
         ax.axhline(lat, color="0.85", lw=(1.4 if lat == 0 else 0.8), zorder=0)
         # Centered on the line with a white box behind, drawn on top of everything.
         ax.text(x_lo + 1.5, lat, f"{lat}°", va="center", ha="left",
-                fontsize=15, color="black", zorder=1000,
+                fontsize=LABEL_FONTSIZE, color="black", zorder=1000,
                 bbox=dict(facecolor="white", edgecolor="none",
                           boxstyle="round,pad=0.15"))
 
@@ -511,7 +514,7 @@ def draw_ladder(ax, slices, x_centers, limits, labeled=False):
                 f"{s['age']} Ma", xy=(xc, s["y_lo"] - 1.5),
                 xytext=(0, -s["label_drop"]),
                 textcoords="offset points", ha="center", va="top",
-                fontsize=15, fontweight="bold", zorder=base_z + 9,
+                fontsize=LABEL_FONTSIZE, fontweight="bold", zorder=base_z + 9,
                 bbox=label_box)
             ax.annotate(
                 s["label"], xy=(xc, s["y_lo"] - 1.5),
@@ -535,12 +538,12 @@ def draw_ladder(ax, slices, x_centers, limits, labeled=False):
                         s["label_offset"][1]
                         + 1.15 * POLE_LABEL_FONTSIZE * n_lines + 3),
                 textcoords="offset points",
-                ha="center", va="bottom", fontsize=15, fontweight="bold",
+                ha="center", va="bottom", fontsize=LABEL_FONTSIZE, fontweight="bold",
                 zorder=base_z + 9, bbox=label_box)
             label_groups.append((pole_label, age_label))
         else:
             ax.text(xc, s["y_hi"] + 4, f"{s['age']} Ma", ha="center",
-                    va="bottom", fontsize=15, fontweight="bold",
+                    va="bottom", fontsize=LABEL_FONTSIZE, fontweight="bold",
                     zorder=base_z + 9)
 
     ax.set_xlim(x_lo, x_hi)
@@ -607,7 +610,7 @@ def build_ladder(provinces, panels, out_stem, labeled=False,
     handles = legend_handles(slices)
     # Legend centered below the panel field. The projection, paleolongitude
     # caveat, and data source belong in the figure caption.
-    ax.legend(handles=handles, loc="upper center", ncol=len(handles), fontsize=15,
+    ax.legend(handles=handles, loc="upper center", ncol=len(handles), fontsize=LABEL_FONTSIZE,
               frameon=False, bbox_to_anchor=(0.5, -0.01))
     save_figure(fig, out_stem)
 
@@ -703,7 +706,7 @@ def draw_orientation_globe(ax, rings, poles, title, land=False,
             px, py = project([pole["lon"]], [pole["lat"]])
             ax.annotate(pole["label"], xy=(px[0], py[0]), xytext=(14, 0),
                         textcoords="offset points", ha="left", va="center",
-                        fontsize=15, color=pole["color"], zorder=33,
+                        fontsize=LABEL_FONTSIZE, color=pole["color"], zorder=33,
                         bbox=dict(facecolor="white", edgecolor="none",
                                   alpha=0.8, boxstyle="round,pad=0.1"))
     if spin_axis:
@@ -848,18 +851,24 @@ def build_pole_ladder_with_orientation(provinces, panels, out_stem,
     # Wording split above and below the arrow to fit the gap.
     fig.text((x0 + x1) / 2 / fig_w, (arrow_y + 0.15) / fig_h,
              "rotate each pole\nto spin axis", ha="center", va="bottom",
-             fontsize=17, linespacing=1.1)
+             fontsize=LABEL_FONTSIZE, linespacing=1.1)
     fig.text((x0 + x1) / 2 / fig_w, (arrow_y - 0.15) / fig_h,
              "to reconstruct\nLaurentia", ha="center", va="top",
-             fontsize=17, linespacing=1.1)
+             fontsize=LABEL_FONTSIZE, linespacing=1.1)
 
     label_groups = draw_ladder(ax_ladder, slices, x_centers, limits,
                                labeled=True)
     stagger_labels(fig, label_groups)
 
     # Two panels: the row of globes (a) and the ladder (b), divided by a
-    # horizontal rule, each lettered at the left edge of the figure.
-    rule_y = bottom + ladder_h + top_gap / 2
+    # horizontal rule, each lettered at the left edge of the figure. The rule
+    # sits halfway between the highest ladder label and the bottom of the
+    # globes, measured after the labels have been staggered.
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    labels_top = max(t.get_window_extent(renderer).y1
+                     for group in label_groups for t in group) / fig.dpi
+    rule_y = (labels_top + globe_y) / 2
     fig.add_artist(Line2D([legend_x / fig_w, (fig_w - right) / fig_w],
                           [rule_y / fig_h, rule_y / fig_h],
                           transform=fig.transFigure, color="0.5", lw=1.0))
@@ -877,7 +886,7 @@ def build_pole_ladder_with_orientation(provinces, panels, out_stem,
         Line2D([], [], ls="none", marker="^", ms=10, color="0.6",
                mec="black", mew=0.8, label="sampling locality"),
     ]
-    fig.legend(handles=handles, loc="center left", fontsize=15, frameon=False,
+    fig.legend(handles=handles, loc="center left", fontsize=LABEL_FONTSIZE, frameon=False,
                borderaxespad=0.0,
                bbox_to_anchor=(legend_x / fig_w, arrow_y / fig_h))
     save_figure(fig, out_stem)
