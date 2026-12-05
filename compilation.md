@@ -120,6 +120,7 @@ Poles that are excluded are judged not to be reliable for reconstruction. There 
 | Laurentia-Slave | Defeat Suite granitoids | 2625 | B | 245.5 | 62.5 | 64.0 | -1.0 | 15.0 | – | Mitchell et al. (2014) | – |
 | Laurentia-Superior(East) | Otto Stock Dykes and Aureole | 2680 | B | 279.9 | 48.0 | 227.0 | 69.0 | 4.8 | – | Pullaiah and Irving (1975) | – |
 | Laurentia-Wyoming | Stillwater Complex - C2 | 2709 | A | 249.2 | 45.2 | 335.8 | -83.6 | 4.1 | – | Selkin et al. (2008) | – |
+
 <!-- POLE_TABLE_END -->
 
 (inclination-shallowing-corrections)=
@@ -144,6 +145,7 @@ Where the directional distribution of a unit permits it, *f* is determined from 
 | [McNamara](pole_notebooks/1392_McNamara.ipynb) | 1392 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 215.0 | -4.2 | 15.3 | 8.0 | 10.1 | 21.0 |
 | [Snowslip](pole_notebooks/1449_Snowslip.ipynb) | 1449 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 214.8 | -19.0 | 9.0 | 3.3 | 2.2 | 8.7 |
 | [Spokane](pole_notebooks/1458_Spokane.ipynb) | 1458 | compilation f (Pierce et al., 2022) | 0.62 (0.43&ndash;0.91) | 220.0 | -6.1 | 14.8 | 7.3 | 11.6 | 22.3 |
+
 <!-- KENT_TABLE_END -->
 
 The full parameterization of each ellipse, including the directions of both axes, is in `data/nordic_summaries/kent_poles_combined.csv`.

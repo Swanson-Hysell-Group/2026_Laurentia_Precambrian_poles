@@ -1050,7 +1050,9 @@ def write_table_into_compilation(table_md, kent_table_md=None):
                 f"Sentinels {start}/{end} not found in compilation.md; "
                 "add them where the table should go.")
         text = re.sub(re.escape(start) + r".*?" + re.escape(end),
-                      f"{start}\n{md}\n{end}", text, flags=re.DOTALL)
+                      # the blank line ends the table, so the closing comment
+                      # is not parsed as one more table row and rendered as text
+                      f"{start}\n{md}\n\n{end}", text, flags=re.DOTALL)
     with open(COMPILATION_MD, "w", encoding="utf-8") as fh:
         fh.write(text)
 
